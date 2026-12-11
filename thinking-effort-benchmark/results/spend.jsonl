@@ -1,0 +1,650 @@
+{"ts": "2026-12-11T14:03:50", "cost_usd": 0.015538, "phase": "pilot", "cell": "sonnet-off", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:03:50", "cost_usd": 0.0155505, "phase": "pilot", "cell": "sonnet-low", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:03:52", "cost_usd": 0.0010617, "phase": "pilot", "cell": "sonnet-medium", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:03:53", "cost_usd": 0.0022417, "phase": "pilot", "cell": "sonnet-high", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:03:54", "cost_usd": 0.0023417, "phase": "pilot", "cell": "sonnet-xhigh", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:03:55", "cost_usd": 0.017448, "phase": "pilot", "cell": "sonnet-off", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:03:57", "cost_usd": 0.0174705, "phase": "pilot", "cell": "sonnet-low", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:03:57", "cost_usd": 0.0174505, "phase": "pilot", "cell": "sonnet-medium", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:04:00", "cost_usd": 0.0047897, "phase": "pilot", "cell": "sonnet-high", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:04:02", "cost_usd": 0.0057197, "phase": "pilot", "cell": "sonnet-xhigh", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:04:03", "cost_usd": 0.031101, "phase": "pilot", "cell": "opus-low", "task_id": "T00", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:04:05", "cost_usd": 0.0041434, "phase": "pilot", "cell": "opus-high", "task_id": "T00", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:04:07", "cost_usd": 0.035001, "phase": "pilot", "cell": "opus-low", "task_id": "T24", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:04:09", "cost_usd": 0.0158705, "phase": "pilot", "cell": "sonnet-off", "task_id": "T01", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:04:12", "cost_usd": 0.015883, "phase": "pilot", "cell": "sonnet-low", "task_id": "T01", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:14", "cost_usd": 0.01504, "phase": "pilot", "cell": "sonnet-off", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:14", "cost_usd": 0.0150425, "phase": "pilot", "cell": "sonnet-low", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:14", "cost_usd": 0.0150425, "phase": "pilot", "cell": "sonnet-medium", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:16", "cost_usd": 0.0042321, "phase": "pilot", "cell": "sonnet-high", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:16", "cost_usd": 0.0045121, "phase": "pilot", "cell": "sonnet-xhigh", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:18", "cost_usd": 0.004842, "phase": "pilot", "cell": "sonnet-off", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:19", "cost_usd": 0.0048021, "phase": "pilot", "cell": "sonnet-low", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:20", "cost_usd": 0.0048021, "phase": "pilot", "cell": "sonnet-medium", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:22", "cost_usd": 0.0069321, "phase": "pilot", "cell": "sonnet-high", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:24", "cost_usd": 0.0078521, "phase": "pilot", "cell": "sonnet-xhigh", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:26", "cost_usd": 0.030085, "phase": "pilot", "cell": "opus-low", "task_id": "T00", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:05:49", "cost_usd": 0.003002, "phase": "main", "cell": "sonnet-off", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:49", "cost_usd": 0.0029921, "phase": "main", "cell": "sonnet-low", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:49", "cost_usd": 0.0029921, "phase": "main", "cell": "sonnet-medium", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:49", "cost_usd": 0.0041321, "phase": "main", "cell": "sonnet-high", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:50", "cost_usd": 0.0059842, "phase": "main", "cell": "opus-low", "task_id": "T00", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:05:51", "cost_usd": 0.0078442, "phase": "main", "cell": "opus-high", "task_id": "T00", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:05:51", "cost_usd": 0.0045521, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T00", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:52", "cost_usd": 0.004812, "phase": "main", "cell": "sonnet-off", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:52", "cost_usd": 0.0048021, "phase": "main", "cell": "sonnet-low", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:53", "cost_usd": 0.0041621, "phase": "main", "cell": "sonnet-medium", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:55", "cost_usd": 0.0097042, "phase": "main", "cell": "opus-low", "task_id": "T24", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:05:55", "cost_usd": 0.0070621, "phase": "main", "cell": "sonnet-high", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:56", "cost_usd": 0.0079921, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T24", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:56", "cost_usd": 0.003254, "phase": "main", "cell": "sonnet-off", "task_id": "T01", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:57", "cost_usd": 0.0142242, "phase": "main", "cell": "opus-high", "task_id": "T24", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:05:57", "cost_usd": 0.0032641, "phase": "main", "cell": "sonnet-low", "task_id": "T01", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:57", "cost_usd": 0.0032641, "phase": "main", "cell": "sonnet-medium", "task_id": "T01", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:58", "cost_usd": 0.0032641, "phase": "main", "cell": "sonnet-high", "task_id": "T01", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:58", "cost_usd": 0.0065282, "phase": "main", "cell": "opus-low", "task_id": "T01", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:05:59", "cost_usd": 0.0038841, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T01", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:05:59", "cost_usd": 0.0080282, "phase": "main", "cell": "opus-high", "task_id": "T01", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:00", "cost_usd": 0.004544, "phase": "main", "cell": "sonnet-off", "task_id": "T25", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:00", "cost_usd": 0.0045541, "phase": "main", "cell": "sonnet-low", "task_id": "T25", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:01", "cost_usd": 0.0045541, "phase": "main", "cell": "sonnet-medium", "task_id": "T25", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:02", "cost_usd": 0.0045541, "phase": "main", "cell": "sonnet-high", "task_id": "T25", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:03", "cost_usd": 0.0058741, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T25", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:03", "cost_usd": 0.0091282, "phase": "main", "cell": "opus-low", "task_id": "T25", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:03", "cost_usd": 0.0091282, "phase": "main", "cell": "opus-high", "task_id": "T25", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:04", "cost_usd": 0.003824, "phase": "main", "cell": "sonnet-off", "task_id": "T02", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:04", "cost_usd": 0.0038341, "phase": "main", "cell": "sonnet-low", "task_id": "T02", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:04", "cost_usd": 0.0038341, "phase": "main", "cell": "sonnet-medium", "task_id": "T02", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:04", "cost_usd": 0.0038341, "phase": "main", "cell": "sonnet-high", "task_id": "T02", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:05", "cost_usd": 0.0050441, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T02", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:05", "cost_usd": 0.0076682, "phase": "main", "cell": "opus-high", "task_id": "T02", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:05", "cost_usd": 0.0076682, "phase": "main", "cell": "opus-low", "task_id": "T02", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:06", "cost_usd": 0.0046, "phase": "main", "cell": "sonnet-off", "task_id": "T26", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:07", "cost_usd": 0.0045901, "phase": "main", "cell": "sonnet-low", "task_id": "T26", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:08", "cost_usd": 0.0045901, "phase": "main", "cell": "sonnet-medium", "task_id": "T26", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:08", "cost_usd": 0.0045901, "phase": "main", "cell": "sonnet-high", "task_id": "T26", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:09", "cost_usd": 0.0060001, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T26", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:10", "cost_usd": 0.0092202, "phase": "main", "cell": "opus-high", "task_id": "T26", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:10", "cost_usd": 0.0092202, "phase": "main", "cell": "opus-low", "task_id": "T26", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:10", "cost_usd": 0.003816, "phase": "main", "cell": "sonnet-off", "task_id": "T03", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:10", "cost_usd": 0.0038261, "phase": "main", "cell": "sonnet-low", "task_id": "T03", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:11", "cost_usd": 0.0038261, "phase": "main", "cell": "sonnet-high", "task_id": "T03", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:11", "cost_usd": 0.0038261, "phase": "main", "cell": "sonnet-medium", "task_id": "T03", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:12", "cost_usd": 0.0045261, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T03", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:12", "cost_usd": 0.0076522, "phase": "main", "cell": "opus-low", "task_id": "T03", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:12", "cost_usd": 0.0076522, "phase": "main", "cell": "opus-high", "task_id": "T03", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:13", "cost_usd": 0.004306, "phase": "main", "cell": "sonnet-off", "task_id": "T27", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:14", "cost_usd": 0.0042661, "phase": "main", "cell": "sonnet-low", "task_id": "T27", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:14", "cost_usd": 0.0042661, "phase": "main", "cell": "sonnet-medium", "task_id": "T27", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:16", "cost_usd": 0.0086322, "phase": "main", "cell": "opus-low", "task_id": "T27", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:16", "cost_usd": 0.0061561, "phase": "main", "cell": "sonnet-high", "task_id": "T27", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:17", "cost_usd": 0.0067461, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T27", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:17", "cost_usd": 0.0114522, "phase": "main", "cell": "opus-high", "task_id": "T27", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:17", "cost_usd": 0.0033141, "phase": "main", "cell": "sonnet-low", "task_id": "T04", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:17", "cost_usd": 0.003324, "phase": "main", "cell": "sonnet-off", "task_id": "T04", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:18", "cost_usd": 0.0033141, "phase": "main", "cell": "sonnet-medium", "task_id": "T04", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:18", "cost_usd": 0.0066282, "phase": "main", "cell": "opus-low", "task_id": "T04", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:18", "cost_usd": 0.0044141, "phase": "main", "cell": "sonnet-high", "task_id": "T04", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:19", "cost_usd": 0.0048641, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T04", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:20", "cost_usd": 0.0089882, "phase": "main", "cell": "opus-high", "task_id": "T04", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:20", "cost_usd": 0.005122, "phase": "main", "cell": "sonnet-off", "task_id": "T28", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:21", "cost_usd": 0.0051321, "phase": "main", "cell": "sonnet-medium", "task_id": "T28", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:22", "cost_usd": 0.0051321, "phase": "main", "cell": "sonnet-low", "task_id": "T28", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:23", "cost_usd": 0.0073021, "phase": "main", "cell": "sonnet-high", "task_id": "T28", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:24", "cost_usd": 0.0103642, "phase": "main", "cell": "opus-low", "task_id": "T28", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:24", "cost_usd": 0.0077621, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T28", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:24", "cost_usd": 0.0126042, "phase": "main", "cell": "opus-high", "task_id": "T28", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:25", "cost_usd": 0.003112, "phase": "main", "cell": "sonnet-off", "task_id": "T05", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:25", "cost_usd": 0.0031221, "phase": "main", "cell": "sonnet-low", "task_id": "T05", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:26", "cost_usd": 0.0031221, "phase": "main", "cell": "sonnet-medium", "task_id": "T05", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:26", "cost_usd": 0.0031221, "phase": "main", "cell": "sonnet-high", "task_id": "T05", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:27", "cost_usd": 0.002996, "phase": "main", "cell": "sonnet-off", "task_id": "T29", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:27", "cost_usd": 0.0062442, "phase": "main", "cell": "opus-low", "task_id": "T05", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:27", "cost_usd": 0.0043221, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T05", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:28", "cost_usd": 0.0071642, "phase": "main", "cell": "opus-high", "task_id": "T05", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:28", "cost_usd": 0.0030061, "phase": "main", "cell": "sonnet-low", "task_id": "T29", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:28", "cost_usd": 0.0030061, "phase": "main", "cell": "sonnet-medium", "task_id": "T29", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:29", "cost_usd": 0.0030061, "phase": "main", "cell": "sonnet-high", "task_id": "T29", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:29", "cost_usd": 0.0060122, "phase": "main", "cell": "opus-low", "task_id": "T29", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:29", "cost_usd": 0.0066922, "phase": "main", "cell": "opus-high", "task_id": "T29", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:30", "cost_usd": 0.0033261, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T29", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:30", "cost_usd": 0.003682, "phase": "main", "cell": "sonnet-off", "task_id": "T06", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:31", "cost_usd": 0.0037321, "phase": "main", "cell": "sonnet-low", "task_id": "T06", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:31", "cost_usd": 0.0036821, "phase": "main", "cell": "sonnet-high", "task_id": "T06", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:32", "cost_usd": 0.0037321, "phase": "main", "cell": "sonnet-medium", "task_id": "T06", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:32", "cost_usd": 0.0073842, "phase": "main", "cell": "opus-low", "task_id": "T06", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:33", "cost_usd": 0.0073842, "phase": "main", "cell": "opus-high", "task_id": "T06", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:33", "cost_usd": 0.0046221, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T06", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:34", "cost_usd": 0.0048741, "phase": "main", "cell": "sonnet-low", "task_id": "T30", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:34", "cost_usd": 0.004814, "phase": "main", "cell": "sonnet-off", "task_id": "T30", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:34", "cost_usd": 0.0048741, "phase": "main", "cell": "sonnet-medium", "task_id": "T30", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:36", "cost_usd": 0.0065641, "phase": "main", "cell": "sonnet-high", "task_id": "T30", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:37", "cost_usd": 0.0116682, "phase": "main", "cell": "opus-low", "task_id": "T30", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:37", "cost_usd": 0.003612, "phase": "main", "cell": "sonnet-off", "task_id": "T07", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:37", "cost_usd": 0.0128082, "phase": "main", "cell": "opus-high", "task_id": "T30", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:38", "cost_usd": 0.0082741, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T30", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:38", "cost_usd": 0.0036221, "phase": "main", "cell": "sonnet-low", "task_id": "T07", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:38", "cost_usd": 0.0036221, "phase": "main", "cell": "sonnet-medium", "task_id": "T07", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:39", "cost_usd": 0.0042421, "phase": "main", "cell": "sonnet-high", "task_id": "T07", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:39", "cost_usd": 0.0045621, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T07", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:40", "cost_usd": 0.0072442, "phase": "main", "cell": "opus-high", "task_id": "T07", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:40", "cost_usd": 0.0072442, "phase": "main", "cell": "opus-low", "task_id": "T07", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:41", "cost_usd": 0.004248, "phase": "main", "cell": "sonnet-off", "task_id": "T31", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:41", "cost_usd": 0.0042581, "phase": "main", "cell": "sonnet-low", "task_id": "T31", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:41", "cost_usd": 0.0042581, "phase": "main", "cell": "sonnet-medium", "task_id": "T31", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:41", "cost_usd": 0.0042581, "phase": "main", "cell": "sonnet-high", "task_id": "T31", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:43", "cost_usd": 0.0085362, "phase": "main", "cell": "opus-low", "task_id": "T31", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:43", "cost_usd": 0.0085362, "phase": "main", "cell": "opus-high", "task_id": "T31", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:43", "cost_usd": 0.00317, "phase": "main", "cell": "sonnet-off", "task_id": "T08", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:43", "cost_usd": 0.0058181, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T31", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:44", "cost_usd": 0.0031801, "phase": "main", "cell": "sonnet-low", "task_id": "T08", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:44", "cost_usd": 0.0031801, "phase": "main", "cell": "sonnet-medium", "task_id": "T08", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:45", "cost_usd": 0.0041101, "phase": "main", "cell": "sonnet-high", "task_id": "T08", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:45", "cost_usd": 0.0045501, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T08", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:46", "cost_usd": 0.0063602, "phase": "main", "cell": "opus-low", "task_id": "T08", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:46", "cost_usd": 0.0080602, "phase": "main", "cell": "opus-high", "task_id": "T08", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:47", "cost_usd": 0.004612, "phase": "main", "cell": "sonnet-off", "task_id": "T32", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:48", "cost_usd": 0.0046221, "phase": "main", "cell": "sonnet-low", "task_id": "T32", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:48", "cost_usd": 0.0046021, "phase": "main", "cell": "sonnet-medium", "task_id": "T32", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:48", "cost_usd": 0.0046021, "phase": "main", "cell": "sonnet-high", "task_id": "T32", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:49", "cost_usd": 0.0092442, "phase": "main", "cell": "opus-high", "task_id": "T32", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:50", "cost_usd": 0.0092442, "phase": "main", "cell": "opus-low", "task_id": "T32", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:50", "cost_usd": 0.00313, "phase": "main", "cell": "sonnet-off", "task_id": "T09", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:50", "cost_usd": 0.0064821, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T32", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:51", "cost_usd": 0.0031401, "phase": "main", "cell": "sonnet-medium", "task_id": "T09", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:51", "cost_usd": 0.0031401, "phase": "main", "cell": "sonnet-low", "task_id": "T09", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:51", "cost_usd": 0.0031401, "phase": "main", "cell": "sonnet-high", "task_id": "T09", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:52", "cost_usd": 0.0062802, "phase": "main", "cell": "opus-low", "task_id": "T09", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:53", "cost_usd": 0.0042401, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T09", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:53", "cost_usd": 0.0077002, "phase": "main", "cell": "opus-high", "task_id": "T09", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:53", "cost_usd": 0.004506, "phase": "main", "cell": "sonnet-off", "task_id": "T33", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:55", "cost_usd": 0.0045161, "phase": "main", "cell": "sonnet-low", "task_id": "T33", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:55", "cost_usd": 0.0045161, "phase": "main", "cell": "sonnet-medium", "task_id": "T33", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:56", "cost_usd": 0.0062461, "phase": "main", "cell": "sonnet-high", "task_id": "T33", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:57", "cost_usd": 0.0090522, "phase": "main", "cell": "opus-low", "task_id": "T33", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:57", "cost_usd": 0.0061561, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T33", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:58", "cost_usd": 0.003736, "phase": "main", "cell": "sonnet-off", "task_id": "T10", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:58", "cost_usd": 0.0116722, "phase": "main", "cell": "opus-high", "task_id": "T33", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:06:59", "cost_usd": 0.0037361, "phase": "main", "cell": "sonnet-low", "task_id": "T10", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:06:59", "cost_usd": 0.0037361, "phase": "main", "cell": "sonnet-medium", "task_id": "T10", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:00", "cost_usd": 0.0037361, "phase": "main", "cell": "sonnet-high", "task_id": "T10", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:00", "cost_usd": 0.0075722, "phase": "main", "cell": "opus-low", "task_id": "T10", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:00", "cost_usd": 0.0074922, "phase": "main", "cell": "opus-high", "task_id": "T10", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:01", "cost_usd": 0.0046761, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T10", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:02", "cost_usd": 0.005706, "phase": "main", "cell": "sonnet-off", "task_id": "T34", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:03", "cost_usd": 0.0057061, "phase": "main", "cell": "sonnet-low", "task_id": "T34", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:03", "cost_usd": 0.0057061, "phase": "main", "cell": "sonnet-medium", "task_id": "T34", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:05", "cost_usd": 0.0083461, "phase": "main", "cell": "sonnet-high", "task_id": "T34", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:05", "cost_usd": 0.0114122, "phase": "main", "cell": "opus-low", "task_id": "T34", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:07", "cost_usd": 0.0092861, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T34", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:07", "cost_usd": 0.0146922, "phase": "main", "cell": "opus-high", "task_id": "T34", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:07", "cost_usd": 0.00357, "phase": "main", "cell": "sonnet-off", "task_id": "T11", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:07", "cost_usd": 0.0035801, "phase": "main", "cell": "sonnet-low", "task_id": "T11", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:09", "cost_usd": 0.0035801, "phase": "main", "cell": "sonnet-high", "task_id": "T11", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:09", "cost_usd": 0.0071602, "phase": "main", "cell": "opus-low", "task_id": "T11", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:09", "cost_usd": 0.0035801, "phase": "main", "cell": "sonnet-medium", "task_id": "T11", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:09", "cost_usd": 0.0042101, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T11", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:10", "cost_usd": 0.002712, "phase": "main", "cell": "sonnet-off", "task_id": "T35", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:10", "cost_usd": 0.0071602, "phase": "main", "cell": "opus-high", "task_id": "T11", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:10", "cost_usd": 0.0027021, "phase": "main", "cell": "sonnet-low", "task_id": "T35", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:11", "cost_usd": 0.0027021, "phase": "main", "cell": "sonnet-medium", "task_id": "T35", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:12", "cost_usd": 0.0054042, "phase": "main", "cell": "opus-low", "task_id": "T35", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:12", "cost_usd": 0.0027021, "phase": "main", "cell": "sonnet-high", "task_id": "T35", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:12", "cost_usd": 0.0060442, "phase": "main", "cell": "opus-high", "task_id": "T35", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:12", "cost_usd": 0.0031621, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T35", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:13", "cost_usd": 0.0029321, "phase": "main", "cell": "sonnet-low", "task_id": "T12", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:13", "cost_usd": 0.0029321, "phase": "main", "cell": "sonnet-medium", "task_id": "T12", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:13", "cost_usd": 0.002942, "phase": "main", "cell": "sonnet-off", "task_id": "T12", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:14", "cost_usd": 0.0040721, "phase": "main", "cell": "sonnet-high", "task_id": "T12", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:14", "cost_usd": 0.0046121, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T12", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:15", "cost_usd": 0.0076042, "phase": "main", "cell": "opus-low", "task_id": "T12", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:15", "cost_usd": 0.0079242, "phase": "main", "cell": "opus-high", "task_id": "T12", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:16", "cost_usd": 0.004352, "phase": "main", "cell": "sonnet-off", "task_id": "T36", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:17", "cost_usd": 0.0043521, "phase": "main", "cell": "sonnet-low", "task_id": "T36", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:18", "cost_usd": 0.0063821, "phase": "main", "cell": "sonnet-medium", "task_id": "T36", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:19", "cost_usd": 0.0067421, "phase": "main", "cell": "sonnet-high", "task_id": "T36", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:20", "cost_usd": 0.0088042, "phase": "main", "cell": "opus-low", "task_id": "T36", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:20", "cost_usd": 0.0071221, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T36", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:20", "cost_usd": 0.002968, "phase": "main", "cell": "sonnet-off", "task_id": "T13", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:21", "cost_usd": 0.0029781, "phase": "main", "cell": "sonnet-low", "task_id": "T13", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:21", "cost_usd": 0.0029781, "phase": "main", "cell": "sonnet-medium", "task_id": "T13", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:22", "cost_usd": 0.0029781, "phase": "main", "cell": "sonnet-high", "task_id": "T13", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:22", "cost_usd": 0.0115242, "phase": "main", "cell": "opus-high", "task_id": "T36", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:23", "cost_usd": 0.0059562, "phase": "main", "cell": "opus-high", "task_id": "T13", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:23", "cost_usd": 0.0059562, "phase": "main", "cell": "opus-low", "task_id": "T13", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:24", "cost_usd": 0.0040781, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T13", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:24", "cost_usd": 0.004176, "phase": "main", "cell": "sonnet-off", "task_id": "T37", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:25", "cost_usd": 0.0041761, "phase": "main", "cell": "sonnet-low", "task_id": "T37", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:25", "cost_usd": 0.0041761, "phase": "main", "cell": "sonnet-medium", "task_id": "T37", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:26", "cost_usd": 0.0041761, "phase": "main", "cell": "sonnet-high", "task_id": "T37", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:27", "cost_usd": 0.0083722, "phase": "main", "cell": "opus-low", "task_id": "T37", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:27", "cost_usd": 0.0083722, "phase": "main", "cell": "opus-high", "task_id": "T37", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:27", "cost_usd": 0.0060461, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T37", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:28", "cost_usd": 0.003492, "phase": "main", "cell": "sonnet-off", "task_id": "T14", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:28", "cost_usd": 0.0035421, "phase": "main", "cell": "sonnet-low", "task_id": "T14", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:28", "cost_usd": 0.0035421, "phase": "main", "cell": "sonnet-medium", "task_id": "T14", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:28", "cost_usd": 0.0035421, "phase": "main", "cell": "sonnet-high", "task_id": "T14", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:29", "cost_usd": 0.0046521, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T14", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:30", "cost_usd": 0.0070842, "phase": "main", "cell": "opus-low", "task_id": "T14", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:30", "cost_usd": 0.0070042, "phase": "main", "cell": "opus-high", "task_id": "T14", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:30", "cost_usd": 0.004792, "phase": "main", "cell": "sonnet-off", "task_id": "T38", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:31", "cost_usd": 0.0048021, "phase": "main", "cell": "sonnet-low", "task_id": "T38", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:31", "cost_usd": 0.0048021, "phase": "main", "cell": "sonnet-medium", "task_id": "T38", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:31", "cost_usd": 0.0047821, "phase": "main", "cell": "sonnet-high", "task_id": "T38", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:33", "cost_usd": 0.0067621, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T38", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:33", "cost_usd": 0.0096042, "phase": "main", "cell": "opus-low", "task_id": "T38", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:33", "cost_usd": 0.0096042, "phase": "main", "cell": "opus-high", "task_id": "T38", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:34", "cost_usd": 0.003446, "phase": "main", "cell": "sonnet-off", "task_id": "T15", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:34", "cost_usd": 0.0034561, "phase": "main", "cell": "sonnet-medium", "task_id": "T15", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:35", "cost_usd": 0.0034561, "phase": "main", "cell": "sonnet-low", "task_id": "T15", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:35", "cost_usd": 0.0034561, "phase": "main", "cell": "sonnet-high", "task_id": "T15", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:36", "cost_usd": 0.0069122, "phase": "main", "cell": "opus-low", "task_id": "T15", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:36", "cost_usd": 0.0069122, "phase": "main", "cell": "opus-high", "task_id": "T15", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:36", "cost_usd": 0.0040361, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T15", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:37", "cost_usd": 0.004256, "phase": "main", "cell": "sonnet-off", "task_id": "T39", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:38", "cost_usd": 0.0042461, "phase": "main", "cell": "sonnet-low", "task_id": "T39", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:38", "cost_usd": 0.0042461, "phase": "main", "cell": "sonnet-medium", "task_id": "T39", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:40", "cost_usd": 0.0084922, "phase": "main", "cell": "opus-low", "task_id": "T39", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:40", "cost_usd": 0.0060961, "phase": "main", "cell": "sonnet-high", "task_id": "T39", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:40", "cost_usd": 0.0064361, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T39", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:41", "cost_usd": 0.0028601, "phase": "main", "cell": "sonnet-low", "task_id": "T16", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:41", "cost_usd": 0.0028601, "phase": "main", "cell": "sonnet-medium", "task_id": "T16", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:41", "cost_usd": 0.00286, "phase": "main", "cell": "sonnet-off", "task_id": "T16", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:42", "cost_usd": 0.0131922, "phase": "main", "cell": "opus-high", "task_id": "T39", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:42", "cost_usd": 0.0057202, "phase": "main", "cell": "opus-low", "task_id": "T16", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:43", "cost_usd": 0.0043401, "phase": "main", "cell": "sonnet-high", "task_id": "T16", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:43", "cost_usd": 0.0075802, "phase": "main", "cell": "opus-high", "task_id": "T16", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:43", "cost_usd": 0.0045601, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T16", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:45", "cost_usd": 0.006004, "phase": "main", "cell": "sonnet-off", "task_id": "T40", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:46", "cost_usd": 0.0082241, "phase": "main", "cell": "sonnet-low", "task_id": "T40", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:47", "cost_usd": 0.0082941, "phase": "main", "cell": "sonnet-medium", "task_id": "T40", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:48", "cost_usd": 0.0088341, "phase": "main", "cell": "sonnet-high", "task_id": "T40", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:49", "cost_usd": 0.002888, "phase": "main", "cell": "sonnet-off", "task_id": "T17", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:49", "cost_usd": 0.0100441, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T40", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:49", "cost_usd": 0.0120082, "phase": "main", "cell": "opus-low", "task_id": "T40", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:49", "cost_usd": 0.0028981, "phase": "main", "cell": "sonnet-low", "task_id": "T17", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:50", "cost_usd": 0.0028981, "phase": "main", "cell": "sonnet-high", "task_id": "T17", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:50", "cost_usd": 0.0028981, "phase": "main", "cell": "sonnet-medium", "task_id": "T17", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:51", "cost_usd": 0.0037681, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T17", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:51", "cost_usd": 0.0057962, "phase": "main", "cell": "opus-low", "task_id": "T17", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:51", "cost_usd": 0.0159882, "phase": "main", "cell": "opus-high", "task_id": "T40", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:52", "cost_usd": 0.0076962, "phase": "main", "cell": "opus-high", "task_id": "T17", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:52", "cost_usd": 0.00286, "phase": "main", "cell": "sonnet-off", "task_id": "T41", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:52", "cost_usd": 0.0028701, "phase": "main", "cell": "sonnet-low", "task_id": "T41", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:53", "cost_usd": 0.0057402, "phase": "main", "cell": "opus-low", "task_id": "T41", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:53", "cost_usd": 0.0028701, "phase": "main", "cell": "sonnet-medium", "task_id": "T41", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:53", "cost_usd": 0.0028701, "phase": "main", "cell": "sonnet-high", "task_id": "T41", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:54", "cost_usd": 0.0065602, "phase": "main", "cell": "opus-high", "task_id": "T41", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:54", "cost_usd": 0.0037601, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T41", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:55", "cost_usd": 0.00351, "phase": "main", "cell": "sonnet-off", "task_id": "T18", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:55", "cost_usd": 0.0035101, "phase": "main", "cell": "sonnet-low", "task_id": "T18", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:56", "cost_usd": 0.0035101, "phase": "main", "cell": "sonnet-high", "task_id": "T18", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:56", "cost_usd": 0.0070402, "phase": "main", "cell": "opus-low", "task_id": "T18", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:56", "cost_usd": 0.0035101, "phase": "main", "cell": "sonnet-medium", "task_id": "T18", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:57", "cost_usd": 0.0045201, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T18", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:58", "cost_usd": 0.0070402, "phase": "main", "cell": "opus-high", "task_id": "T18", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:07:58", "cost_usd": 0.0043341, "phase": "main", "cell": "sonnet-low", "task_id": "T42", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:58", "cost_usd": 0.0043341, "phase": "main", "cell": "sonnet-medium", "task_id": "T42", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:07:59", "cost_usd": 0.004274, "phase": "main", "cell": "sonnet-off", "task_id": "T42", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:00", "cost_usd": 0.0086682, "phase": "main", "cell": "opus-low", "task_id": "T42", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:01", "cost_usd": 0.0067641, "phase": "main", "cell": "sonnet-high", "task_id": "T42", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:01", "cost_usd": 0.0071041, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T42", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:01", "cost_usd": 0.0114682, "phase": "main", "cell": "opus-high", "task_id": "T42", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:02", "cost_usd": 0.003758, "phase": "main", "cell": "sonnet-off", "task_id": "T19", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:02", "cost_usd": 0.0037681, "phase": "main", "cell": "sonnet-low", "task_id": "T19", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:02", "cost_usd": 0.0037681, "phase": "main", "cell": "sonnet-medium", "task_id": "T19", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:02", "cost_usd": 0.0037681, "phase": "main", "cell": "sonnet-high", "task_id": "T19", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:03", "cost_usd": 0.0043381, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T19", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:03", "cost_usd": 0.0075362, "phase": "main", "cell": "opus-low", "task_id": "T19", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:03", "cost_usd": 0.0075362, "phase": "main", "cell": "opus-high", "task_id": "T19", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:05", "cost_usd": 0.004556, "phase": "main", "cell": "sonnet-off", "task_id": "T43", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:05", "cost_usd": 0.0045561, "phase": "main", "cell": "sonnet-medium", "task_id": "T43", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:05", "cost_usd": 0.0045561, "phase": "main", "cell": "sonnet-low", "task_id": "T43", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:06", "cost_usd": 0.0057261, "phase": "main", "cell": "sonnet-high", "task_id": "T43", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:07", "cost_usd": 0.0091322, "phase": "main", "cell": "opus-low", "task_id": "T43", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:07", "cost_usd": 0.0091322, "phase": "main", "cell": "opus-high", "task_id": "T43", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:08", "cost_usd": 0.00324, "phase": "main", "cell": "sonnet-off", "task_id": "T20", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:08", "cost_usd": 0.0059461, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T43", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:08", "cost_usd": 0.0032501, "phase": "main", "cell": "sonnet-low", "task_id": "T20", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:08", "cost_usd": 0.0032501, "phase": "main", "cell": "sonnet-medium", "task_id": "T20", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:09", "cost_usd": 0.0041601, "phase": "main", "cell": "sonnet-high", "task_id": "T20", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:09", "cost_usd": 0.0065002, "phase": "main", "cell": "opus-low", "task_id": "T20", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:09", "cost_usd": 0.0044701, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T20", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:10", "cost_usd": 0.0081602, "phase": "main", "cell": "opus-high", "task_id": "T20", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:11", "cost_usd": 0.004456, "phase": "main", "cell": "sonnet-off", "task_id": "T44", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:11", "cost_usd": 0.0044461, "phase": "main", "cell": "sonnet-low", "task_id": "T44", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:12", "cost_usd": 0.0044461, "phase": "main", "cell": "sonnet-medium", "task_id": "T44", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:12", "cost_usd": 0.0044461, "phase": "main", "cell": "sonnet-high", "task_id": "T44", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:13", "cost_usd": 0.0089322, "phase": "main", "cell": "opus-low", "task_id": "T44", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:13", "cost_usd": 0.003114, "phase": "main", "cell": "sonnet-off", "task_id": "T21", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:13", "cost_usd": 0.0089322, "phase": "main", "cell": "opus-high", "task_id": "T44", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:14", "cost_usd": 0.0063761, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T44", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:15", "cost_usd": 0.0031241, "phase": "main", "cell": "sonnet-medium", "task_id": "T21", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:15", "cost_usd": 0.0031241, "phase": "main", "cell": "sonnet-low", "task_id": "T21", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:15", "cost_usd": 0.0031241, "phase": "main", "cell": "sonnet-high", "task_id": "T21", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:16", "cost_usd": 0.0062482, "phase": "main", "cell": "opus-low", "task_id": "T21", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:16", "cost_usd": 0.0062482, "phase": "main", "cell": "opus-high", "task_id": "T21", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:17", "cost_usd": 0.004332, "phase": "main", "cell": "sonnet-off", "task_id": "T45", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:17", "cost_usd": 0.0042341, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T21", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:18", "cost_usd": 0.0043221, "phase": "main", "cell": "sonnet-medium", "task_id": "T45", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:18", "cost_usd": 0.0043221, "phase": "main", "cell": "sonnet-low", "task_id": "T45", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:20", "cost_usd": 0.0058221, "phase": "main", "cell": "sonnet-high", "task_id": "T45", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:20", "cost_usd": 0.0086642, "phase": "main", "cell": "opus-low", "task_id": "T45", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:20", "cost_usd": 0.0104642, "phase": "main", "cell": "opus-high", "task_id": "T45", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:21", "cost_usd": 0.0066221, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T45", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:21", "cost_usd": 0.003694, "phase": "main", "cell": "sonnet-off", "task_id": "T22", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:22", "cost_usd": 0.0036941, "phase": "main", "cell": "sonnet-low", "task_id": "T22", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:22", "cost_usd": 0.0036941, "phase": "main", "cell": "sonnet-medium", "task_id": "T22", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:23", "cost_usd": 0.0037041, "phase": "main", "cell": "sonnet-high", "task_id": "T22", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:24", "cost_usd": 0.0074082, "phase": "main", "cell": "opus-low", "task_id": "T22", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:24", "cost_usd": 0.0047241, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T22", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:25", "cost_usd": 0.005342, "phase": "main", "cell": "sonnet-off", "task_id": "T46", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:25", "cost_usd": 0.0086282, "phase": "main", "cell": "opus-high", "task_id": "T22", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:26", "cost_usd": 0.0053521, "phase": "main", "cell": "sonnet-low", "task_id": "T46", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:26", "cost_usd": 0.0053521, "phase": "main", "cell": "sonnet-medium", "task_id": "T46", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:28", "cost_usd": 0.0108042, "phase": "main", "cell": "opus-low", "task_id": "T46", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:28", "cost_usd": 0.0078821, "phase": "main", "cell": "sonnet-high", "task_id": "T46", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:29", "cost_usd": 0.0081521, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T46", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:29", "cost_usd": 0.003302, "phase": "main", "cell": "sonnet-off", "task_id": "T23", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:29", "cost_usd": 0.0141442, "phase": "main", "cell": "opus-high", "task_id": "T46", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:30", "cost_usd": 0.0033121, "phase": "main", "cell": "sonnet-low", "task_id": "T23", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:31", "cost_usd": 0.0033121, "phase": "main", "cell": "sonnet-medium", "task_id": "T23", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:31", "cost_usd": 0.0033121, "phase": "main", "cell": "sonnet-high", "task_id": "T23", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:31", "cost_usd": 0.0066242, "phase": "main", "cell": "opus-low", "task_id": "T23", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:32", "cost_usd": 0.0042421, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T23", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:32", "cost_usd": 0.0066242, "phase": "main", "cell": "opus-high", "task_id": "T23", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:32", "cost_usd": 0.00281, "phase": "main", "cell": "sonnet-off", "task_id": "T47", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:33", "cost_usd": 0.0028201, "phase": "main", "cell": "sonnet-low", "task_id": "T47", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:33", "cost_usd": 0.0028201, "phase": "main", "cell": "sonnet-medium", "task_id": "T47", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:34", "cost_usd": 0.0056402, "phase": "main", "cell": "opus-low", "task_id": "T47", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:34", "cost_usd": 0.0056402, "phase": "main", "cell": "opus-high", "task_id": "T47", "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:08:34", "cost_usd": 0.0028201, "phase": "main", "cell": "sonnet-high", "task_id": "T47", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:08:34", "cost_usd": 0.0037701, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T47", "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:25", "cost_usd": 0.005154, "phase": "main", "cell": "sonnet-off", "task_id": "T48", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:26", "cost_usd": 0.0058541, "phase": "main", "cell": "sonnet-low", "task_id": "T48", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:27", "cost_usd": 0.0085141, "phase": "main", "cell": "sonnet-high", "task_id": "T48", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:27", "cost_usd": 0.0085741, "phase": "main", "cell": "sonnet-medium", "task_id": "T48", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:30", "cost_usd": 0.0089741, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T48", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:30", "cost_usd": 0.00615, "phase": "main", "cell": "sonnet-off", "task_id": "T49", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:31", "cost_usd": 0.0155082, "phase": "main", "cell": "opus-low", "task_id": "T48", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:32", "cost_usd": 0.0164282, "phase": "main", "cell": "opus-high", "task_id": "T48", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:32", "cost_usd": 0.0061301, "phase": "main", "cell": "sonnet-low", "task_id": "T49", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:32", "cost_usd": 0.0061301, "phase": "main", "cell": "sonnet-medium", "task_id": "T49", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:34", "cost_usd": 0.0084701, "phase": "main", "cell": "sonnet-high", "task_id": "T49", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:35", "cost_usd": 0.0123802, "phase": "main", "cell": "opus-low", "task_id": "T49", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:36", "cost_usd": 0.0096001, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T49", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:37", "cost_usd": 0.00572, "phase": "main", "cell": "sonnet-off", "task_id": "T50", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:37", "cost_usd": 0.0169602, "phase": "main", "cell": "opus-high", "task_id": "T49", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:37", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-low", "task_id": "T50", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:38", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-medium", "task_id": "T50", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:40", "cost_usd": 0.0115202, "phase": "main", "cell": "opus-low", "task_id": "T50", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:41", "cost_usd": 0.0082201, "phase": "main", "cell": "sonnet-high", "task_id": "T50", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:41", "cost_usd": 0.002936, "phase": "main", "cell": "sonnet-off", "task_id": "T51", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:41", "cost_usd": 0.0137802, "phase": "main", "cell": "opus-high", "task_id": "T50", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:42", "cost_usd": 0.0089301, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T50", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:43", "cost_usd": 0.0041761, "phase": "main", "cell": "sonnet-medium", "task_id": "T51", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:44", "cost_usd": 0.0043061, "phase": "main", "cell": "sonnet-low", "task_id": "T51", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:44", "cost_usd": 0.0042861, "phase": "main", "cell": "sonnet-high", "task_id": "T51", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:45", "cost_usd": 0.0047761, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T51", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:45", "cost_usd": 0.0077922, "phase": "main", "cell": "opus-low", "task_id": "T51", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:45", "cost_usd": 0.0080122, "phase": "main", "cell": "opus-high", "task_id": "T51", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:46", "cost_usd": 0.005126, "phase": "main", "cell": "sonnet-off", "task_id": "T52", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:47", "cost_usd": 0.0058361, "phase": "main", "cell": "sonnet-low", "task_id": "T52", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:49", "cost_usd": 0.0081061, "phase": "main", "cell": "sonnet-medium", "task_id": "T52", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:49", "cost_usd": 0.0080861, "phase": "main", "cell": "sonnet-high", "task_id": "T52", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:50", "cost_usd": 0.0088961, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T52", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:50", "cost_usd": 0.0116922, "phase": "main", "cell": "opus-low", "task_id": "T52", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:51", "cost_usd": 0.005794, "phase": "main", "cell": "sonnet-off", "task_id": "T53", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:52", "cost_usd": 0.0058041, "phase": "main", "cell": "sonnet-low", "task_id": "T53", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:53", "cost_usd": 0.0058041, "phase": "main", "cell": "sonnet-medium", "task_id": "T53", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:54", "cost_usd": 0.0160322, "phase": "main", "cell": "opus-high", "task_id": "T52", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:55", "cost_usd": 0.0085641, "phase": "main", "cell": "sonnet-high", "task_id": "T53", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:57", "cost_usd": 0.0117282, "phase": "main", "cell": "opus-low", "task_id": "T53", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:57", "cost_usd": 0.0087541, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T53", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:58", "cost_usd": 0.005924, "phase": "main", "cell": "sonnet-off", "task_id": "T54", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:12:58", "cost_usd": 0.0161682, "phase": "main", "cell": "opus-high", "task_id": "T53", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:12:59", "cost_usd": 0.0059341, "phase": "main", "cell": "sonnet-low", "task_id": "T54", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:00", "cost_usd": 0.0059041, "phase": "main", "cell": "sonnet-medium", "task_id": "T54", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:02", "cost_usd": 0.0081941, "phase": "main", "cell": "sonnet-high", "task_id": "T54", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:02", "cost_usd": 0.0118682, "phase": "main", "cell": "opus-low", "task_id": "T54", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:02", "cost_usd": 0.0088541, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T54", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:03", "cost_usd": 0.002714, "phase": "main", "cell": "sonnet-off", "task_id": "T55", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:03", "cost_usd": 0.0027041, "phase": "main", "cell": "sonnet-low", "task_id": "T55", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:04", "cost_usd": 0.0156682, "phase": "main", "cell": "opus-high", "task_id": "T54", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:05", "cost_usd": 0.0038541, "phase": "main", "cell": "sonnet-high", "task_id": "T55", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:05", "cost_usd": 0.0041441, "phase": "main", "cell": "sonnet-medium", "task_id": "T55", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:05", "cost_usd": 0.0075882, "phase": "main", "cell": "opus-low", "task_id": "T55", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:06", "cost_usd": 0.0042741, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T55", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:07", "cost_usd": 0.0082482, "phase": "main", "cell": "opus-high", "task_id": "T55", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:07", "cost_usd": 0.005472, "phase": "main", "cell": "sonnet-off", "task_id": "T56", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:07", "cost_usd": 0.0054821, "phase": "main", "cell": "sonnet-low", "task_id": "T56", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:08", "cost_usd": 0.0054921, "phase": "main", "cell": "sonnet-medium", "task_id": "T56", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:11", "cost_usd": 0.0085421, "phase": "main", "cell": "sonnet-high", "task_id": "T56", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:12", "cost_usd": 0.0136642, "phase": "main", "cell": "opus-low", "task_id": "T56", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:12", "cost_usd": 0.0149242, "phase": "main", "cell": "opus-high", "task_id": "T56", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:12", "cost_usd": 0.0098821, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T56", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:13", "cost_usd": 0.00574, "phase": "main", "cell": "sonnet-off", "task_id": "T57", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:15", "cost_usd": 0.0057501, "phase": "main", "cell": "sonnet-medium", "task_id": "T57", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:15", "cost_usd": 0.0057501, "phase": "main", "cell": "sonnet-low", "task_id": "T57", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:17", "cost_usd": 0.0083801, "phase": "main", "cell": "sonnet-high", "task_id": "T57", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:17", "cost_usd": 0.0088501, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T57", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:18", "cost_usd": 0.0115802, "phase": "main", "cell": "opus-low", "task_id": "T57", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:19", "cost_usd": 0.0059, "phase": "main", "cell": "sonnet-off", "task_id": "T58", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:19", "cost_usd": 0.0159002, "phase": "main", "cell": "opus-high", "task_id": "T57", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:20", "cost_usd": 0.0059001, "phase": "main", "cell": "sonnet-low", "task_id": "T58", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:20", "cost_usd": 0.0059001, "phase": "main", "cell": "sonnet-medium", "task_id": "T58", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:22", "cost_usd": 0.0118602, "phase": "main", "cell": "opus-low", "task_id": "T58", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:22", "cost_usd": 0.0078801, "phase": "main", "cell": "sonnet-high", "task_id": "T58", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:23", "cost_usd": 0.0088601, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T58", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:23", "cost_usd": 0.003022, "phase": "main", "cell": "sonnet-off", "task_id": "T59", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:24", "cost_usd": 0.0160202, "phase": "main", "cell": "opus-high", "task_id": "T58", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:24", "cost_usd": 0.0030121, "phase": "main", "cell": "sonnet-low", "task_id": "T59", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:26", "cost_usd": 0.0088442, "phase": "main", "cell": "opus-low", "task_id": "T59", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:26", "cost_usd": 0.0046221, "phase": "main", "cell": "sonnet-high", "task_id": "T59", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:26", "cost_usd": 0.0047421, "phase": "main", "cell": "sonnet-medium", "task_id": "T59", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:26", "cost_usd": 0.0047821, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T59", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:28", "cost_usd": 0.0091242, "phase": "main", "cell": "opus-high", "task_id": "T59", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:29", "cost_usd": 0.005578, "phase": "main", "cell": "sonnet-off", "task_id": "T60", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:30", "cost_usd": 0.0083381, "phase": "main", "cell": "sonnet-low", "task_id": "T60", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:30", "cost_usd": 0.0081681, "phase": "main", "cell": "sonnet-medium", "task_id": "T60", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:33", "cost_usd": 0.0112362, "phase": "main", "cell": "opus-low", "task_id": "T60", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:33", "cost_usd": 0.0089381, "phase": "main", "cell": "sonnet-high", "task_id": "T60", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:34", "cost_usd": 0.0091181, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T60", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:34", "cost_usd": 0.0147562, "phase": "main", "cell": "opus-high", "task_id": "T60", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:35", "cost_usd": 0.0060361, "phase": "main", "cell": "sonnet-low", "task_id": "T61", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:35", "cost_usd": 0.006036, "phase": "main", "cell": "sonnet-off", "task_id": "T61", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:36", "cost_usd": 0.0060361, "phase": "main", "cell": "sonnet-medium", "task_id": "T61", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:38", "cost_usd": 0.0121522, "phase": "main", "cell": "opus-low", "task_id": "T61", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:38", "cost_usd": 0.0088061, "phase": "main", "cell": "sonnet-high", "task_id": "T61", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:40", "cost_usd": 0.00572, "phase": "main", "cell": "sonnet-off", "task_id": "T62", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:40", "cost_usd": 0.0096761, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T61", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:40", "cost_usd": 0.0166922, "phase": "main", "cell": "opus-high", "task_id": "T61", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:41", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-low", "task_id": "T62", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:42", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-medium", "task_id": "T62", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:44", "cost_usd": 0.0115202, "phase": "main", "cell": "opus-low", "task_id": "T62", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:44", "cost_usd": 0.0082501, "phase": "main", "cell": "sonnet-high", "task_id": "T62", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:45", "cost_usd": 0.0085201, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T62", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:45", "cost_usd": 0.003008, "phase": "main", "cell": "sonnet-off", "task_id": "T63", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:45", "cost_usd": 0.0029981, "phase": "main", "cell": "sonnet-low", "task_id": "T63", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:46", "cost_usd": 0.0150202, "phase": "main", "cell": "opus-high", "task_id": "T62", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:47", "cost_usd": 0.0042081, "phase": "main", "cell": "sonnet-medium", "task_id": "T63", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:48", "cost_usd": 0.0043681, "phase": "main", "cell": "sonnet-high", "task_id": "T63", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:48", "cost_usd": 0.0084762, "phase": "main", "cell": "opus-low", "task_id": "T63", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:48", "cost_usd": 0.0047081, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T63", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:49", "cost_usd": 0.0094962, "phase": "main", "cell": "opus-high", "task_id": "T63", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:50", "cost_usd": 0.0058421, "phase": "main", "cell": "sonnet-low", "task_id": "T64", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:50", "cost_usd": 0.0058021, "phase": "main", "cell": "sonnet-medium", "task_id": "T64", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:50", "cost_usd": 0.005792, "phase": "main", "cell": "sonnet-off", "task_id": "T64", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:53", "cost_usd": 0.0081321, "phase": "main", "cell": "sonnet-high", "task_id": "T64", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:53", "cost_usd": 0.0116842, "phase": "main", "cell": "opus-low", "task_id": "T64", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:55", "cost_usd": 0.0154042, "phase": "main", "cell": "opus-high", "task_id": "T64", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:55", "cost_usd": 0.0099221, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T64", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:55", "cost_usd": 0.005788, "phase": "main", "cell": "sonnet-off", "task_id": "T65", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:56", "cost_usd": 0.0057781, "phase": "main", "cell": "sonnet-low", "task_id": "T65", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:57", "cost_usd": 0.0057781, "phase": "main", "cell": "sonnet-medium", "task_id": "T65", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:59", "cost_usd": 0.0116762, "phase": "main", "cell": "opus-low", "task_id": "T65", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:13:59", "cost_usd": 0.0089981, "phase": "main", "cell": "sonnet-high", "task_id": "T65", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:13:59", "cost_usd": 0.0085981, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T65", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:01", "cost_usd": 0.0054501, "phase": "main", "cell": "sonnet-low", "task_id": "T66", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:01", "cost_usd": 0.0054501, "phase": "main", "cell": "sonnet-medium", "task_id": "T66", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:01", "cost_usd": 0.00551, "phase": "main", "cell": "sonnet-off", "task_id": "T66", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:02", "cost_usd": 0.0166962, "phase": "main", "cell": "opus-high", "task_id": "T65", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:04", "cost_usd": 0.0079401, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T66", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:04", "cost_usd": 0.0075401, "phase": "main", "cell": "sonnet-high", "task_id": "T66", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:04", "cost_usd": 0.0109602, "phase": "main", "cell": "opus-low", "task_id": "T66", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:05", "cost_usd": 0.002812, "phase": "main", "cell": "sonnet-off", "task_id": "T67", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:06", "cost_usd": 0.0028021, "phase": "main", "cell": "sonnet-low", "task_id": "T67", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:06", "cost_usd": 0.0152602, "phase": "main", "cell": "opus-high", "task_id": "T66", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:07", "cost_usd": 0.0042721, "phase": "main", "cell": "sonnet-medium", "task_id": "T67", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:08", "cost_usd": 0.0041521, "phase": "main", "cell": "sonnet-high", "task_id": "T67", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:08", "cost_usd": 0.0049121, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T67", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:09", "cost_usd": 0.0086242, "phase": "main", "cell": "opus-high", "task_id": "T67", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:10", "cost_usd": 0.0080042, "phase": "main", "cell": "opus-low", "task_id": "T67", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:11", "cost_usd": 0.005914, "phase": "main", "cell": "sonnet-off", "task_id": "T68", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:11", "cost_usd": 0.0059741, "phase": "main", "cell": "sonnet-low", "task_id": "T68", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:14", "cost_usd": 0.0088241, "phase": "main", "cell": "sonnet-medium", "task_id": "T68", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:14", "cost_usd": 0.0085541, "phase": "main", "cell": "sonnet-high", "task_id": "T68", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:14", "cost_usd": 0.0119482, "phase": "main", "cell": "opus-low", "task_id": "T68", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:16", "cost_usd": 0.0094941, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T68", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:17", "cost_usd": 0.00594, "phase": "main", "cell": "sonnet-off", "task_id": "T69", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:17", "cost_usd": 0.0059501, "phase": "main", "cell": "sonnet-low", "task_id": "T69", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:18", "cost_usd": 0.0059501, "phase": "main", "cell": "sonnet-medium", "task_id": "T69", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:18", "cost_usd": 0.0162082, "phase": "main", "cell": "opus-high", "task_id": "T68", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:21", "cost_usd": 0.0086901, "phase": "main", "cell": "sonnet-high", "task_id": "T69", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:21", "cost_usd": 0.0120202, "phase": "main", "cell": "opus-low", "task_id": "T69", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:22", "cost_usd": 0.0102401, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T69", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:23", "cost_usd": 0.0165202, "phase": "main", "cell": "opus-high", "task_id": "T69", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:23", "cost_usd": 0.0055801, "phase": "main", "cell": "sonnet-low", "task_id": "T70", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:23", "cost_usd": 0.00562, "phase": "main", "cell": "sonnet-off", "task_id": "T70", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:25", "cost_usd": 0.0075401, "phase": "main", "cell": "sonnet-medium", "task_id": "T70", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:26", "cost_usd": 0.0112202, "phase": "main", "cell": "opus-low", "task_id": "T70", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:26", "cost_usd": 0.0081401, "phase": "main", "cell": "sonnet-high", "task_id": "T70", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:27", "cost_usd": 0.0028781, "phase": "main", "cell": "sonnet-low", "task_id": "T71", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:27", "cost_usd": 0.0089101, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T70", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:27", "cost_usd": 0.002868, "phase": "main", "cell": "sonnet-off", "task_id": "T71", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:28", "cost_usd": 0.0039681, "phase": "main", "cell": "sonnet-high", "task_id": "T71", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:29", "cost_usd": 0.0042481, "phase": "main", "cell": "sonnet-medium", "task_id": "T71", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:29", "cost_usd": 0.0159202, "phase": "main", "cell": "opus-high", "task_id": "T70", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:30", "cost_usd": 0.0057981, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T71", "repeat": 1, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:31", "cost_usd": 0.0084762, "phase": "main", "cell": "opus-low", "task_id": "T71", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:32", "cost_usd": 0.0096362, "phase": "main", "cell": "opus-high", "task_id": "T71", "repeat": 1, "model": "claude-opus-5-5"}
+{"ts": "2026-12-11T14:14:52", "cost_usd": 0.005154, "phase": "main", "cell": "sonnet-off", "task_id": "T48", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:52", "cost_usd": 0.0058541, "phase": "main", "cell": "sonnet-low", "task_id": "T48", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:54", "cost_usd": 0.0082241, "phase": "main", "cell": "sonnet-medium", "task_id": "T48", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:54", "cost_usd": 0.0089341, "phase": "main", "cell": "sonnet-high", "task_id": "T48", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:55", "cost_usd": 0.00615, "phase": "main", "cell": "sonnet-off", "task_id": "T49", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:56", "cost_usd": 0.0061301, "phase": "main", "cell": "sonnet-low", "task_id": "T49", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:56", "cost_usd": 0.0094741, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T48", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:58", "cost_usd": 0.0084101, "phase": "main", "cell": "sonnet-medium", "task_id": "T49", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:59", "cost_usd": 0.0086601, "phase": "main", "cell": "sonnet-high", "task_id": "T49", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:14:59", "cost_usd": 0.00573, "phase": "main", "cell": "sonnet-off", "task_id": "T50", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:00", "cost_usd": 0.0100201, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T49", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:00", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-low", "task_id": "T50", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:01", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-medium", "task_id": "T50", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:01", "cost_usd": 0.002936, "phase": "main", "cell": "sonnet-off", "task_id": "T51", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:03", "cost_usd": 0.0081601, "phase": "main", "cell": "sonnet-high", "task_id": "T50", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:04", "cost_usd": 0.0040561, "phase": "main", "cell": "sonnet-medium", "task_id": "T51", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:04", "cost_usd": 0.0082301, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T50", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:04", "cost_usd": 0.0042461, "phase": "main", "cell": "sonnet-low", "task_id": "T51", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:06", "cost_usd": 0.005116, "phase": "main", "cell": "sonnet-off", "task_id": "T52", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:06", "cost_usd": 0.0045461, "phase": "main", "cell": "sonnet-high", "task_id": "T51", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:06", "cost_usd": 0.0058061, "phase": "main", "cell": "sonnet-low", "task_id": "T52", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:07", "cost_usd": 0.0047861, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T51", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:09", "cost_usd": 0.005794, "phase": "main", "cell": "sonnet-off", "task_id": "T53", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:09", "cost_usd": 0.0083461, "phase": "main", "cell": "sonnet-medium", "task_id": "T52", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:10", "cost_usd": 0.0084261, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T52", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:10", "cost_usd": 0.0084661, "phase": "main", "cell": "sonnet-high", "task_id": "T52", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:11", "cost_usd": 0.0058041, "phase": "main", "cell": "sonnet-low", "task_id": "T53", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:12", "cost_usd": 0.0058041, "phase": "main", "cell": "sonnet-medium", "task_id": "T53", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:14", "cost_usd": 0.005934, "phase": "main", "cell": "sonnet-off", "task_id": "T54", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:14", "cost_usd": 0.0088241, "phase": "main", "cell": "sonnet-high", "task_id": "T53", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:14", "cost_usd": 0.0087441, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T53", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:15", "cost_usd": 0.0059341, "phase": "main", "cell": "sonnet-low", "task_id": "T54", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:16", "cost_usd": 0.002714, "phase": "main", "cell": "sonnet-off", "task_id": "T55", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:16", "cost_usd": 0.0059041, "phase": "main", "cell": "sonnet-medium", "task_id": "T54", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:17", "cost_usd": 0.0027041, "phase": "main", "cell": "sonnet-low", "task_id": "T55", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:18", "cost_usd": 0.0027041, "phase": "main", "cell": "sonnet-medium", "task_id": "T55", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:18", "cost_usd": 0.0079041, "phase": "main", "cell": "sonnet-high", "task_id": "T54", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:18", "cost_usd": 0.0081441, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T54", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:20", "cost_usd": 0.0043341, "phase": "main", "cell": "sonnet-high", "task_id": "T55", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:20", "cost_usd": 0.0054821, "phase": "main", "cell": "sonnet-low", "task_id": "T56", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:20", "cost_usd": 0.0045241, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T55", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:20", "cost_usd": 0.005452, "phase": "main", "cell": "sonnet-off", "task_id": "T56", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:22", "cost_usd": 0.0062921, "phase": "main", "cell": "sonnet-medium", "task_id": "T56", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:23", "cost_usd": 0.00572, "phase": "main", "cell": "sonnet-off", "task_id": "T57", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:24", "cost_usd": 0.0086421, "phase": "main", "cell": "sonnet-high", "task_id": "T56", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:25", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-low", "task_id": "T57", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:25", "cost_usd": 0.0092821, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T56", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:25", "cost_usd": 0.0057501, "phase": "main", "cell": "sonnet-medium", "task_id": "T57", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:27", "cost_usd": 0.00591, "phase": "main", "cell": "sonnet-off", "task_id": "T58", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:28", "cost_usd": 0.0059001, "phase": "main", "cell": "sonnet-low", "task_id": "T58", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:28", "cost_usd": 0.0082801, "phase": "main", "cell": "sonnet-high", "task_id": "T57", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:29", "cost_usd": 0.0087901, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T57", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:29", "cost_usd": 0.0059001, "phase": "main", "cell": "sonnet-medium", "task_id": "T58", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:30", "cost_usd": 0.003002, "phase": "main", "cell": "sonnet-off", "task_id": "T59", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:31", "cost_usd": 0.0030121, "phase": "main", "cell": "sonnet-low", "task_id": "T59", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:32", "cost_usd": 0.0080401, "phase": "main", "cell": "sonnet-high", "task_id": "T58", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:32", "cost_usd": 0.0043121, "phase": "main", "cell": "sonnet-medium", "task_id": "T59", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:33", "cost_usd": 0.0084201, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T58", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:33", "cost_usd": 0.0046021, "phase": "main", "cell": "sonnet-high", "task_id": "T59", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:34", "cost_usd": 0.0047221, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T59", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:35", "cost_usd": 0.005578, "phase": "main", "cell": "sonnet-off", "task_id": "T60", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:36", "cost_usd": 0.0074481, "phase": "main", "cell": "sonnet-low", "task_id": "T60", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:37", "cost_usd": 0.0078981, "phase": "main", "cell": "sonnet-medium", "task_id": "T60", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:39", "cost_usd": 0.0089481, "phase": "main", "cell": "sonnet-high", "task_id": "T60", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:39", "cost_usd": 0.006046, "phase": "main", "cell": "sonnet-off", "task_id": "T61", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:40", "cost_usd": 0.0060161, "phase": "main", "cell": "sonnet-low", "task_id": "T61", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:40", "cost_usd": 0.0095181, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T60", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:41", "cost_usd": 0.0060161, "phase": "main", "cell": "sonnet-medium", "task_id": "T61", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:42", "cost_usd": 0.00572, "phase": "main", "cell": "sonnet-off", "task_id": "T62", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:43", "cost_usd": 0.0091261, "phase": "main", "cell": "sonnet-high", "task_id": "T61", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:44", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-low", "task_id": "T62", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:45", "cost_usd": 0.0057301, "phase": "main", "cell": "sonnet-medium", "task_id": "T62", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:45", "cost_usd": 0.0106761, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T61", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:47", "cost_usd": 0.003008, "phase": "main", "cell": "sonnet-off", "task_id": "T63", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:47", "cost_usd": 0.0043481, "phase": "main", "cell": "sonnet-low", "task_id": "T63", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:48", "cost_usd": 0.0084401, "phase": "main", "cell": "sonnet-high", "task_id": "T62", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:49", "cost_usd": 0.0089201, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T62", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:49", "cost_usd": 0.0046681, "phase": "main", "cell": "sonnet-medium", "task_id": "T63", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:50", "cost_usd": 0.0044181, "phase": "main", "cell": "sonnet-high", "task_id": "T63", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:50", "cost_usd": 0.0045881, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T63", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:51", "cost_usd": 0.0058421, "phase": "main", "cell": "sonnet-low", "task_id": "T64", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:51", "cost_usd": 0.005802, "phase": "main", "cell": "sonnet-off", "task_id": "T64", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:53", "cost_usd": 0.0079121, "phase": "main", "cell": "sonnet-medium", "task_id": "T64", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:53", "cost_usd": 0.0079321, "phase": "main", "cell": "sonnet-high", "task_id": "T64", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:54", "cost_usd": 0.005788, "phase": "main", "cell": "sonnet-off", "task_id": "T65", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:55", "cost_usd": 0.0057781, "phase": "main", "cell": "sonnet-low", "task_id": "T65", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:56", "cost_usd": 0.0094421, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T64", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:56", "cost_usd": 0.0057781, "phase": "main", "cell": "sonnet-medium", "task_id": "T65", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:58", "cost_usd": 0.0054501, "phase": "main", "cell": "sonnet-low", "task_id": "T66", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:58", "cost_usd": 0.00551, "phase": "main", "cell": "sonnet-off", "task_id": "T66", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:15:58", "cost_usd": 0.0081981, "phase": "main", "cell": "sonnet-high", "task_id": "T65", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:00", "cost_usd": 0.0054501, "phase": "main", "cell": "sonnet-medium", "task_id": "T66", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:00", "cost_usd": 0.0086181, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T65", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:01", "cost_usd": 0.002812, "phase": "main", "cell": "sonnet-off", "task_id": "T67", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:01", "cost_usd": 0.0074701, "phase": "main", "cell": "sonnet-high", "task_id": "T66", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:01", "cost_usd": 0.0028021, "phase": "main", "cell": "sonnet-low", "task_id": "T67", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:01", "cost_usd": 0.0076701, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T66", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:03", "cost_usd": 0.0040721, "phase": "main", "cell": "sonnet-medium", "task_id": "T67", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:04", "cost_usd": 0.005934, "phase": "main", "cell": "sonnet-off", "task_id": "T68", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:04", "cost_usd": 0.0044421, "phase": "main", "cell": "sonnet-high", "task_id": "T67", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:04", "cost_usd": 0.0047421, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T67", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:06", "cost_usd": 0.0059741, "phase": "main", "cell": "sonnet-low", "task_id": "T68", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:08", "cost_usd": 0.0081741, "phase": "main", "cell": "sonnet-high", "task_id": "T68", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:08", "cost_usd": 0.00594, "phase": "main", "cell": "sonnet-off", "task_id": "T69", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:08", "cost_usd": 0.0090341, "phase": "main", "cell": "sonnet-medium", "task_id": "T68", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:09", "cost_usd": 0.0097741, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T68", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:11", "cost_usd": 0.0059501, "phase": "main", "cell": "sonnet-low", "task_id": "T69", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:11", "cost_usd": 0.0059501, "phase": "main", "cell": "sonnet-medium", "task_id": "T69", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:13", "cost_usd": 0.0055801, "phase": "main", "cell": "sonnet-low", "task_id": "T70", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:13", "cost_usd": 0.0088601, "phase": "main", "cell": "sonnet-high", "task_id": "T69", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:13", "cost_usd": 0.00562, "phase": "main", "cell": "sonnet-off", "task_id": "T70", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:14", "cost_usd": 0.0092001, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T69", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:15", "cost_usd": 0.002868, "phase": "main", "cell": "sonnet-off", "task_id": "T71", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:16", "cost_usd": 0.0075701, "phase": "main", "cell": "sonnet-medium", "task_id": "T70", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:16", "cost_usd": 0.0028781, "phase": "main", "cell": "sonnet-low", "task_id": "T71", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:17", "cost_usd": 0.0079801, "phase": "main", "cell": "sonnet-high", "task_id": "T70", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:17", "cost_usd": 0.0087601, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T70", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:17", "cost_usd": 0.0041581, "phase": "main", "cell": "sonnet-medium", "task_id": "T71", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:18", "cost_usd": 0.0054981, "phase": "main", "cell": "sonnet-high", "task_id": "T71", "repeat": 2, "model": "claude-sonnet-5-5"}
+{"ts": "2026-12-11T14:16:19", "cost_usd": 0.0054281, "phase": "main", "cell": "sonnet-xhigh", "task_id": "T71", "repeat": 2, "model": "claude-sonnet-5-5"}

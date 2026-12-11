@@ -1,0 +1,7379 @@
+[
+ {
+  "id": "extract-000",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.okafor@bluepeak.example\nTo: accounts@ourco.example\nSubject: Invoice INV-63226\n\nHello,\n\nPlease find attached invoice INV-63226 for Bluepeak Analytics. It covers 5 line items, and the total due is $3,081.84. Payment is due on 4 April 2027.\n\nBilling contact: Hiro Okafor (billing.okafor@bluepeak.example).\n\nThanks,\nAsha Silva\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.okafor@bluepeak.example\nTo: accounts@ourco.example\nSubject: Invoice INV-63226\n\nHello,\n\nPlease find attached invoice INV-63226 for Bluepeak Analytics. It covers 5 line items, and the total due is $3,081.84. Payment is due on 4 April 2027.\n\nBilling contact: Hiro Okafor (billing.okafor@bluepeak.example).\n\nThanks,\nAsha Silva",
+  "key": {
+   "invoice_id": "INV-63226",
+   "customer": "Bluepeak Analytics",
+   "due_date": "2027-04-04",
+   "total_usd": 3081.84,
+   "line_items": 5,
+   "contact_email": "billing.okafor@bluepeak.example"
+  }
+ },
+ {
+  "id": "extract-001",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: kofi@ourco.example\nTo: creyes@ourco.example\nSubject: Re: corrected invoice for Ferrous Robotics\n\nHi Chloe,\n\nThis invoice, INV-65743, replaces INV-59992, which went out with an error. Customer: Ferrous Robotics (account manager Chloe Reyes).\n\nLine items:\n  - Custom report pack: $307.67\n  - Priority SLA add-on: $541.68\n  - Extra seat licence: $824.47  (removed at the customer's request; not billed)\n  - API usage tier 2: $614.87\n\nSubtotal of billed items: $1,464.22. A 5% loyalty discount of $73.21 applies, and shipping is $12.50. The original due date was 20 April 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Ben Tanaka <billing.tanaka@ferrous.example>, and cc creyes@ourco.example on any replies.\n\nBest,\nKofi Tanaka\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: kofi@ourco.example\nTo: creyes@ourco.example\nSubject: Re: corrected invoice for Ferrous Robotics\n\nHi Chloe,\n\nThis invoice, INV-65743, replaces INV-59992, which went out with an error. Customer: Ferrous Robotics (account manager Chloe Reyes).\n\nLine items:\n  - Custom report pack: $307.67\n  - Priority SLA add-on: $541.68\n  - Extra seat licence: $824.47  (removed at the customer's request; not billed)\n  - API usage tier 2: $614.87\n\nSubtotal of billed items: $1,464.22. A 5% loyalty discount of $73.21 applies, and shipping is $12.50. The original due date was 20 April 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Ben Tanaka <billing.tanaka@ferrous.example>, and cc creyes@ourco.example on any replies.\n\nBest,\nKofi Tanaka",
+  "key": {
+   "invoice_id": "INV-65743",
+   "customer": "Ferrous Robotics",
+   "due_date": "2027-04-27",
+   "total_usd": 1403.51,
+   "line_items": 3,
+   "contact_email": "billing.tanaka@ferrous.example"
+  }
+ },
+ {
+  "id": "extract-002",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.okafor@ferrous.example\nTo: accounts@ourco.example\nSubject: Invoice INV-60567\n\nHello,\n\nPlease find attached invoice INV-60567 for Ferrous Robotics. It covers 3 line items, and the total due is $1,814.04. Payment is due on Feb 15 2027.\n\nBilling contact: Ines Okafor (billing.okafor@ferrous.example).\n\nThanks,\nElena Novak\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.okafor@ferrous.example\nTo: accounts@ourco.example\nSubject: Invoice INV-60567\n\nHello,\n\nPlease find attached invoice INV-60567 for Ferrous Robotics. It covers 3 line items, and the total due is $1,814.04. Payment is due on Feb 15 2027.\n\nBilling contact: Ines Okafor (billing.okafor@ferrous.example).\n\nThanks,\nElena Novak",
+  "key": {
+   "invoice_id": "INV-60567",
+   "customer": "Ferrous Robotics",
+   "due_date": "2027-02-15",
+   "total_usd": 1814.04,
+   "line_items": 3,
+   "contact_email": "billing.okafor@ferrous.example"
+  }
+ },
+ {
+  "id": "extract-003",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: hiro@ourco.example\nTo: hiro.patel@ourco.example\nSubject: Re: corrected invoice for Summit Ridge Outfitters\n\nHi Hiro,\n\nThis invoice, INV-38521, replaces INV-54166, which went out with an error. Customer: Summit Ridge Outfitters (account manager Hiro Patel).\n\nLine items:\n  - Onboarding workshop: $841.74\n  - Data migration: $178.60\n  - Annual support plan: $819.57\n  - Priority SLA add-on: $190.04\n  - API usage tier 2: $26.95  (removed at the customer's request; not billed)\n\nSubtotal of billed items: $2,029.95. A 15% loyalty discount of $304.49 applies, and shipping is $25.00. The original due date was 15 February 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Grace Okafor <grace.okafor@summit.example>, and cc hiro.patel@ourco.example on any replies.\n\nBest,\nHiro Moreau\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: hiro@ourco.example\nTo: hiro.patel@ourco.example\nSubject: Re: corrected invoice for Summit Ridge Outfitters\n\nHi Hiro,\n\nThis invoice, INV-38521, replaces INV-54166, which went out with an error. Customer: Summit Ridge Outfitters (account manager Hiro Patel).\n\nLine items:\n  - Onboarding workshop: $841.74\n  - Data migration: $178.60\n  - Annual support plan: $819.57\n  - Priority SLA add-on: $190.04\n  - API usage tier 2: $26.95  (removed at the customer's request; not billed)\n\nSubtotal of billed items: $2,029.95. A 15% loyalty discount of $304.49 applies, and shipping is $25.00. The original due date was 15 February 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Grace Okafor <grace.okafor@summit.example>, and cc hiro.patel@ourco.example on any replies.\n\nBest,\nHiro Moreau",
+  "key": {
+   "invoice_id": "INV-38521",
+   "customer": "Summit Ridge Outfitters",
+   "due_date": "2027-03-01",
+   "total_usd": 1750.46,
+   "line_items": 4,
+   "contact_email": "grace.okafor@summit.example"
+  }
+ },
+ {
+  "id": "extract-004",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: greyes@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-59860\n\nHello,\n\nPlease find attached invoice INV-59860 for Summit Ridge Outfitters. It covers 5 line items, and the total due is $3,653.84. Payment is due on April 6, 2027.\n\nBilling contact: Grace Reyes (greyes@summit.example).\n\nThanks,\nHiro Moreau\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: greyes@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-59860\n\nHello,\n\nPlease find attached invoice INV-59860 for Summit Ridge Outfitters. It covers 5 line items, and the total due is $3,653.84. Payment is due on April 6, 2027.\n\nBilling contact: Grace Reyes (greyes@summit.example).\n\nThanks,\nHiro Moreau",
+  "key": {
+   "invoice_id": "INV-59860",
+   "customer": "Summit Ridge Outfitters",
+   "due_date": "2027-04-06",
+   "total_usd": 3653.84,
+   "line_items": 5,
+   "contact_email": "greyes@summit.example"
+  }
+ },
+ {
+  "id": "extract-005",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: ben@ourco.example\nTo: elena.silva@ourco.example\nSubject: Re: corrected invoice for Quillstone Media\n\nHi Elena,\n\nThis invoice, INV-50924, replaces INV-66134, which went out with an error. Customer: Quillstone Media (account manager Elena Silva).\n\nLine items:\n  - Data migration: $197.29\n  - Extra seat licence: $350.23\n  - Custom report pack: $815.27\n  - Hardware token: $712.52  (removed at the customer's request; not billed)\n\nSubtotal of billed items: $1,362.79. A 10% loyalty discount of $136.28 applies, and shipping is $0.00. The original due date was July 29, 2027; it has been extended by 10 days.\n\nPlease send the invoice to the billing contact, Farid Moreau <fmoreau@quillstone.example>, and cc elena.silva@ourco.example on any replies.\n\nBest,\nBen Okafor\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: ben@ourco.example\nTo: elena.silva@ourco.example\nSubject: Re: corrected invoice for Quillstone Media\n\nHi Elena,\n\nThis invoice, INV-50924, replaces INV-66134, which went out with an error. Customer: Quillstone Media (account manager Elena Silva).\n\nLine items:\n  - Data migration: $197.29\n  - Extra seat licence: $350.23\n  - Custom report pack: $815.27\n  - Hardware token: $712.52  (removed at the customer's request; not billed)\n\nSubtotal of billed items: $1,362.79. A 10% loyalty discount of $136.28 applies, and shipping is $0.00. The original due date was July 29, 2027; it has been extended by 10 days.\n\nPlease send the invoice to the billing contact, Farid Moreau <fmoreau@quillstone.example>, and cc elena.silva@ourco.example on any replies.\n\nBest,\nBen Okafor",
+  "key": {
+   "invoice_id": "INV-50924",
+   "customer": "Quillstone Media",
+   "due_date": "2027-08-08",
+   "total_usd": 1226.51,
+   "line_items": 3,
+   "contact_email": "fmoreau@quillstone.example"
+  }
+ },
+ {
+  "id": "extract-006",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: clindqvist@ferrous.example\nTo: accounts@ourco.example\nSubject: Invoice INV-36907\n\nHello,\n\nPlease find attached invoice INV-36907 for Ferrous Robotics. It covers 6 line items, and the total due is $1,807.01. Payment is due on July 3, 2027.\n\nBilling contact: Chloe Lindqvist (clindqvist@ferrous.example).\n\nThanks,\nGrace Tanaka\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: clindqvist@ferrous.example\nTo: accounts@ourco.example\nSubject: Invoice INV-36907\n\nHello,\n\nPlease find attached invoice INV-36907 for Ferrous Robotics. It covers 6 line items, and the total due is $1,807.01. Payment is due on July 3, 2027.\n\nBilling contact: Chloe Lindqvist (clindqvist@ferrous.example).\n\nThanks,\nGrace Tanaka",
+  "key": {
+   "invoice_id": "INV-36907",
+   "customer": "Ferrous Robotics",
+   "due_date": "2027-07-03",
+   "total_usd": 1807.01,
+   "line_items": 6,
+   "contact_email": "clindqvist@ferrous.example"
+  }
+ },
+ {
+  "id": "extract-007",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: chloe@ourco.example\nTo: bmensah@ourco.example\nSubject: Re: corrected invoice for Northwind Cycles\n\nHi Ben,\n\nThis invoice, INV-62750, replaces INV-95921, which went out with an error. Customer: Northwind Cycles (account manager Ben Mensah).\n\nLine items:\n  - Data migration: $716.44\n  - Hardware token: $543.00\n  - Extra seat licence: $109.40  (removed at the customer's request; not billed)\n  - API usage tier 2: $183.41\n\nSubtotal of billed items: $1,442.85. A 5% loyalty discount of $72.14 applies, and shipping is $49.99. The original due date was Sep 26 2027; it has been extended by 30 days.\n\nPlease send the invoice to the billing contact, Hiro Patel <billing.patel@northwind.example>, and cc bmensah@ourco.example on any replies.\n\nBest,\nChloe Patel\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: chloe@ourco.example\nTo: bmensah@ourco.example\nSubject: Re: corrected invoice for Northwind Cycles\n\nHi Ben,\n\nThis invoice, INV-62750, replaces INV-95921, which went out with an error. Customer: Northwind Cycles (account manager Ben Mensah).\n\nLine items:\n  - Data migration: $716.44\n  - Hardware token: $543.00\n  - Extra seat licence: $109.40  (removed at the customer's request; not billed)\n  - API usage tier 2: $183.41\n\nSubtotal of billed items: $1,442.85. A 5% loyalty discount of $72.14 applies, and shipping is $49.99. The original due date was Sep 26 2027; it has been extended by 30 days.\n\nPlease send the invoice to the billing contact, Hiro Patel <billing.patel@northwind.example>, and cc bmensah@ourco.example on any replies.\n\nBest,\nChloe Patel",
+  "key": {
+   "invoice_id": "INV-62750",
+   "customer": "Northwind Cycles",
+   "due_date": "2027-10-26",
+   "total_usd": 1420.7,
+   "line_items": 3,
+   "contact_email": "billing.patel@northwind.example"
+  }
+ },
+ {
+  "id": "extract-008",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: cokafor@quillstone.example\nTo: accounts@ourco.example\nSubject: Invoice INV-95990\n\nHello,\n\nPlease find attached invoice INV-95990 for Quillstone Media. It covers 5 line items, and the total due is $2,781.74. Payment is due on August 2, 2027.\n\nBilling contact: Chloe Okafor (cokafor@quillstone.example).\n\nThanks,\nJonas Lindqvist\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: cokafor@quillstone.example\nTo: accounts@ourco.example\nSubject: Invoice INV-95990\n\nHello,\n\nPlease find attached invoice INV-95990 for Quillstone Media. It covers 5 line items, and the total due is $2,781.74. Payment is due on August 2, 2027.\n\nBilling contact: Chloe Okafor (cokafor@quillstone.example).\n\nThanks,\nJonas Lindqvist",
+  "key": {
+   "invoice_id": "INV-95990",
+   "customer": "Quillstone Media",
+   "due_date": "2027-08-02",
+   "total_usd": 2781.74,
+   "line_items": 5,
+   "contact_email": "cokafor@quillstone.example"
+  }
+ },
+ {
+  "id": "extract-009",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: hiro@ourco.example\nTo: hokafor@ourco.example\nSubject: Re: corrected invoice for Ferrous Robotics\n\nHi Hiro,\n\nThis invoice, INV-41354, replaces INV-26867, which went out with an error. Customer: Ferrous Robotics (account manager Hiro Okafor).\n\nLine items:\n  - Onboarding workshop: $764.45\n  - API usage tier 2: $678.75  (removed at the customer's request; not billed)\n  - Hardware token: $210.91\n  - Extra seat licence: $701.87\n\nSubtotal of billed items: $1,677.23. A 15% loyalty discount of $251.58 applies, and shipping is $0.00. The original due date was May 31, 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Ben Moreau <ben.moreau@ferrous.example>, and cc hokafor@ourco.example on any replies.\n\nBest,\nHiro Moreau\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: hiro@ourco.example\nTo: hokafor@ourco.example\nSubject: Re: corrected invoice for Ferrous Robotics\n\nHi Hiro,\n\nThis invoice, INV-41354, replaces INV-26867, which went out with an error. Customer: Ferrous Robotics (account manager Hiro Okafor).\n\nLine items:\n  - Onboarding workshop: $764.45\n  - API usage tier 2: $678.75  (removed at the customer's request; not billed)\n  - Hardware token: $210.91\n  - Extra seat licence: $701.87\n\nSubtotal of billed items: $1,677.23. A 15% loyalty discount of $251.58 applies, and shipping is $0.00. The original due date was May 31, 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Ben Moreau <ben.moreau@ferrous.example>, and cc hokafor@ourco.example on any replies.\n\nBest,\nHiro Moreau",
+  "key": {
+   "invoice_id": "INV-41354",
+   "customer": "Ferrous Robotics",
+   "due_date": "2027-06-21",
+   "total_usd": 1425.65,
+   "line_items": 3,
+   "contact_email": "ben.moreau@ferrous.example"
+  }
+ },
+ {
+  "id": "extract-010",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.moreau@orchid.example\nTo: accounts@ourco.example\nSubject: Invoice INV-37761\n\nHello,\n\nPlease find attached invoice INV-37761 for Orchid Lane Bakery. It covers 4 line items, and the total due is $1,434.64. Payment is due on Oct 17 2027.\n\nBilling contact: Hiro Moreau (billing.moreau@orchid.example).\n\nThanks,\nKofi Okafor\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.moreau@orchid.example\nTo: accounts@ourco.example\nSubject: Invoice INV-37761\n\nHello,\n\nPlease find attached invoice INV-37761 for Orchid Lane Bakery. It covers 4 line items, and the total due is $1,434.64. Payment is due on Oct 17 2027.\n\nBilling contact: Hiro Moreau (billing.moreau@orchid.example).\n\nThanks,\nKofi Okafor",
+  "key": {
+   "invoice_id": "INV-37761",
+   "customer": "Orchid Lane Bakery",
+   "due_date": "2027-10-17",
+   "total_usd": 1434.64,
+   "line_items": 4,
+   "contact_email": "billing.moreau@orchid.example"
+  }
+ },
+ {
+  "id": "extract-011",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: hiro@ourco.example\nTo: elena.lindqvist@ourco.example\nSubject: Re: corrected invoice for Copperleaf Studios\n\nHi Elena,\n\nThis invoice, INV-35376, replaces INV-71773, which went out with an error. Customer: Copperleaf Studios (account manager Elena Lindqvist).\n\nLine items:\n  - Data migration: $883.74  (removed at the customer's request; not billed)\n  - Extra seat licence: $206.21\n  - API usage tier 2: $813.55\n  - Annual support plan: $371.44\n  - Priority SLA add-on: $370.36\n  - Custom report pack: $558.11\n  - Onboarding workshop: $873.18\n\nSubtotal of billed items: $3,192.85. A 15% loyalty discount of $478.93 applies, and shipping is $0.00. The original due date was March 17, 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Jonas Tanaka <jtanaka@copperleaf.example>, and cc elena.lindqvist@ourco.example on any replies.\n\nBest,\nHiro Patel\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: hiro@ourco.example\nTo: elena.lindqvist@ourco.example\nSubject: Re: corrected invoice for Copperleaf Studios\n\nHi Elena,\n\nThis invoice, INV-35376, replaces INV-71773, which went out with an error. Customer: Copperleaf Studios (account manager Elena Lindqvist).\n\nLine items:\n  - Data migration: $883.74  (removed at the customer's request; not billed)\n  - Extra seat licence: $206.21\n  - API usage tier 2: $813.55\n  - Annual support plan: $371.44\n  - Priority SLA add-on: $370.36\n  - Custom report pack: $558.11\n  - Onboarding workshop: $873.18\n\nSubtotal of billed items: $3,192.85. A 15% loyalty discount of $478.93 applies, and shipping is $0.00. The original due date was March 17, 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Jonas Tanaka <jtanaka@copperleaf.example>, and cc elena.lindqvist@ourco.example on any replies.\n\nBest,\nHiro Patel",
+  "key": {
+   "invoice_id": "INV-35376",
+   "customer": "Copperleaf Studios",
+   "due_date": "2027-03-24",
+   "total_usd": 2713.92,
+   "line_items": 6,
+   "contact_email": "jtanaka@copperleaf.example"
+  }
+ },
+ {
+  "id": "extract-012",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: iokafor@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-43259\n\nHello,\n\nPlease find attached invoice INV-43259 for Summit Ridge Outfitters. It covers 5 line items, and the total due is $3,031.03. Payment is due on 3 April 2027.\n\nBilling contact: Ines Okafor (iokafor@summit.example).\n\nThanks,\nInes Lindqvist\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: iokafor@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-43259\n\nHello,\n\nPlease find attached invoice INV-43259 for Summit Ridge Outfitters. It covers 5 line items, and the total due is $3,031.03. Payment is due on 3 April 2027.\n\nBilling contact: Ines Okafor (iokafor@summit.example).\n\nThanks,\nInes Lindqvist",
+  "key": {
+   "invoice_id": "INV-43259",
+   "customer": "Summit Ridge Outfitters",
+   "due_date": "2027-04-03",
+   "total_usd": 3031.03,
+   "line_items": 5,
+   "contact_email": "iokafor@summit.example"
+  }
+ },
+ {
+  "id": "extract-013",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: elena@ourco.example\nTo: hreyes@ourco.example\nSubject: Re: corrected invoice for Northwind Cycles\n\nHi Hiro,\n\nThis invoice, INV-70162, replaces INV-56508, which went out with an error. Customer: Northwind Cycles (account manager Hiro Reyes).\n\nLine items:\n  - Priority SLA add-on: $462.42  (removed at the customer's request; not billed)\n  - API usage tier 2: $804.82\n  - Extra seat licence: $618.05\n  - Data migration: $850.51\n  - Onboarding workshop: $560.44\n\nSubtotal of billed items: $2,833.82. A 15% loyalty discount of $425.07 applies, and shipping is $0.00. The original due date was January 10, 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Ben Silva <bsilva@northwind.example>, and cc hreyes@ourco.example on any replies.\n\nBest,\nElena Reyes\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: elena@ourco.example\nTo: hreyes@ourco.example\nSubject: Re: corrected invoice for Northwind Cycles\n\nHi Hiro,\n\nThis invoice, INV-70162, replaces INV-56508, which went out with an error. Customer: Northwind Cycles (account manager Hiro Reyes).\n\nLine items:\n  - Priority SLA add-on: $462.42  (removed at the customer's request; not billed)\n  - API usage tier 2: $804.82\n  - Extra seat licence: $618.05\n  - Data migration: $850.51\n  - Onboarding workshop: $560.44\n\nSubtotal of billed items: $2,833.82. A 15% loyalty discount of $425.07 applies, and shipping is $0.00. The original due date was January 10, 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Ben Silva <bsilva@northwind.example>, and cc hreyes@ourco.example on any replies.\n\nBest,\nElena Reyes",
+  "key": {
+   "invoice_id": "INV-70162",
+   "customer": "Northwind Cycles",
+   "due_date": "2027-01-17",
+   "total_usd": 2408.75,
+   "line_items": 4,
+   "contact_email": "bsilva@northwind.example"
+  }
+ },
+ {
+  "id": "extract-014",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: hreyes@bluepeak.example\nTo: accounts@ourco.example\nSubject: Invoice INV-36385\n\nHello,\n\nPlease find attached invoice INV-36385 for Bluepeak Analytics. It covers 2 line items, and the total due is $680.43. Payment is due on Sep 5 2027.\n\nBilling contact: Hiro Reyes (hreyes@bluepeak.example).\n\nThanks,\nBen Mensah\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: hreyes@bluepeak.example\nTo: accounts@ourco.example\nSubject: Invoice INV-36385\n\nHello,\n\nPlease find attached invoice INV-36385 for Bluepeak Analytics. It covers 2 line items, and the total due is $680.43. Payment is due on Sep 5 2027.\n\nBilling contact: Hiro Reyes (hreyes@bluepeak.example).\n\nThanks,\nBen Mensah",
+  "key": {
+   "invoice_id": "INV-36385",
+   "customer": "Bluepeak Analytics",
+   "due_date": "2027-09-05",
+   "total_usd": 680.43,
+   "line_items": 2,
+   "contact_email": "hreyes@bluepeak.example"
+  }
+ },
+ {
+  "id": "extract-015",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: elena@ourco.example\nTo: billing.patel@ourco.example\nSubject: Re: corrected invoice for Ferrous Robotics\n\nHi Jonas,\n\nThis invoice, INV-19172, replaces INV-58318, which went out with an error. Customer: Ferrous Robotics (account manager Jonas Patel).\n\nLine items:\n  - Priority SLA add-on: $191.58\n  - API usage tier 2: $672.73\n  - Extra seat licence: $484.18\n  - Custom report pack: $884.96\n  - Data migration: $199.23  (removed at the customer's request; not billed)\n  - Hardware token: $773.26\n  - Annual support plan: $139.90\n\nSubtotal of billed items: $3,146.61. A 5% loyalty discount of $157.33 applies, and shipping is $0.00. The original due date was Sep 26 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Grace Tanaka <gtanaka@ferrous.example>, and cc billing.patel@ourco.example on any replies.\n\nBest,\nElena Novak\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: elena@ourco.example\nTo: billing.patel@ourco.example\nSubject: Re: corrected invoice for Ferrous Robotics\n\nHi Jonas,\n\nThis invoice, INV-19172, replaces INV-58318, which went out with an error. Customer: Ferrous Robotics (account manager Jonas Patel).\n\nLine items:\n  - Priority SLA add-on: $191.58\n  - API usage tier 2: $672.73\n  - Extra seat licence: $484.18\n  - Custom report pack: $884.96\n  - Data migration: $199.23  (removed at the customer's request; not billed)\n  - Hardware token: $773.26\n  - Annual support plan: $139.90\n\nSubtotal of billed items: $3,146.61. A 5% loyalty discount of $157.33 applies, and shipping is $0.00. The original due date was Sep 26 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Grace Tanaka <gtanaka@ferrous.example>, and cc billing.patel@ourco.example on any replies.\n\nBest,\nElena Novak",
+  "key": {
+   "invoice_id": "INV-19172",
+   "customer": "Ferrous Robotics",
+   "due_date": "2027-10-03",
+   "total_usd": 2989.28,
+   "line_items": 6,
+   "contact_email": "gtanaka@ferrous.example"
+  }
+ },
+ {
+  "id": "extract-016",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.mensah@harbor.example\nTo: accounts@ourco.example\nSubject: Invoice INV-99054\n\nHello,\n\nPlease find attached invoice INV-99054 for Harbor & Pine Ltd. It covers 5 line items, and the total due is $2,069.67. Payment is due on Mar 2 2027.\n\nBilling contact: Chloe Mensah (billing.mensah@harbor.example).\n\nThanks,\nDev Reyes\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.mensah@harbor.example\nTo: accounts@ourco.example\nSubject: Invoice INV-99054\n\nHello,\n\nPlease find attached invoice INV-99054 for Harbor & Pine Ltd. It covers 5 line items, and the total due is $2,069.67. Payment is due on Mar 2 2027.\n\nBilling contact: Chloe Mensah (billing.mensah@harbor.example).\n\nThanks,\nDev Reyes",
+  "key": {
+   "invoice_id": "INV-99054",
+   "customer": "Harbor & Pine Ltd",
+   "due_date": "2027-03-02",
+   "total_usd": 2069.67,
+   "line_items": 5,
+   "contact_email": "billing.mensah@harbor.example"
+  }
+ },
+ {
+  "id": "extract-017",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: hiro@ourco.example\nTo: gnovak@ourco.example\nSubject: Re: corrected invoice for Orchid Lane Bakery\n\nHi Grace,\n\nThis invoice, INV-35763, replaces INV-85118, which went out with an error. Customer: Orchid Lane Bakery (account manager Grace Novak).\n\nLine items:\n  - Priority SLA add-on: $699.63\n  - Custom report pack: $623.53\n  - Annual support plan: $887.46\n  - Hardware token: $711.16\n  - Data migration: $515.52  (removed at the customer's request; not billed)\n  - Extra seat licence: $884.61\n  - API usage tier 2: $272.13\n\nSubtotal of billed items: $4,078.52. A 10% loyalty discount of $407.85 applies, and shipping is $25.00. The original due date was March 23, 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Farid Lindqvist <flindqvist@orchid.example>, and cc gnovak@ourco.example on any replies.\n\nBest,\nHiro Mensah\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: hiro@ourco.example\nTo: gnovak@ourco.example\nSubject: Re: corrected invoice for Orchid Lane Bakery\n\nHi Grace,\n\nThis invoice, INV-35763, replaces INV-85118, which went out with an error. Customer: Orchid Lane Bakery (account manager Grace Novak).\n\nLine items:\n  - Priority SLA add-on: $699.63\n  - Custom report pack: $623.53\n  - Annual support plan: $887.46\n  - Hardware token: $711.16\n  - Data migration: $515.52  (removed at the customer's request; not billed)\n  - Extra seat licence: $884.61\n  - API usage tier 2: $272.13\n\nSubtotal of billed items: $4,078.52. A 10% loyalty discount of $407.85 applies, and shipping is $25.00. The original due date was March 23, 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Farid Lindqvist <flindqvist@orchid.example>, and cc gnovak@ourco.example on any replies.\n\nBest,\nHiro Mensah",
+  "key": {
+   "invoice_id": "INV-35763",
+   "customer": "Orchid Lane Bakery",
+   "due_date": "2027-03-30",
+   "total_usd": 3695.67,
+   "line_items": 6,
+   "contact_email": "flindqvist@orchid.example"
+  }
+ },
+ {
+  "id": "extract-018",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.mensah@harbor.example\nTo: accounts@ourco.example\nSubject: Invoice INV-41365\n\nHello,\n\nPlease find attached invoice INV-41365 for Harbor & Pine Ltd. It covers 5 line items, and the total due is $2,479.77. Payment is due on 28 January 2027.\n\nBilling contact: Chloe Mensah (billing.mensah@harbor.example).\n\nThanks,\nGrace Moreau\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.mensah@harbor.example\nTo: accounts@ourco.example\nSubject: Invoice INV-41365\n\nHello,\n\nPlease find attached invoice INV-41365 for Harbor & Pine Ltd. It covers 5 line items, and the total due is $2,479.77. Payment is due on 28 January 2027.\n\nBilling contact: Chloe Mensah (billing.mensah@harbor.example).\n\nThanks,\nGrace Moreau",
+  "key": {
+   "invoice_id": "INV-41365",
+   "customer": "Harbor & Pine Ltd",
+   "due_date": "2027-01-28",
+   "total_usd": 2479.77,
+   "line_items": 5,
+   "contact_email": "billing.mensah@harbor.example"
+  }
+ },
+ {
+  "id": "extract-019",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: ines@ourco.example\nTo: bmoreau@ourco.example\nSubject: Re: corrected invoice for Copperleaf Studios\n\nHi Ben,\n\nThis invoice, INV-77630, replaces INV-83586, which went out with an error. Customer: Copperleaf Studios (account manager Ben Moreau).\n\nLine items:\n  - Onboarding workshop: $218.39\n  - Data migration: $375.03\n  - Annual support plan: $217.83\n  - Custom report pack: $67.56  (removed at the customer's request; not billed)\n  - API usage tier 2: $332.49\n  - Hardware token: $610.44\n  - Extra seat licence: $398.74\n\nSubtotal of billed items: $2,152.92. A 10% loyalty discount of $215.29 applies, and shipping is $25.00. The original due date was 10 July 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Jonas Moreau <jonas.moreau@copperleaf.example>, and cc bmoreau@ourco.example on any replies.\n\nBest,\nInes Patel\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: ines@ourco.example\nTo: bmoreau@ourco.example\nSubject: Re: corrected invoice for Copperleaf Studios\n\nHi Ben,\n\nThis invoice, INV-77630, replaces INV-83586, which went out with an error. Customer: Copperleaf Studios (account manager Ben Moreau).\n\nLine items:\n  - Onboarding workshop: $218.39\n  - Data migration: $375.03\n  - Annual support plan: $217.83\n  - Custom report pack: $67.56  (removed at the customer's request; not billed)\n  - API usage tier 2: $332.49\n  - Hardware token: $610.44\n  - Extra seat licence: $398.74\n\nSubtotal of billed items: $2,152.92. A 10% loyalty discount of $215.29 applies, and shipping is $25.00. The original due date was 10 July 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Jonas Moreau <jonas.moreau@copperleaf.example>, and cc bmoreau@ourco.example on any replies.\n\nBest,\nInes Patel",
+  "key": {
+   "invoice_id": "INV-77630",
+   "customer": "Copperleaf Studios",
+   "due_date": "2027-07-17",
+   "total_usd": 1962.63,
+   "line_items": 6,
+   "contact_email": "jonas.moreau@copperleaf.example"
+  }
+ },
+ {
+  "id": "extract-020",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.novak@larkspur.example\nTo: accounts@ourco.example\nSubject: Invoice INV-51635\n\nHello,\n\nPlease find attached invoice INV-51635 for Larkspur Dental Group. It covers 6 line items, and the total due is $3,188.82. Payment is due on Aug 8 2027.\n\nBilling contact: Farid Novak (billing.novak@larkspur.example).\n\nThanks,\nInes Tanaka\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.novak@larkspur.example\nTo: accounts@ourco.example\nSubject: Invoice INV-51635\n\nHello,\n\nPlease find attached invoice INV-51635 for Larkspur Dental Group. It covers 6 line items, and the total due is $3,188.82. Payment is due on Aug 8 2027.\n\nBilling contact: Farid Novak (billing.novak@larkspur.example).\n\nThanks,\nInes Tanaka",
+  "key": {
+   "invoice_id": "INV-51635",
+   "customer": "Larkspur Dental Group",
+   "due_date": "2027-08-08",
+   "total_usd": 3188.82,
+   "line_items": 6,
+   "contact_email": "billing.novak@larkspur.example"
+  }
+ },
+ {
+  "id": "extract-021",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: kofi@ourco.example\nTo: jonas.moreau@ourco.example\nSubject: Re: corrected invoice for Orchid Lane Bakery\n\nHi Jonas,\n\nThis invoice, INV-32930, replaces INV-49578, which went out with an error. Customer: Orchid Lane Bakery (account manager Jonas Moreau).\n\nLine items:\n  - Annual support plan: $204.86  (removed at the customer's request; not billed)\n  - API usage tier 2: $342.32\n  - Data migration: $899.91\n  - Hardware token: $21.76\n\nSubtotal of billed items: $1,263.99. A 15% loyalty discount of $189.60 applies, and shipping is $12.50. The original due date was May 14, 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Chloe Novak <cnovak@orchid.example>, and cc jonas.moreau@ourco.example on any replies.\n\nBest,\nKofi Lindqvist\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: kofi@ourco.example\nTo: jonas.moreau@ourco.example\nSubject: Re: corrected invoice for Orchid Lane Bakery\n\nHi Jonas,\n\nThis invoice, INV-32930, replaces INV-49578, which went out with an error. Customer: Orchid Lane Bakery (account manager Jonas Moreau).\n\nLine items:\n  - Annual support plan: $204.86  (removed at the customer's request; not billed)\n  - API usage tier 2: $342.32\n  - Data migration: $899.91\n  - Hardware token: $21.76\n\nSubtotal of billed items: $1,263.99. A 15% loyalty discount of $189.60 applies, and shipping is $12.50. The original due date was May 14, 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Chloe Novak <cnovak@orchid.example>, and cc jonas.moreau@ourco.example on any replies.\n\nBest,\nKofi Lindqvist",
+  "key": {
+   "invoice_id": "INV-32930",
+   "customer": "Orchid Lane Bakery",
+   "due_date": "2027-05-28",
+   "total_usd": 1086.89,
+   "line_items": 3,
+   "contact_email": "cnovak@orchid.example"
+  }
+ },
+ {
+  "id": "extract-022",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: bpatel@orchid.example\nTo: accounts@ourco.example\nSubject: Invoice INV-65767\n\nHello,\n\nPlease find attached invoice INV-65767 for Orchid Lane Bakery. It covers 3 line items, and the total due is $1,991.72. Payment is due on 7 June 2027.\n\nBilling contact: Ben Patel (bpatel@orchid.example).\n\nThanks,\nInes Lindqvist\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: bpatel@orchid.example\nTo: accounts@ourco.example\nSubject: Invoice INV-65767\n\nHello,\n\nPlease find attached invoice INV-65767 for Orchid Lane Bakery. It covers 3 line items, and the total due is $1,991.72. Payment is due on 7 June 2027.\n\nBilling contact: Ben Patel (bpatel@orchid.example).\n\nThanks,\nInes Lindqvist",
+  "key": {
+   "invoice_id": "INV-65767",
+   "customer": "Orchid Lane Bakery",
+   "due_date": "2027-06-07",
+   "total_usd": 1991.72,
+   "line_items": 3,
+   "contact_email": "bpatel@orchid.example"
+  }
+ },
+ {
+  "id": "extract-023",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: farid@ourco.example\nTo: gokafor@ourco.example\nSubject: Re: corrected invoice for Northwind Cycles\n\nHi Grace,\n\nThis invoice, INV-72721, replaces INV-82429, which went out with an error. Customer: Northwind Cycles (account manager Grace Okafor).\n\nLine items:\n  - Data migration: $762.62\n  - Annual support plan: $676.91  (removed at the customer's request; not billed)\n  - API usage tier 2: $231.71\n  - Priority SLA add-on: $145.12\n  - Hardware token: $534.95\n  - Extra seat licence: $447.94\n  - Custom report pack: $827.38\n\nSubtotal of billed items: $2,949.72. A 15% loyalty discount of $442.46 applies, and shipping is $49.99. The original due date was Aug 7 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Elena Okafor <elena.okafor@northwind.example>, and cc gokafor@ourco.example on any replies.\n\nBest,\nFarid Reyes\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: farid@ourco.example\nTo: gokafor@ourco.example\nSubject: Re: corrected invoice for Northwind Cycles\n\nHi Grace,\n\nThis invoice, INV-72721, replaces INV-82429, which went out with an error. Customer: Northwind Cycles (account manager Grace Okafor).\n\nLine items:\n  - Data migration: $762.62\n  - Annual support plan: $676.91  (removed at the customer's request; not billed)\n  - API usage tier 2: $231.71\n  - Priority SLA add-on: $145.12\n  - Hardware token: $534.95\n  - Extra seat licence: $447.94\n  - Custom report pack: $827.38\n\nSubtotal of billed items: $2,949.72. A 15% loyalty discount of $442.46 applies, and shipping is $49.99. The original due date was Aug 7 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Elena Okafor <elena.okafor@northwind.example>, and cc gokafor@ourco.example on any replies.\n\nBest,\nFarid Reyes",
+  "key": {
+   "invoice_id": "INV-72721",
+   "customer": "Northwind Cycles",
+   "due_date": "2027-08-28",
+   "total_usd": 2557.25,
+   "line_items": 6,
+   "contact_email": "elena.okafor@northwind.example"
+  }
+ },
+ {
+  "id": "extract-024",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.patel@northwind.example\nTo: accounts@ourco.example\nSubject: Invoice INV-21013\n\nHello,\n\nPlease find attached invoice INV-21013 for Northwind Cycles. It covers 3 line items, and the total due is $1,071.99. Payment is due on April 11, 2027.\n\nBilling contact: Farid Patel (billing.patel@northwind.example).\n\nThanks,\nBen Okafor\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.patel@northwind.example\nTo: accounts@ourco.example\nSubject: Invoice INV-21013\n\nHello,\n\nPlease find attached invoice INV-21013 for Northwind Cycles. It covers 3 line items, and the total due is $1,071.99. Payment is due on April 11, 2027.\n\nBilling contact: Farid Patel (billing.patel@northwind.example).\n\nThanks,\nBen Okafor",
+  "key": {
+   "invoice_id": "INV-21013",
+   "customer": "Northwind Cycles",
+   "due_date": "2027-04-11",
+   "total_usd": 1071.99,
+   "line_items": 3,
+   "contact_email": "billing.patel@northwind.example"
+  }
+ },
+ {
+  "id": "extract-025",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: ben@ourco.example\nTo: ftanaka@ourco.example\nSubject: Re: corrected invoice for Tidewater Logistics\n\nHi Farid,\n\nThis invoice, INV-52993, replaces INV-42554, which went out with an error. Customer: Tidewater Logistics (account manager Farid Tanaka).\n\nLine items:\n  - Custom report pack: $670.44\n  - Data migration: $872.72  (removed at the customer's request; not billed)\n  - Extra seat licence: $441.93\n\nSubtotal of billed items: $1,112.37. A 10% loyalty discount of $111.24 applies, and shipping is $49.99. The original due date was September 21, 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Ines Silva <ines.silva@tidewater.example>, and cc ftanaka@ourco.example on any replies.\n\nBest,\nBen Lindqvist\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: ben@ourco.example\nTo: ftanaka@ourco.example\nSubject: Re: corrected invoice for Tidewater Logistics\n\nHi Farid,\n\nThis invoice, INV-52993, replaces INV-42554, which went out with an error. Customer: Tidewater Logistics (account manager Farid Tanaka).\n\nLine items:\n  - Custom report pack: $670.44\n  - Data migration: $872.72  (removed at the customer's request; not billed)\n  - Extra seat licence: $441.93\n\nSubtotal of billed items: $1,112.37. A 10% loyalty discount of $111.24 applies, and shipping is $49.99. The original due date was September 21, 2027; it has been extended by 7 days.\n\nPlease send the invoice to the billing contact, Ines Silva <ines.silva@tidewater.example>, and cc ftanaka@ourco.example on any replies.\n\nBest,\nBen Lindqvist",
+  "key": {
+   "invoice_id": "INV-52993",
+   "customer": "Tidewater Logistics",
+   "due_date": "2027-09-28",
+   "total_usd": 1051.12,
+   "line_items": 2,
+   "contact_email": "ines.silva@tidewater.example"
+  }
+ },
+ {
+  "id": "extract-026",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: amoreau@copperleaf.example\nTo: accounts@ourco.example\nSubject: Invoice INV-87787\n\nHello,\n\nPlease find attached invoice INV-87787 for Copperleaf Studios. It covers 6 line items, and the total due is $1,850.94. Payment is due on Apr 26 2027.\n\nBilling contact: Asha Moreau (amoreau@copperleaf.example).\n\nThanks,\nDev Novak\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: amoreau@copperleaf.example\nTo: accounts@ourco.example\nSubject: Invoice INV-87787\n\nHello,\n\nPlease find attached invoice INV-87787 for Copperleaf Studios. It covers 6 line items, and the total due is $1,850.94. Payment is due on Apr 26 2027.\n\nBilling contact: Asha Moreau (amoreau@copperleaf.example).\n\nThanks,\nDev Novak",
+  "key": {
+   "invoice_id": "INV-87787",
+   "customer": "Copperleaf Studios",
+   "due_date": "2027-04-26",
+   "total_usd": 1850.94,
+   "line_items": 6,
+   "contact_email": "amoreau@copperleaf.example"
+  }
+ },
+ {
+  "id": "extract-027",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: ines@ourco.example\nTo: ipatel@ourco.example\nSubject: Re: corrected invoice for Quillstone Media\n\nHi Ines,\n\nThis invoice, INV-17545, replaces INV-82326, which went out with an error. Customer: Quillstone Media (account manager Ines Patel).\n\nLine items:\n  - Data migration: $639.16\n  - Custom report pack: $750.33\n  - Hardware token: $729.98\n  - API usage tier 2: $368.16\n  - Priority SLA add-on: $647.96  (removed at the customer's request; not billed)\n  - Extra seat licence: $552.70\n\nSubtotal of billed items: $3,040.33. A 15% loyalty discount of $456.05 applies, and shipping is $12.50. The original due date was August 21, 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Dev Okafor <billing.okafor@quillstone.example>, and cc ipatel@ourco.example on any replies.\n\nBest,\nInes Tanaka\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: ines@ourco.example\nTo: ipatel@ourco.example\nSubject: Re: corrected invoice for Quillstone Media\n\nHi Ines,\n\nThis invoice, INV-17545, replaces INV-82326, which went out with an error. Customer: Quillstone Media (account manager Ines Patel).\n\nLine items:\n  - Data migration: $639.16\n  - Custom report pack: $750.33\n  - Hardware token: $729.98\n  - API usage tier 2: $368.16\n  - Priority SLA add-on: $647.96  (removed at the customer's request; not billed)\n  - Extra seat licence: $552.70\n\nSubtotal of billed items: $3,040.33. A 15% loyalty discount of $456.05 applies, and shipping is $12.50. The original due date was August 21, 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Dev Okafor <billing.okafor@quillstone.example>, and cc ipatel@ourco.example on any replies.\n\nBest,\nInes Tanaka",
+  "key": {
+   "invoice_id": "INV-17545",
+   "customer": "Quillstone Media",
+   "due_date": "2027-09-04",
+   "total_usd": 2596.78,
+   "line_items": 5,
+   "contact_email": "billing.okafor@quillstone.example"
+  }
+ },
+ {
+  "id": "extract-028",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: ines.mensah@bluepeak.example\nTo: accounts@ourco.example\nSubject: Invoice INV-11361\n\nHello,\n\nPlease find attached invoice INV-11361 for Bluepeak Analytics. It covers 4 line items, and the total due is $2,233.31. Payment is due on October 12, 2027.\n\nBilling contact: Ines Mensah (ines.mensah@bluepeak.example).\n\nThanks,\nKofi Okafor\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: ines.mensah@bluepeak.example\nTo: accounts@ourco.example\nSubject: Invoice INV-11361\n\nHello,\n\nPlease find attached invoice INV-11361 for Bluepeak Analytics. It covers 4 line items, and the total due is $2,233.31. Payment is due on October 12, 2027.\n\nBilling contact: Ines Mensah (ines.mensah@bluepeak.example).\n\nThanks,\nKofi Okafor",
+  "key": {
+   "invoice_id": "INV-11361",
+   "customer": "Bluepeak Analytics",
+   "due_date": "2027-10-12",
+   "total_usd": 2233.31,
+   "line_items": 4,
+   "contact_email": "ines.mensah@bluepeak.example"
+  }
+ },
+ {
+  "id": "extract-029",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: ines@ourco.example\nTo: esilva@ourco.example\nSubject: Re: corrected invoice for Larkspur Dental Group\n\nHi Elena,\n\nThis invoice, INV-19617, replaces INV-29384, which went out with an error. Customer: Larkspur Dental Group (account manager Elena Silva).\n\nLine items:\n  - Priority SLA add-on: $711.97\n  - Data migration: $499.96  (removed at the customer's request; not billed)\n  - Annual support plan: $786.26\n  - Extra seat licence: $763.79\n  - API usage tier 2: $556.31\n  - Onboarding workshop: $804.09\n\nSubtotal of billed items: $3,622.42. A 15% loyalty discount of $543.36 applies, and shipping is $25.00. The original due date was May 3, 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Kofi Moreau <billing.moreau@larkspur.example>, and cc esilva@ourco.example on any replies.\n\nBest,\nInes Novak\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: ines@ourco.example\nTo: esilva@ourco.example\nSubject: Re: corrected invoice for Larkspur Dental Group\n\nHi Elena,\n\nThis invoice, INV-19617, replaces INV-29384, which went out with an error. Customer: Larkspur Dental Group (account manager Elena Silva).\n\nLine items:\n  - Priority SLA add-on: $711.97\n  - Data migration: $499.96  (removed at the customer's request; not billed)\n  - Annual support plan: $786.26\n  - Extra seat licence: $763.79\n  - API usage tier 2: $556.31\n  - Onboarding workshop: $804.09\n\nSubtotal of billed items: $3,622.42. A 15% loyalty discount of $543.36 applies, and shipping is $25.00. The original due date was May 3, 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Kofi Moreau <billing.moreau@larkspur.example>, and cc esilva@ourco.example on any replies.\n\nBest,\nInes Novak",
+  "key": {
+   "invoice_id": "INV-19617",
+   "customer": "Larkspur Dental Group",
+   "due_date": "2027-05-17",
+   "total_usd": 3104.06,
+   "line_items": 5,
+   "contact_email": "billing.moreau@larkspur.example"
+  }
+ },
+ {
+  "id": "extract-030",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: grace.silva@quillstone.example\nTo: accounts@ourco.example\nSubject: Invoice INV-61205\n\nHello,\n\nPlease find attached invoice INV-61205 for Quillstone Media. It covers 3 line items, and the total due is $667.69. Payment is due on Mar 23 2027.\n\nBilling contact: Grace Silva (grace.silva@quillstone.example).\n\nThanks,\nChloe Reyes\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: grace.silva@quillstone.example\nTo: accounts@ourco.example\nSubject: Invoice INV-61205\n\nHello,\n\nPlease find attached invoice INV-61205 for Quillstone Media. It covers 3 line items, and the total due is $667.69. Payment is due on Mar 23 2027.\n\nBilling contact: Grace Silva (grace.silva@quillstone.example).\n\nThanks,\nChloe Reyes",
+  "key": {
+   "invoice_id": "INV-61205",
+   "customer": "Quillstone Media",
+   "due_date": "2027-03-23",
+   "total_usd": 667.69,
+   "line_items": 3,
+   "contact_email": "grace.silva@quillstone.example"
+  }
+ },
+ {
+  "id": "extract-031",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: grace@ourco.example\nTo: ben.reyes@ourco.example\nSubject: Re: corrected invoice for Tidewater Logistics\n\nHi Ben,\n\nThis invoice, INV-42382, replaces INV-32823, which went out with an error. Customer: Tidewater Logistics (account manager Ben Reyes).\n\nLine items:\n  - API usage tier 2: $774.10\n  - Data migration: $145.05\n  - Hardware token: $452.38  (removed at the customer's request; not billed)\n  - Annual support plan: $866.75\n  - Priority SLA add-on: $335.25\n\nSubtotal of billed items: $2,121.15. A 15% loyalty discount of $318.17 applies, and shipping is $25.00. The original due date was Sep 18 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Jonas Okafor <billing.okafor@tidewater.example>, and cc ben.reyes@ourco.example on any replies.\n\nBest,\nGrace Moreau\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: grace@ourco.example\nTo: ben.reyes@ourco.example\nSubject: Re: corrected invoice for Tidewater Logistics\n\nHi Ben,\n\nThis invoice, INV-42382, replaces INV-32823, which went out with an error. Customer: Tidewater Logistics (account manager Ben Reyes).\n\nLine items:\n  - API usage tier 2: $774.10\n  - Data migration: $145.05\n  - Hardware token: $452.38  (removed at the customer's request; not billed)\n  - Annual support plan: $866.75\n  - Priority SLA add-on: $335.25\n\nSubtotal of billed items: $2,121.15. A 15% loyalty discount of $318.17 applies, and shipping is $25.00. The original due date was Sep 18 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Jonas Okafor <billing.okafor@tidewater.example>, and cc ben.reyes@ourco.example on any replies.\n\nBest,\nGrace Moreau",
+  "key": {
+   "invoice_id": "INV-42382",
+   "customer": "Tidewater Logistics",
+   "due_date": "2027-10-09",
+   "total_usd": 1827.98,
+   "line_items": 4,
+   "contact_email": "billing.okafor@tidewater.example"
+  }
+ },
+ {
+  "id": "extract-032",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.silva@ferrous.example\nTo: accounts@ourco.example\nSubject: Invoice INV-55078\n\nHello,\n\nPlease find attached invoice INV-55078 for Ferrous Robotics. It covers 3 line items, and the total due is $1,941.35. Payment is due on 23 March 2027.\n\nBilling contact: Hiro Silva (billing.silva@ferrous.example).\n\nThanks,\nInes Novak\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.silva@ferrous.example\nTo: accounts@ourco.example\nSubject: Invoice INV-55078\n\nHello,\n\nPlease find attached invoice INV-55078 for Ferrous Robotics. It covers 3 line items, and the total due is $1,941.35. Payment is due on 23 March 2027.\n\nBilling contact: Hiro Silva (billing.silva@ferrous.example).\n\nThanks,\nInes Novak",
+  "key": {
+   "invoice_id": "INV-55078",
+   "customer": "Ferrous Robotics",
+   "due_date": "2027-03-23",
+   "total_usd": 1941.35,
+   "line_items": 3,
+   "contact_email": "billing.silva@ferrous.example"
+  }
+ },
+ {
+  "id": "extract-033",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: grace@ourco.example\nTo: dev.moreau@ourco.example\nSubject: Re: corrected invoice for Northwind Cycles\n\nHi Dev,\n\nThis invoice, INV-78854, replaces INV-10415, which went out with an error. Customer: Northwind Cycles (account manager Dev Moreau).\n\nLine items:\n  - Data migration: $615.73\n  - API usage tier 2: $543.77\n  - Extra seat licence: $273.22  (removed at the customer's request; not billed)\n  - Hardware token: $764.04\n  - Priority SLA add-on: $757.06\n  - Custom report pack: $276.71\n  - Onboarding workshop: $718.67\n\nSubtotal of billed items: $3,675.98. A 10% loyalty discount of $367.60 applies, and shipping is $12.50. The original due date was 7 January 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Ben Okafor <ben.okafor@northwind.example>, and cc dev.moreau@ourco.example on any replies.\n\nBest,\nGrace Tanaka\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: grace@ourco.example\nTo: dev.moreau@ourco.example\nSubject: Re: corrected invoice for Northwind Cycles\n\nHi Dev,\n\nThis invoice, INV-78854, replaces INV-10415, which went out with an error. Customer: Northwind Cycles (account manager Dev Moreau).\n\nLine items:\n  - Data migration: $615.73\n  - API usage tier 2: $543.77\n  - Extra seat licence: $273.22  (removed at the customer's request; not billed)\n  - Hardware token: $764.04\n  - Priority SLA add-on: $757.06\n  - Custom report pack: $276.71\n  - Onboarding workshop: $718.67\n\nSubtotal of billed items: $3,675.98. A 10% loyalty discount of $367.60 applies, and shipping is $12.50. The original due date was 7 January 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Ben Okafor <ben.okafor@northwind.example>, and cc dev.moreau@ourco.example on any replies.\n\nBest,\nGrace Tanaka",
+  "key": {
+   "invoice_id": "INV-78854",
+   "customer": "Northwind Cycles",
+   "due_date": "2027-01-28",
+   "total_usd": 3320.88,
+   "line_items": 6,
+   "contact_email": "ben.okafor@northwind.example"
+  }
+ },
+ {
+  "id": "extract-034",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: asha.silva@quillstone.example\nTo: accounts@ourco.example\nSubject: Invoice INV-91081\n\nHello,\n\nPlease find attached invoice INV-91081 for Quillstone Media. It covers 3 line items, and the total due is $500.08. Payment is due on Mar 2 2027.\n\nBilling contact: Asha Silva (asha.silva@quillstone.example).\n\nThanks,\nAsha Mensah\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: asha.silva@quillstone.example\nTo: accounts@ourco.example\nSubject: Invoice INV-91081\n\nHello,\n\nPlease find attached invoice INV-91081 for Quillstone Media. It covers 3 line items, and the total due is $500.08. Payment is due on Mar 2 2027.\n\nBilling contact: Asha Silva (asha.silva@quillstone.example).\n\nThanks,\nAsha Mensah",
+  "key": {
+   "invoice_id": "INV-91081",
+   "customer": "Quillstone Media",
+   "due_date": "2027-03-02",
+   "total_usd": 500.08,
+   "line_items": 3,
+   "contact_email": "asha.silva@quillstone.example"
+  }
+ },
+ {
+  "id": "extract-035",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: grace@ourco.example\nTo: billing.patel@ourco.example\nSubject: Re: corrected invoice for Harbor & Pine Ltd\n\nHi Elena,\n\nThis invoice, INV-71756, replaces INV-68766, which went out with an error. Customer: Harbor & Pine Ltd (account manager Elena Patel).\n\nLine items:\n  - API usage tier 2: $492.64\n  - Hardware token: $497.11\n  - Data migration: $816.16  (removed at the customer's request; not billed)\n\nSubtotal of billed items: $989.75. A 10% loyalty discount of $98.98 applies, and shipping is $49.99. The original due date was May 4, 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Ines Moreau <billing.moreau@harbor.example>, and cc billing.patel@ourco.example on any replies.\n\nBest,\nGrace Moreau\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: grace@ourco.example\nTo: billing.patel@ourco.example\nSubject: Re: corrected invoice for Harbor & Pine Ltd\n\nHi Elena,\n\nThis invoice, INV-71756, replaces INV-68766, which went out with an error. Customer: Harbor & Pine Ltd (account manager Elena Patel).\n\nLine items:\n  - API usage tier 2: $492.64\n  - Hardware token: $497.11\n  - Data migration: $816.16  (removed at the customer's request; not billed)\n\nSubtotal of billed items: $989.75. A 10% loyalty discount of $98.98 applies, and shipping is $49.99. The original due date was May 4, 2027; it has been extended by 21 days.\n\nPlease send the invoice to the billing contact, Ines Moreau <billing.moreau@harbor.example>, and cc billing.patel@ourco.example on any replies.\n\nBest,\nGrace Moreau",
+  "key": {
+   "invoice_id": "INV-71756",
+   "customer": "Harbor & Pine Ltd",
+   "due_date": "2027-05-25",
+   "total_usd": 940.76,
+   "line_items": 2,
+   "contact_email": "billing.moreau@harbor.example"
+  }
+ },
+ {
+  "id": "extract-036",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: gsilva@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-97894\n\nHello,\n\nPlease find attached invoice INV-97894 for Summit Ridge Outfitters. It covers 6 line items, and the total due is $1,987.94. Payment is due on Aug 18 2027.\n\nBilling contact: Grace Silva (gsilva@summit.example).\n\nThanks,\nHiro Lindqvist\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: gsilva@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-97894\n\nHello,\n\nPlease find attached invoice INV-97894 for Summit Ridge Outfitters. It covers 6 line items, and the total due is $1,987.94. Payment is due on Aug 18 2027.\n\nBilling contact: Grace Silva (gsilva@summit.example).\n\nThanks,\nHiro Lindqvist",
+  "key": {
+   "invoice_id": "INV-97894",
+   "customer": "Summit Ridge Outfitters",
+   "due_date": "2027-08-18",
+   "total_usd": 1987.94,
+   "line_items": 6,
+   "contact_email": "gsilva@summit.example"
+  }
+ },
+ {
+  "id": "extract-037",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: elena@ourco.example\nTo: ines.moreau@ourco.example\nSubject: Re: corrected invoice for Larkspur Dental Group\n\nHi Ines,\n\nThis invoice, INV-22768, replaces INV-12949, which went out with an error. Customer: Larkspur Dental Group (account manager Ines Moreau).\n\nLine items:\n  - Onboarding workshop: $273.09\n  - Hardware token: $223.15\n  - Annual support plan: $668.99\n  - Priority SLA add-on: $431.27  (removed at the customer's request; not billed)\n  - Extra seat licence: $213.90\n\nSubtotal of billed items: $1,379.13. A 5% loyalty discount of $68.96 applies, and shipping is $25.00. The original due date was 23 August 2027; it has been extended by 30 days.\n\nPlease send the invoice to the billing contact, Elena Moreau <elena.moreau@larkspur.example>, and cc ines.moreau@ourco.example on any replies.\n\nBest,\nElena Mensah\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: elena@ourco.example\nTo: ines.moreau@ourco.example\nSubject: Re: corrected invoice for Larkspur Dental Group\n\nHi Ines,\n\nThis invoice, INV-22768, replaces INV-12949, which went out with an error. Customer: Larkspur Dental Group (account manager Ines Moreau).\n\nLine items:\n  - Onboarding workshop: $273.09\n  - Hardware token: $223.15\n  - Annual support plan: $668.99\n  - Priority SLA add-on: $431.27  (removed at the customer's request; not billed)\n  - Extra seat licence: $213.90\n\nSubtotal of billed items: $1,379.13. A 5% loyalty discount of $68.96 applies, and shipping is $25.00. The original due date was 23 August 2027; it has been extended by 30 days.\n\nPlease send the invoice to the billing contact, Elena Moreau <elena.moreau@larkspur.example>, and cc ines.moreau@ourco.example on any replies.\n\nBest,\nElena Mensah",
+  "key": {
+   "invoice_id": "INV-22768",
+   "customer": "Larkspur Dental Group",
+   "due_date": "2027-09-22",
+   "total_usd": 1335.17,
+   "line_items": 4,
+   "contact_email": "elena.moreau@larkspur.example"
+  }
+ },
+ {
+  "id": "extract-038",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.reyes@harbor.example\nTo: accounts@ourco.example\nSubject: Invoice INV-58720\n\nHello,\n\nPlease find attached invoice INV-58720 for Harbor & Pine Ltd. It covers 4 line items, and the total due is $1,088.89. Payment is due on Jan 21 2027.\n\nBilling contact: Grace Reyes (billing.reyes@harbor.example).\n\nThanks,\nElena Silva\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.reyes@harbor.example\nTo: accounts@ourco.example\nSubject: Invoice INV-58720\n\nHello,\n\nPlease find attached invoice INV-58720 for Harbor & Pine Ltd. It covers 4 line items, and the total due is $1,088.89. Payment is due on Jan 21 2027.\n\nBilling contact: Grace Reyes (billing.reyes@harbor.example).\n\nThanks,\nElena Silva",
+  "key": {
+   "invoice_id": "INV-58720",
+   "customer": "Harbor & Pine Ltd",
+   "due_date": "2027-01-21",
+   "total_usd": 1088.89,
+   "line_items": 4,
+   "contact_email": "billing.reyes@harbor.example"
+  }
+ },
+ {
+  "id": "extract-039",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: kofi@ourco.example\nTo: billing.novak@ourco.example\nSubject: Re: corrected invoice for Ferrous Robotics\n\nHi Elena,\n\nThis invoice, INV-97285, replaces INV-15080, which went out with an error. Customer: Ferrous Robotics (account manager Elena Novak).\n\nLine items:\n  - Hardware token: $713.58\n  - Data migration: $70.55\n  - Onboarding workshop: $258.66  (removed at the customer's request; not billed)\n  - Extra seat licence: $255.84\n  - Annual support plan: $465.96\n  - Priority SLA add-on: $705.84\n\nSubtotal of billed items: $2,211.77. A 10% loyalty discount of $221.18 applies, and shipping is $49.99. The original due date was March 10, 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Dev Tanaka <dtanaka@ferrous.example>, and cc billing.novak@ourco.example on any replies.\n\nBest,\nKofi Silva\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: kofi@ourco.example\nTo: billing.novak@ourco.example\nSubject: Re: corrected invoice for Ferrous Robotics\n\nHi Elena,\n\nThis invoice, INV-97285, replaces INV-15080, which went out with an error. Customer: Ferrous Robotics (account manager Elena Novak).\n\nLine items:\n  - Hardware token: $713.58\n  - Data migration: $70.55\n  - Onboarding workshop: $258.66  (removed at the customer's request; not billed)\n  - Extra seat licence: $255.84\n  - Annual support plan: $465.96\n  - Priority SLA add-on: $705.84\n\nSubtotal of billed items: $2,211.77. A 10% loyalty discount of $221.18 applies, and shipping is $49.99. The original due date was March 10, 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Dev Tanaka <dtanaka@ferrous.example>, and cc billing.novak@ourco.example on any replies.\n\nBest,\nKofi Silva",
+  "key": {
+   "invoice_id": "INV-97285",
+   "customer": "Ferrous Robotics",
+   "due_date": "2027-03-24",
+   "total_usd": 2040.58,
+   "line_items": 5,
+   "contact_email": "dtanaka@ferrous.example"
+  }
+ },
+ {
+  "id": "extract-040",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: knovak@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-29151\n\nHello,\n\nPlease find attached invoice INV-29151 for Summit Ridge Outfitters. It covers 3 line items, and the total due is $1,160.12. Payment is due on 10 April 2027.\n\nBilling contact: Kofi Novak (knovak@summit.example).\n\nThanks,\nDev Novak\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: knovak@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-29151\n\nHello,\n\nPlease find attached invoice INV-29151 for Summit Ridge Outfitters. It covers 3 line items, and the total due is $1,160.12. Payment is due on 10 April 2027.\n\nBilling contact: Kofi Novak (knovak@summit.example).\n\nThanks,\nDev Novak",
+  "key": {
+   "invoice_id": "INV-29151",
+   "customer": "Summit Ridge Outfitters",
+   "due_date": "2027-04-10",
+   "total_usd": 1160.12,
+   "line_items": 3,
+   "contact_email": "knovak@summit.example"
+  }
+ },
+ {
+  "id": "extract-041",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: asha@ourco.example\nTo: asha.mensah@ourco.example\nSubject: Re: corrected invoice for Larkspur Dental Group\n\nHi Asha,\n\nThis invoice, INV-40816, replaces INV-77595, which went out with an error. Customer: Larkspur Dental Group (account manager Asha Mensah).\n\nLine items:\n  - Custom report pack: $469.45  (removed at the customer's request; not billed)\n  - Annual support plan: $246.11\n  - Onboarding workshop: $81.76\n  - Extra seat licence: $779.12\n  - Hardware token: $290.81\n  - API usage tier 2: $516.13\n  - Priority SLA add-on: $507.39\n\nSubtotal of billed items: $2,421.32. A 10% loyalty discount of $242.13 applies, and shipping is $25.00. The original due date was 24 April 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Hiro Moreau <billing.moreau@larkspur.example>, and cc asha.mensah@ourco.example on any replies.\n\nBest,\nAsha Reyes\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: asha@ourco.example\nTo: asha.mensah@ourco.example\nSubject: Re: corrected invoice for Larkspur Dental Group\n\nHi Asha,\n\nThis invoice, INV-40816, replaces INV-77595, which went out with an error. Customer: Larkspur Dental Group (account manager Asha Mensah).\n\nLine items:\n  - Custom report pack: $469.45  (removed at the customer's request; not billed)\n  - Annual support plan: $246.11\n  - Onboarding workshop: $81.76\n  - Extra seat licence: $779.12\n  - Hardware token: $290.81\n  - API usage tier 2: $516.13\n  - Priority SLA add-on: $507.39\n\nSubtotal of billed items: $2,421.32. A 10% loyalty discount of $242.13 applies, and shipping is $25.00. The original due date was 24 April 2027; it has been extended by 14 days.\n\nPlease send the invoice to the billing contact, Hiro Moreau <billing.moreau@larkspur.example>, and cc asha.mensah@ourco.example on any replies.\n\nBest,\nAsha Reyes",
+  "key": {
+   "invoice_id": "INV-40816",
+   "customer": "Larkspur Dental Group",
+   "due_date": "2027-05-08",
+   "total_usd": 2204.19,
+   "line_items": 6,
+   "contact_email": "billing.moreau@larkspur.example"
+  }
+ },
+ {
+  "id": "extract-042",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: billing.tanaka@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-97333\n\nHello,\n\nPlease find attached invoice INV-97333 for Summit Ridge Outfitters. It covers 5 line items, and the total due is $1,334.73. Payment is due on Sep 13 2027.\n\nBilling contact: Ines Tanaka (billing.tanaka@summit.example).\n\nThanks,\nElena Tanaka\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: billing.tanaka@summit.example\nTo: accounts@ourco.example\nSubject: Invoice INV-97333\n\nHello,\n\nPlease find attached invoice INV-97333 for Summit Ridge Outfitters. It covers 5 line items, and the total due is $1,334.73. Payment is due on Sep 13 2027.\n\nBilling contact: Ines Tanaka (billing.tanaka@summit.example).\n\nThanks,\nElena Tanaka",
+  "key": {
+   "invoice_id": "INV-97333",
+   "customer": "Summit Ridge Outfitters",
+   "due_date": "2027-09-13",
+   "total_usd": 1334.73,
+   "line_items": 5,
+   "contact_email": "billing.tanaka@summit.example"
+  }
+ },
+ {
+  "id": "extract-043",
+  "kind": "extract",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nFrom: farid@ourco.example\nTo: billing.silva@ourco.example\nSubject: Re: corrected invoice for Orchid Lane Bakery\n\nHi Asha,\n\nThis invoice, INV-16542, replaces INV-19620, which went out with an error. Customer: Orchid Lane Bakery (account manager Asha Silva).\n\nLine items:\n  - Hardware token: $728.98\n  - Annual support plan: $315.91\n  - Data migration: $481.30\n  - Onboarding workshop: $391.21  (removed at the customer's request; not billed)\n  - Extra seat licence: $131.54\n\nSubtotal of billed items: $1,657.73. A 15% loyalty discount of $248.66 applies, and shipping is $0.00. The original due date was 19 May 2027; it has been extended by 30 days.\n\nPlease send the invoice to the billing contact, Elena Silva <esilva@orchid.example>, and cc billing.silva@ourco.example on any replies.\n\nBest,\nFarid Patel\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: farid@ourco.example\nTo: billing.silva@ourco.example\nSubject: Re: corrected invoice for Orchid Lane Bakery\n\nHi Asha,\n\nThis invoice, INV-16542, replaces INV-19620, which went out with an error. Customer: Orchid Lane Bakery (account manager Asha Silva).\n\nLine items:\n  - Hardware token: $728.98\n  - Annual support plan: $315.91\n  - Data migration: $481.30\n  - Onboarding workshop: $391.21  (removed at the customer's request; not billed)\n  - Extra seat licence: $131.54\n\nSubtotal of billed items: $1,657.73. A 15% loyalty discount of $248.66 applies, and shipping is $0.00. The original due date was 19 May 2027; it has been extended by 30 days.\n\nPlease send the invoice to the billing contact, Elena Silva <esilva@orchid.example>, and cc billing.silva@ourco.example on any replies.\n\nBest,\nFarid Patel",
+  "key": {
+   "invoice_id": "INV-16542",
+   "customer": "Orchid Lane Bakery",
+   "due_date": "2027-06-18",
+   "total_usd": 1409.07,
+   "line_items": 4,
+   "contact_email": "esilva@orchid.example"
+  }
+ },
+ {
+  "id": "extract-044",
+  "kind": "extract",
+  "difficulty": "easy",
+  "prompt": "Document:\n<<<\nFrom: dnovak@larkspur.example\nTo: accounts@ourco.example\nSubject: Invoice INV-55798\n\nHello,\n\nPlease find attached invoice INV-55798 for Larkspur Dental Group. It covers 5 line items, and the total due is $2,566.38. Payment is due on Apr 29 2027.\n\nBilling contact: Dev Novak (dnovak@larkspur.example).\n\nThanks,\nHiro Moreau\n>>>\n\nReturn only a JSON object with exactly these keys:\n- \"invoice_id\": string, the id of the invoice this document bills (format INV-12345)\n- \"customer\": string, the customer company name exactly as written\n- \"due_date\": string, the date payment is now due, as YYYY-MM-DD\n- \"total_usd\": number, the amount the customer must pay now, in US dollars\n- \"line_items\": integer, the number of line items actually billed\n- \"contact_email\": string, the billing contact's email address\nNo prose and no code fence: just the JSON object.",
+  "document": "From: dnovak@larkspur.example\nTo: accounts@ourco.example\nSubject: Invoice INV-55798\n\nHello,\n\nPlease find attached invoice INV-55798 for Larkspur Dental Group. It covers 5 line items, and the total due is $2,566.38. Payment is due on Apr 29 2027.\n\nBilling contact: Dev Novak (dnovak@larkspur.example).\n\nThanks,\nHiro Moreau",
+  "key": {
+   "invoice_id": "INV-55798",
+   "customer": "Larkspur Dental Group",
+   "due_date": "2027-04-29",
+   "total_usd": 2566.38,
+   "line_items": 5,
+   "contact_email": "dnovak@larkspur.example"
+  }
+ },
+ {
+  "id": "math-000",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Kofi buys 4 notebooks at $15 each and 2 pens at $8 each, and pays with a $100 note. How many dollars of change does Kofi get?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 24
+ },
+ {
+  "id": "math-001",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many integers from 1 to 1636 inclusive are divisible by 7 or by 11 (or both), but are not divisible by 4?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 270
+ },
+ {
+  "id": "math-002",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A train travels at a constant 112 km/h for 105 minutes. How many kilometres does it travel?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 196
+ },
+ {
+  "id": "math-003",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many days are there from 8 August 2095 to 31 July 2099, counting both the first and the last day? (Gregorian calendar.)\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 1454
+ },
+ {
+  "id": "math-004",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A warehouse holds 120 boxes. 70% of them are shipped today. How many boxes are shipped today?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 84
+ },
+ {
+  "id": "math-005",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "A jacket costs $438.34. The shop raises the price by 22%, then a sale takes 15% off the raised price, then 7% sales tax is added at the till. After each of the three steps the price is rounded to the nearest cent (half a cent rounds up). What is the final price in cents?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 48637
+ },
+ {
+  "id": "math-006",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Hiro's first four test scores are 69, 87, 82, 82. What score on the fifth test makes the average of all five exactly 71?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 35
+ },
+ {
+  "id": "math-007",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "What is the remainder when 11^159 is divided by 19?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 1
+ },
+ {
+  "id": "math-008",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Dev buys 4 notebooks at $9 each and 4 pens at $2 each, and pays with a $100 note. How many dollars of change does Dev get?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 56
+ },
+ {
+  "id": "math-009",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "Pipe A alone fills a tank in 5 hours and pipe B alone fills it in 6 hours. A drain alone empties the full tank in 10 hours. Starting with the tank empty, all three are opened at once. How many minutes until the tank is full?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 225
+ },
+ {
+  "id": "math-010",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A train travels at a constant 104 km/h for 60 minutes. How many kilometres does it travel?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 104
+ },
+ {
+  "id": "math-011",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many integers from 1 to 3273 inclusive are divisible by 5 or by 3 (or both), but are not divisible by 6?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 982
+ },
+ {
+  "id": "math-012",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A warehouse holds 940 boxes. 15% of them are shipped today. How many boxes are shipped today?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 141
+ },
+ {
+  "id": "math-013",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many days are there from 26 December 2025 to Sep 16 2029, counting both the first and the last day? (Gregorian calendar.)\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 1361
+ },
+ {
+  "id": "math-014",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Dev's first four test scores are 94, 57, 59, 79. What score on the fifth test makes the average of all five exactly 71?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 66
+ },
+ {
+  "id": "math-015",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "A jacket costs $158.42. The shop raises the price by 12%, then a sale takes 30% off the raised price, then 9% sales tax is added at the till. After each of the three steps the price is rounded to the nearest cent (half a cent rounds up). What is the final price in cents?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 13538
+ },
+ {
+  "id": "math-016",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Elena buys 4 notebooks at $5 each and 3 pens at $6 each, and pays with a $100 note. How many dollars of change does Elena get?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 62
+ },
+ {
+  "id": "math-017",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "What is the remainder when 10^543 is divided by 17?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 12
+ },
+ {
+  "id": "math-018",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A train travels at a constant 76 km/h for 60 minutes. How many kilometres does it travel?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 76
+ },
+ {
+  "id": "math-019",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "Pipe A alone fills a tank in 12 hours and pipe B alone fills it in 10 hours. A drain alone empties the full tank in 20 hours. Starting with the tank empty, all three are opened at once. How many minutes until the tank is full?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 450
+ },
+ {
+  "id": "math-020",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A warehouse holds 760 boxes. 60% of them are shipped today. How many boxes are shipped today?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 456
+ },
+ {
+  "id": "math-021",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many integers from 1 to 1393 inclusive are divisible by 11 or by 13 (or both), but are not divisible by 7?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 192
+ },
+ {
+  "id": "math-022",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Ines's first four test scores are 80, 89, 94, 84. What score on the fifth test makes the average of all five exactly 74?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 23
+ },
+ {
+  "id": "math-023",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many days are there from 13 July 2012 to February 19, 2013, counting both the first and the last day? (Gregorian calendar.)\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 222
+ },
+ {
+  "id": "math-024",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Ben buys 6 notebooks at $8 each and 2 pens at $8 each, and pays with a $100 note. How many dollars of change does Ben get?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 36
+ },
+ {
+  "id": "math-025",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "A jacket costs $361.48. The shop raises the price by 18%, then a sale takes 15% off the raised price, then 8% sales tax is added at the till. After each of the three steps the price is rounded to the nearest cent (half a cent rounds up). What is the final price in cents?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 39158
+ },
+ {
+  "id": "math-026",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A train travels at a constant 72 km/h for 60 minutes. How many kilometres does it travel?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 72
+ },
+ {
+  "id": "math-027",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "What is the remainder when 17^438 is divided by 41?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 21
+ },
+ {
+  "id": "math-028",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A warehouse holds 1160 boxes. 85% of them are shipped today. How many boxes are shipped today?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 986
+ },
+ {
+  "id": "math-029",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "Pipe A alone fills a tank in 3 hours and pipe B alone fills it in 10 hours. A drain alone empties the full tank in 3 hours. Starting with the tank empty, all three are opened at once. How many minutes until the tank is full?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 600
+ },
+ {
+  "id": "math-030",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Dev's first four test scores are 73, 69, 74, 65. What score on the fifth test makes the average of all five exactly 70?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 69
+ },
+ {
+  "id": "math-031",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many integers from 1 to 3573 inclusive are divisible by 10 or by 3 (or both), but are not divisible by 6?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 834
+ },
+ {
+  "id": "math-032",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Grace buys 5 notebooks at $5 each and 2 pens at $4 each, and pays with a $100 note. How many dollars of change does Grace get?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 67
+ },
+ {
+  "id": "math-033",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many days are there from May 9, 2008 to 9 November 2014, counting both the first and the last day? (Gregorian calendar.)\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 2376
+ },
+ {
+  "id": "math-034",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A train travels at a constant 52 km/h for 180 minutes. How many kilometres does it travel?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 156
+ },
+ {
+  "id": "math-035",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "A jacket costs $383.83. The shop raises the price by 22%, then a sale takes 15% off the raised price, then 7% sales tax is added at the till. After each of the three steps the price is rounded to the nearest cent (half a cent rounds up). What is the final price in cents?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 42589
+ },
+ {
+  "id": "math-036",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A warehouse holds 60 boxes. 55% of them are shipped today. How many boxes are shipped today?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 33
+ },
+ {
+  "id": "math-037",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "What is the remainder when 18^54 is divided by 29?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 6
+ },
+ {
+  "id": "math-038",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Grace's first four test scores are 84, 63, 86, 72. What score on the fifth test makes the average of all five exactly 80?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 95
+ },
+ {
+  "id": "math-039",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "Pipe A alone fills a tank in 8 hours and pipe B alone fills it in 8 hours. A drain alone empties the full tank in 16 hours. Starting with the tank empty, all three are opened at once. How many minutes until the tank is full?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 320
+ },
+ {
+  "id": "math-040",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "Kofi buys 3 notebooks at $3 each and 3 pens at $9 each, and pays with a $100 note. How many dollars of change does Kofi get?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 64
+ },
+ {
+  "id": "math-041",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many integers from 1 to 2872 inclusive are divisible by 11 or by 6 (or both), but are not divisible by 5?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 557
+ },
+ {
+  "id": "math-042",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A train travels at a constant 100 km/h for 150 minutes. How many kilometres does it travel?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 250
+ },
+ {
+  "id": "math-043",
+  "kind": "math",
+  "difficulty": "hard",
+  "prompt": "How many days are there from Jan 11 2050 to Jun 21 2053, counting both the first and the last day? (Gregorian calendar.)\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 1258
+ },
+ {
+  "id": "math-044",
+  "kind": "math",
+  "difficulty": "easy",
+  "prompt": "A warehouse holds 1160 boxes. 40% of them are shipped today. How many boxes are shipped today?\n\nWork it out, then give the final answer as a whole number on the last line, in exactly the form `ANSWER: <integer>` (digits only, optional leading minus, no units, no commas).",
+  "key": 464
+ },
+ {
+  "id": "code-000",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "rle",
+  "fn": "rle_encode",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def rle_encode(s: str) -> str\n\nRun-length encode a string of letters: each maximal run of one character becomes the character followed by the run length, e.g. 'aaabcc' -> 'a3b1c2'. The empty string encodes to ''.\n\nExamples:\n    rle_encode('baaaaaa') == 'b1a6'\n    rle_encode('bbabb') == 'b2a1b2'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "baaaaaa"
+    ],
+    "b1a6"
+   ],
+   [
+    [
+     "bbabb"
+    ],
+    "b2a1b2"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     ""
+    ],
+    ""
+   ],
+   [
+    [
+     "a"
+    ],
+    "a1"
+   ],
+   [
+    [
+     "abc"
+    ],
+    "a1b1c1"
+   ],
+   [
+    [
+     "baaaaaa"
+    ],
+    "b1a6"
+   ],
+   [
+    [
+     "bbabb"
+    ],
+    "b2a1b2"
+   ],
+   [
+    [
+     "aabbab"
+    ],
+    "a2b2a1b1"
+   ],
+   [
+    [
+     "aaabbbaaa"
+    ],
+    "a3b3a3"
+   ],
+   [
+    [
+     "babaaaaaa"
+    ],
+    "b1a1b1a6"
+   ],
+   [
+    [
+     "aaaaaaba"
+    ],
+    "a6b1a1"
+   ],
+   [
+    [
+     "abaaba"
+    ],
+    "a1b1a2b1a1"
+   ],
+   [
+    [
+     "aabaa"
+    ],
+    "a2b1a2"
+   ],
+   [
+    [
+     "aba"
+    ],
+    "a1b1a1"
+   ],
+   [
+    [
+     "abbaaaaaa"
+    ],
+    "a1b2a6"
+   ],
+   [
+    [
+     "aaabbbaa"
+    ],
+    "a3b3a2"
+   ],
+   [
+    [
+     "bbbbbaabaa"
+    ],
+    "b5a2b1a2"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-001",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "rle-omit-one",
+  "fn": "rle_encode",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def rle_encode(s: str) -> str\n\nRun-length encode a string of letters: each maximal run of one character becomes the character followed by the run length, except that a run of length 1 is written as the character alone, e.g. 'aaabcc' -> 'a3bc2'. The empty string encodes to ''.\n\nExamples:\n    rle_encode('abbaba') == 'ab2aba'\n    rle_encode('bbbaabbabaab') == 'b3a2b2aba2b'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "abbaba"
+    ],
+    "ab2aba"
+   ],
+   [
+    [
+     "bbbaabbabaab"
+    ],
+    "b3a2b2aba2b"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     ""
+    ],
+    ""
+   ],
+   [
+    [
+     "a"
+    ],
+    "a"
+   ],
+   [
+    [
+     "abc"
+    ],
+    "abc"
+   ],
+   [
+    [
+     "abbaba"
+    ],
+    "ab2aba"
+   ],
+   [
+    [
+     "bbbaabbabaab"
+    ],
+    "b3a2b2aba2b"
+   ],
+   [
+    [
+     "aaabaa"
+    ],
+    "a3ba2"
+   ],
+   [
+    [
+     "abbbb"
+    ],
+    "ab4"
+   ],
+   [
+    [
+     "babba"
+    ],
+    "bab2a"
+   ],
+   [
+    [
+     "aa"
+    ],
+    "a2"
+   ],
+   [
+    [
+     "aabbbbbbaa"
+    ],
+    "a2b6a2"
+   ],
+   [
+    [
+     "bbbababa"
+    ],
+    "b3ababa"
+   ],
+   [
+    [
+     "aaa"
+    ],
+    "a3"
+   ],
+   [
+    [
+     "ababaabaa"
+    ],
+    "ababa2ba2"
+   ],
+   [
+    [
+     "abaabbba"
+    ],
+    "aba2b3a"
+   ],
+   [
+    [
+     "ba"
+    ],
+    "ba"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-002",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "roman-to-int",
+  "fn": "roman_to_int",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def roman_to_int(s: str) -> int\n\nConvert a valid uppercase Roman numeral (1 to 3999, standard subtractive notation) to an int.\n\nExamples:\n    roman_to_int('CCXI') == 211\n    roman_to_int('MCVII') == 1107\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "CCXI"
+    ],
+    211
+   ],
+   [
+    [
+     "MCVII"
+    ],
+    1107
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "I"
+    ],
+    1
+   ],
+   [
+    [
+     "MMMCMXCIX"
+    ],
+    3999
+   ],
+   [
+    [
+     "XLIV"
+    ],
+    44
+   ],
+   [
+    [
+     "CCXI"
+    ],
+    211
+   ],
+   [
+    [
+     "MCVII"
+    ],
+    1107
+   ],
+   [
+    [
+     "MMMDLIX"
+    ],
+    3559
+   ],
+   [
+    [
+     "MMMCCXLIII"
+    ],
+    3243
+   ],
+   [
+    [
+     "MMCMLXXXIX"
+    ],
+    2989
+   ],
+   [
+    [
+     "CCCXXXIV"
+    ],
+    334
+   ],
+   [
+    [
+     "MMMDLXXXVII"
+    ],
+    3587
+   ],
+   [
+    [
+     "MMCXCII"
+    ],
+    2192
+   ],
+   [
+    [
+     "DCCCXXXIV"
+    ],
+    834
+   ],
+   [
+    [
+     "CCCLXV"
+    ],
+    365
+   ],
+   [
+    [
+     "MCLIV"
+    ],
+    1154
+   ],
+   [
+    [
+     "MDCLXXXIX"
+    ],
+    1689
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-003",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "int-to-roman",
+  "fn": "int_to_roman",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def int_to_roman(n: int) -> str\n\nConvert an int from 1 to 3999 to an uppercase Roman numeral in standard subtractive notation (4 is 'IV', 9 is 'IX', 40 is 'XL', 90 is 'XC', 400 is 'CD', 900 is 'CM').\n\nExamples:\n    int_to_roman(3167) == 'MMMCLXVII'\n    int_to_roman(2447) == 'MMCDXLVII'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     3167
+    ],
+    "MMMCLXVII"
+   ],
+   [
+    [
+     2447
+    ],
+    "MMCDXLVII"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     1
+    ],
+    "I"
+   ],
+   [
+    [
+     3999
+    ],
+    "MMMCMXCIX"
+   ],
+   [
+    [
+     444
+    ],
+    "CDXLIV"
+   ],
+   [
+    [
+     1994
+    ],
+    "MCMXCIV"
+   ],
+   [
+    [
+     3167
+    ],
+    "MMMCLXVII"
+   ],
+   [
+    [
+     2447
+    ],
+    "MMCDXLVII"
+   ],
+   [
+    [
+     3701
+    ],
+    "MMMDCCI"
+   ],
+   [
+    [
+     2421
+    ],
+    "MMCDXXI"
+   ],
+   [
+    [
+     2122
+    ],
+    "MMCXXII"
+   ],
+   [
+    [
+     3460
+    ],
+    "MMMCDLX"
+   ],
+   [
+    [
+     855
+    ],
+    "DCCCLV"
+   ],
+   [
+    [
+     3132
+    ],
+    "MMMCXXXII"
+   ],
+   [
+    [
+     3159
+    ],
+    "MMMCLIX"
+   ],
+   [
+    [
+     3332
+    ],
+    "MMMCCCXXXII"
+   ],
+   [
+    [
+     3852
+    ],
+    "MMMDCCCLII"
+   ],
+   [
+    [
+     1234
+    ],
+    "MCCXXXIV"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-004",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "duration",
+  "fn": "parse_duration",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def parse_duration(s: str) -> int\n\nParse a duration string into a total number of seconds (an int). The string is a sequence of <non-negative integer><unit> parts. Units are d (days), h, m, s; each unit appears at most once and units appear in that order (largest first). Whitespace is allowed between parts and around the string. At least one part is required. Anything else (an unknown unit, a repeated unit, units out of order, an empty string, a number with no unit) must raise ValueError.\n\nExamples:\n    parse_duration('27d85h73s') == 2638873\n    parse_duration('0m 58s') == 58\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "27d85h73s"
+    ],
+    2638873
+   ],
+   [
+    [
+     "0m 58s"
+    ],
+    58
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "1h30m"
+    ],
+    5400
+   ],
+   [
+    [
+     "  2d 3s "
+    ],
+    172803
+   ],
+   [
+    [
+     ""
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "5"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "1h1h"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "30m1h"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "0s"
+    ],
+    0
+   ],
+   [
+    [
+     "27d85h73s"
+    ],
+    2638873
+   ],
+   [
+    [
+     "0m 58s"
+    ],
+    58
+   ],
+   [
+    [
+     "57d17h"
+    ],
+    4986000
+   ],
+   [
+    [
+     "30d32h51s"
+    ],
+    2707251
+   ],
+   [
+    [
+     "69d 75h 92m69d"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "47d 87m"
+    ],
+    4066020
+   ],
+   [
+    [
+     "19s23d"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "95d4h25s"
+    ],
+    8222425
+   ],
+   [
+    [
+     "46s42d"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "74d 86h 25m 83s"
+    ],
+    6704783
+   ],
+   [
+    [
+     "92d 67h 11m"
+    ],
+    8190660
+   ],
+   [
+    [
+     "10d 12h"
+    ],
+    907200
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-005",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "duration-weeks",
+  "fn": "parse_duration",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def parse_duration(s: str) -> int\n\nParse a duration string into a total number of seconds (an int). The string is a sequence of <non-negative integer><unit> parts. Units are w (weeks), d (days), h, m, s; each unit appears at most once and units appear in that order (largest first). Whitespace is allowed between parts and around the string. At least one part is required. Anything else (an unknown unit, a repeated unit, units out of order, an empty string, a number with no unit) must raise ValueError.\n\nExamples:\n    parse_duration('51d') == 4406400\n    parse_duration('30h') == 108000\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "51d"
+    ],
+    4406400
+   ],
+   [
+    [
+     "30h"
+    ],
+    108000
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "1w"
+    ],
+    604800
+   ],
+   [
+    [
+     "2w 1d"
+    ],
+    1296000
+   ],
+   [
+    [
+     "1d1w"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     " "
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "10x"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "3h 2m 1s"
+    ],
+    10921
+   ],
+   [
+    [
+     "25x 0d"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "51d"
+    ],
+    4406400
+   ],
+   [
+    [
+     "73d 27s73d"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "23d 62h23d"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "30h"
+    ],
+    108000
+   ],
+   [
+    [
+     "13w92s"
+    ],
+    7862492
+   ],
+   [
+    [
+     "85w 46d"
+    ],
+    55382400
+   ],
+   [
+    [
+     "27x"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "8h 15s"
+    ],
+    28815
+   ],
+   [
+    [
+     "14d3h"
+    ],
+    1220400
+   ],
+   [
+    [
+     "0d84m34s"
+    ],
+    5074
+   ],
+   [
+    [
+     "55h5d"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-006",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "merge-closed",
+  "fn": "merge_intervals",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def merge_intervals(intervals: list[list[int]]) -> list[list[int]]\n\nGiven closed intervals [start, end] with start < end, in any order, merge every pair that overlaps or touches (so [1, 3] and [3, 5] become [1, 5]) and return the merged intervals as a list of [start, end] lists sorted by start. An empty input returns [].\n\nExamples:\n    merge_intervals([[1, 3], [16, 19], [23, 27]]) == [[1, 3], [16, 19], [23, 27]]\n    merge_intervals([[4, 9], [25, 27], [14, 15], [5, 6]]) == [[4, 9], [14, 15], [25, 27]]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      [
+       1,
+       3
+      ],
+      [
+       16,
+       19
+      ],
+      [
+       23,
+       27
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      23,
+      27
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       4,
+       9
+      ],
+      [
+       25,
+       27
+      ],
+      [
+       14,
+       15
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    ],
+    [
+     [
+      4,
+      9
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      25,
+      27
+     ]
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      5
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       5,
+       6
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       3
+      ],
+      [
+       16,
+       19
+      ],
+      [
+       23,
+       27
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      23,
+      27
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       4,
+       9
+      ],
+      [
+       25,
+       27
+      ],
+      [
+       14,
+       15
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    ],
+    [
+     [
+      4,
+      9
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      25,
+      27
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       23,
+       27
+      ],
+      [
+       30,
+       33
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       10,
+       15
+      ],
+      [
+       13,
+       16
+      ]
+     ]
+    ],
+    [
+     [
+      8,
+      16
+     ],
+     [
+      23,
+      27
+     ],
+     [
+      30,
+      33
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       28,
+       32
+      ]
+     ]
+    ],
+    [
+     [
+      28,
+      32
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       19,
+       25
+      ],
+      [
+       23,
+       28
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    ],
+    [
+     [
+      14,
+      15
+     ],
+     [
+      19,
+      28
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       8,
+       11
+      ],
+      [
+       28,
+       32
+      ],
+      [
+       20,
+       26
+      ],
+      [
+       30,
+       31
+      ],
+      [
+       15,
+       18
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       30,
+       35
+      ]
+     ]
+    ],
+    [
+     [
+      5,
+      11
+     ],
+     [
+      15,
+      18
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      28,
+      35
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       17,
+       21
+      ],
+      [
+       16,
+       18
+      ],
+      [
+       13,
+       19
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       10,
+       15
+      ],
+      [
+       24,
+       25
+      ]
+     ]
+    ],
+    [
+     [
+      4,
+      6
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      24,
+      25
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       29,
+       30
+      ],
+      [
+       14,
+       17
+      ]
+     ]
+    ],
+    [
+     [
+      14,
+      17
+     ],
+     [
+      29,
+      30
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       8,
+       13
+      ],
+      [
+       18,
+       22
+      ],
+      [
+       22,
+       28
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      8,
+      13
+     ],
+     [
+      18,
+      28
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       27,
+       30
+      ],
+      [
+       23,
+       28
+      ],
+      [
+       9,
+       12
+      ]
+     ]
+    ],
+    [
+     [
+      9,
+      12
+     ],
+     [
+      23,
+      30
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       3,
+       9
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       19,
+       24
+      ]
+     ]
+    ],
+    [
+     [
+      2,
+      9
+     ],
+     [
+      19,
+      24
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       4,
+       8
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       20,
+       24
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       15,
+       21
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      15,
+      24
+     ]
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-007",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "merge-half-open",
+  "fn": "merge_intervals",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def merge_intervals(intervals: list[list[int]]) -> list[list[int]]\n\nGiven half-open intervals [start, end) with start < end, in any order, merge every pair that overlaps. Intervals that only touch do NOT overlap, so [1, 3] and [3, 5] stay separate. Return the merged intervals as a list of [start, end] lists sorted by start. An empty input returns [].\n\nExamples:\n    merge_intervals([[6, 7], [16, 18], [24, 28], [20, 23], [17, 23], [24, 29], [11, 13]]) == [[6, 7], [11, 13], [16, 23], [24, 29]]\n    merge_intervals([[12, 15]]) == [[12, 15]]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      [
+       6,
+       7
+      ],
+      [
+       16,
+       18
+      ],
+      [
+       24,
+       28
+      ],
+      [
+       20,
+       23
+      ],
+      [
+       17,
+       23
+      ],
+      [
+       24,
+       29
+      ],
+      [
+       11,
+       13
+      ]
+     ]
+    ],
+    [
+     [
+      6,
+      7
+     ],
+     [
+      11,
+      13
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      24,
+      29
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       12,
+       15
+      ]
+     ]
+    ],
+    [
+     [
+      12,
+      15
+     ]
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      5
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      5
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    [
+     [
+      2,
+      3
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       6,
+       7
+      ],
+      [
+       16,
+       18
+      ],
+      [
+       24,
+       28
+      ],
+      [
+       20,
+       23
+      ],
+      [
+       17,
+       23
+      ],
+      [
+       24,
+       29
+      ],
+      [
+       11,
+       13
+      ]
+     ]
+    ],
+    [
+     [
+      6,
+      7
+     ],
+     [
+      11,
+      13
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      24,
+      29
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       12,
+       15
+      ]
+     ]
+    ],
+    [
+     [
+      12,
+      15
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       25,
+       28
+      ]
+     ]
+    ],
+    [
+     [
+      25,
+      28
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       4,
+       10
+      ],
+      [
+       27,
+       32
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       23,
+       29
+      ],
+      [
+       28,
+       33
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    ],
+    [
+     [
+      0,
+      4
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      23,
+      33
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       17,
+       22
+      ],
+      [
+       28,
+       29
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       7,
+       13
+      ],
+      [
+       17,
+       21
+      ]
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      7,
+      13
+     ],
+     [
+      17,
+      22
+     ],
+     [
+      28,
+      29
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       12,
+       14
+      ]
+     ]
+    ],
+    [
+     [
+      12,
+      14
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       6,
+       11
+      ],
+      [
+       25,
+       30
+      ]
+     ]
+    ],
+    [
+     [
+      6,
+      11
+     ],
+     [
+      25,
+      30
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       4
+      ],
+      [
+       11,
+       14
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      6
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      11,
+      14
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       13,
+       17
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       20,
+       24
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       23,
+       26
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       25,
+       28
+      ]
+     ]
+    ],
+    [
+     [
+      0,
+      4
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      13,
+      17
+     ],
+     [
+      20,
+      28
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       12,
+       17
+      ],
+      [
+       22,
+       26
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       24,
+       30
+      ],
+      [
+       17,
+       18
+      ],
+      [
+       25,
+       26
+      ]
+     ]
+    ],
+    [
+     [
+      12,
+      17
+     ],
+     [
+      17,
+      18
+     ],
+     [
+      22,
+      30
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       9,
+       14
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       26,
+       28
+      ],
+      [
+       28,
+       32
+      ],
+      [
+       19,
+       22
+      ],
+      [
+       29,
+       35
+      ]
+     ]
+    ],
+    [
+     [
+      4,
+      6
+     ],
+     [
+      9,
+      14
+     ],
+     [
+      19,
+      22
+     ],
+     [
+      26,
+      28
+     ],
+     [
+      28,
+      35
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       11,
+       17
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    ],
+    [
+     [
+      9,
+      10
+     ],
+     [
+      11,
+      17
+     ]
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-008",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "top-k-alpha",
+  "fn": "top_k_words",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def top_k_words(text: str, k: int) -> list[str]\n\nLowercase the text and split it into words, where a word is a maximal run of the ASCII letters a-z (so \"it's\" is the two words 'it' and 's'). Return the k most frequent words, most frequent first; break ties alphabetically. If there are fewer than k distinct words, return them all.\n\nExamples:\n    top_k_words('cherry -- ', 2) == ['cherry']\n    top_k_words(\"it's. fig, cherry. fig! fig -- fig\\nfig! date. date apple\\ndate kiwi\\n\", 1) == ['fig']\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "cherry -- ",
+     2
+    ],
+    [
+     "cherry"
+    ]
+   ],
+   [
+    [
+     "it's. fig, cherry. fig! fig -- fig\nfig! date. date apple\ndate kiwi\n",
+     1
+    ],
+    [
+     "fig"
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "",
+     3
+    ],
+    []
+   ],
+   [
+    [
+     "b a b a c",
+     2
+    ],
+    [
+     "a",
+     "b"
+    ]
+   ],
+   [
+    [
+     "It's it's IT",
+     5
+    ],
+    [
+     "it",
+     "s"
+    ]
+   ],
+   [
+    [
+     "cherry -- ",
+     2
+    ],
+    [
+     "cherry"
+    ]
+   ],
+   [
+    [
+     "it's. fig, cherry. fig! fig -- fig\nfig! date. date apple\ndate kiwi\n",
+     1
+    ],
+    [
+     "fig"
+    ]
+   ],
+   [
+    [
+     "kiwi\nBanana. date, kiwi, date kiwi -- it's. Banana date. fig\ndate -- cherry -- apple it's! cherry -- Banana Banana it's ",
+     2
+    ],
+    [
+     "banana",
+     "date"
+    ]
+   ],
+   [
+    [
+     "date GRAPE. apple! apple -- cherry GRAPE\nit's\ndate, Banana -- kiwi -- GRAPE\n",
+     1
+    ],
+    [
+     "grape"
+    ]
+   ],
+   [
+    [
+     "it's -- kiwi cherry. it's\nkiwi -- ",
+     3
+    ],
+    [
+     "it",
+     "kiwi",
+     "s"
+    ]
+   ],
+   [
+    [
+     "kiwi fig cherry -- date. date Banana -- date! cherry, date. kiwi fig. kiwi -- apple, it's. ",
+     3
+    ],
+    [
+     "date",
+     "kiwi",
+     "cherry"
+    ]
+   ],
+   [
+    [
+     "kiwi. fig apple\nfig! cherry, date! GRAPE cherry. kiwi. fig -- ",
+     3
+    ],
+    [
+     "fig",
+     "cherry",
+     "kiwi"
+    ]
+   ],
+   [
+    [
+     "it's -- date ",
+     2
+    ],
+    [
+     "date",
+     "it"
+    ]
+   ],
+   [
+    [
+     "kiwi! it's -- apple, GRAPE ",
+     3
+    ],
+    [
+     "apple",
+     "grape",
+     "it"
+    ]
+   ],
+   [
+    [
+     "apple Banana, GRAPE! date. fig! apple. Banana fig, cherry! ",
+     4
+    ],
+    [
+     "apple",
+     "banana",
+     "fig",
+     "cherry"
+    ]
+   ],
+   [
+    [
+     "cherry! GRAPE. GRAPE! kiwi! Banana cherry! GRAPE! Banana. apple, Banana\n",
+     3
+    ],
+    [
+     "banana",
+     "grape",
+     "cherry"
+    ]
+   ],
+   [
+    [
+     "Banana -- kiwi. date, GRAPE. apple, kiwi, fig, Banana. apple. kiwi! apple. Banana. apple -- ",
+     4
+    ],
+    [
+     "apple",
+     "banana",
+     "kiwi",
+     "date"
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-009",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "top-k-first-seen",
+  "fn": "top_k_words",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def top_k_words(text: str, k: int) -> list[str]\n\nLowercase the text and split it into words, where a word is a maximal run of the ASCII letters a-z (so \"it's\" is the two words 'it' and 's'). Return the k most frequent words, most frequent first; break ties by which word first appears earlier in the text. If there are fewer than k distinct words, return them all.\n\nExamples:\n    top_k_words('Banana\\nBanana, apple -- kiwi! cherry -- cherry -- ', 3) == ['banana', 'cherry', 'apple']\n    top_k_words(\"it's -- date it's! apple! date -- Banana GRAPE. GRAPE. kiwi. date! apple apple -- date\\ndate apple. \", 3) == ['date', 'apple', 'it']\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "Banana\nBanana, apple -- kiwi! cherry -- cherry -- ",
+     3
+    ],
+    [
+     "banana",
+     "cherry",
+     "apple"
+    ]
+   ],
+   [
+    [
+     "it's -- date it's! apple! date -- Banana GRAPE. GRAPE. kiwi. date! apple apple -- date\ndate apple. ",
+     3
+    ],
+    [
+     "date",
+     "apple",
+     "it"
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "",
+     3
+    ],
+    []
+   ],
+   [
+    [
+     "b a b a c",
+     2
+    ],
+    [
+     "b",
+     "a"
+    ]
+   ],
+   [
+    [
+     "zeta alpha zeta alpha",
+     1
+    ],
+    [
+     "zeta"
+    ]
+   ],
+   [
+    [
+     "Banana\nBanana, apple -- kiwi! cherry -- cherry -- ",
+     3
+    ],
+    [
+     "banana",
+     "cherry",
+     "apple"
+    ]
+   ],
+   [
+    [
+     "it's -- date it's! apple! date -- Banana GRAPE. GRAPE. kiwi. date! apple apple -- date\ndate apple. ",
+     3
+    ],
+    [
+     "date",
+     "apple",
+     "it"
+    ]
+   ],
+   [
+    [
+     "Banana, date, fig, it's\nfig Banana -- cherry -- GRAPE, date kiwi. Banana, ",
+     1
+    ],
+    [
+     "banana"
+    ]
+   ],
+   [
+    [
+     "cherry\ncherry Banana ",
+     1
+    ],
+    [
+     "cherry"
+    ]
+   ],
+   [
+    [
+     "Banana! kiwi, apple\ncherry. date. cherry, GRAPE, cherry -- apple\nGRAPE -- kiwi -- date\nit's -- cherry\ncherry\ncherry! fig -- ",
+     3
+    ],
+    [
+     "cherry",
+     "kiwi",
+     "apple"
+    ]
+   ],
+   [
+    [
+     "date. ",
+     3
+    ],
+    [
+     "date"
+    ]
+   ],
+   [
+    [
+     "GRAPE -- date -- it's, GRAPE -- GRAPE. it's\n",
+     5
+    ],
+    [
+     "grape",
+     "it",
+     "s",
+     "date"
+    ]
+   ],
+   [
+    [
+     "fig, date -- date, GRAPE\nGRAPE date! fig. cherry\n",
+     4
+    ],
+    [
+     "date",
+     "fig",
+     "grape",
+     "cherry"
+    ]
+   ],
+   [
+    [
+     "GRAPE. cherry -- ",
+     4
+    ],
+    [
+     "grape",
+     "cherry"
+    ]
+   ],
+   [
+    [
+     "date, date! GRAPE kiwi, kiwi, Banana, it's GRAPE. Banana! it's! apple -- apple! it's, GRAPE! date -- Banana ",
+     2
+    ],
+    [
+     "date",
+     "grape"
+    ]
+   ],
+   [
+    [
+     "date! GRAPE\nkiwi, it's\nkiwi! fig\nfig. kiwi. Banana! kiwi\nit's it's\nBanana kiwi! fig! Banana. fig -- apple\n",
+     2
+    ],
+    [
+     "kiwi",
+     "fig"
+    ]
+   ],
+   [
+    [
+     "date Banana! fig GRAPE -- GRAPE\ncherry -- date, cherry, kiwi -- cherry GRAPE fig ",
+     2
+    ],
+    [
+     "grape",
+     "cherry"
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-010",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "isbn10",
+  "fn": "is_valid_isbn10",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def is_valid_isbn10(s: str) -> bool\n\nReturn True if s is a valid ISBN-10. Hyphens may appear anywhere and are ignored. After removing them there must be exactly 10 characters: nine digits 0-9 followed by a check character that is a digit or an uppercase 'X' (meaning 10; lowercase 'x' is invalid). The number is valid when the sum of (10 - i) * value_i over positions i = 0..9 is divisible by 11.\n\nExamples:\n    is_valid_isbn10('1-024-02006-2') == False\n    is_valid_isbn10('0910761556') == False\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "1-024-02006-2"
+    ],
+    false
+   ],
+   [
+    [
+     "0910761556"
+    ],
+    false
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "0-306-40615-2"
+    ],
+    true
+   ],
+   [
+    [
+     "0306406153"
+    ],
+    false
+   ],
+   [
+    [
+     "123456789X"
+    ],
+    true
+   ],
+   [
+    [
+     "123456789x"
+    ],
+    false
+   ],
+   [
+    [
+     ""
+    ],
+    false
+   ],
+   [
+    [
+     "X123456789"
+    ],
+    false
+   ],
+   [
+    [
+     "1-024-02006-2"
+    ],
+    false
+   ],
+   [
+    [
+     "0910761556"
+    ],
+    false
+   ],
+   [
+    [
+     "5-241-21017-X"
+    ],
+    false
+   ],
+   [
+    [
+     "6-441-59548-6"
+    ],
+    true
+   ],
+   [
+    [
+     "5647092810"
+    ],
+    true
+   ],
+   [
+    [
+     "5-216-73933-5"
+    ],
+    true
+   ],
+   [
+    [
+     "9813497882"
+    ],
+    true
+   ],
+   [
+    [
+     "3-881-17752-5"
+    ],
+    false
+   ],
+   [
+    [
+     "5901970732"
+    ],
+    false
+   ],
+   [
+    [
+     "3-140-10462-X"
+    ],
+    false
+   ],
+   [
+    [
+     "7404759328"
+    ],
+    false
+   ],
+   [
+    [
+     "9-789-91582-9"
+    ],
+    true
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-011",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "isbn13",
+  "fn": "is_valid_isbn13",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def is_valid_isbn13(s: str) -> bool\n\nReturn True if s is a valid ISBN-13. Hyphens may appear anywhere and are ignored. After removing them there must be exactly 13 digits 0-9. The number is valid when the sum of the digits, weighted 1, 3, 1, 3, ... from the left, is divisible by 10.\n\nExamples:\n    is_valid_isbn13('979-0-3760-7866-6') == True\n    is_valid_isbn13('978-7-1278-9535-1') == True\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "979-0-3760-7866-6"
+    ],
+    true
+   ],
+   [
+    [
+     "978-7-1278-9535-1"
+    ],
+    true
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "978-0-306-40615-7"
+    ],
+    true
+   ],
+   [
+    [
+     "9780306406158"
+    ],
+    false
+   ],
+   [
+    [
+     ""
+    ],
+    false
+   ],
+   [
+    [
+     "978030640615a"
+    ],
+    false
+   ],
+   [
+    [
+     "979-0-3760-7866-6"
+    ],
+    true
+   ],
+   [
+    [
+     "978-7-1278-9535-1"
+    ],
+    true
+   ],
+   [
+    [
+     "9781097449238"
+    ],
+    false
+   ],
+   [
+    [
+     "978-5-5906-0918-5"
+    ],
+    true
+   ],
+   [
+    [
+     "9795808573857"
+    ],
+    false
+   ],
+   [
+    [
+     "9788125572312"
+    ],
+    true
+   ],
+   [
+    [
+     "978-4-7698-6886-6"
+    ],
+    true
+   ],
+   [
+    [
+     "978-7-6140-0467-9"
+    ],
+    true
+   ],
+   [
+    [
+     "978-3-8045-0221-6"
+    ],
+    false
+   ],
+   [
+    [
+     "979-2-5997-0738-5"
+    ],
+    true
+   ],
+   [
+    [
+     "9783831609680"
+    ],
+    true
+   ],
+   [
+    [
+     "9497786315442"
+    ],
+    false
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-012",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "spiral",
+  "fn": "spiral_order",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def spiral_order(matrix: list[list[int]]) -> list[int]\n\nReturn the elements of a rectangular matrix in clockwise spiral order, starting at the top-left corner and moving right first. An empty matrix ([] or [[]]) returns [].\n\nExamples:\n    spiral_order([[4], [3]]) == [4, 3]\n    spiral_order([[0, 6, 9], [2, 9, 6], [4, 7, 5], [2, 5, 4], [3, 6, 2]]) == [0, 6, 9, 6, 5, 4, 2, 6, 3, 2, 4, 2, 9, 7, 5]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      [
+       4
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      [
+       0,
+       6,
+       9
+      ],
+      [
+       2,
+       9,
+       6
+      ],
+      [
+       4,
+       7,
+       5
+      ],
+      [
+       2,
+       5,
+       4
+      ],
+      [
+       3,
+       6,
+       2
+      ]
+     ]
+    ],
+    [
+     0,
+     6,
+     9,
+     6,
+     5,
+     4,
+     2,
+     6,
+     3,
+     2,
+     4,
+     2,
+     9,
+     7,
+     5
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    [
+     1
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      [
+       4
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      [
+       0,
+       6,
+       9
+      ],
+      [
+       2,
+       9,
+       6
+      ],
+      [
+       4,
+       7,
+       5
+      ],
+      [
+       2,
+       5,
+       4
+      ],
+      [
+       3,
+       6,
+       2
+      ]
+     ]
+    ],
+    [
+     0,
+     6,
+     9,
+     6,
+     5,
+     4,
+     2,
+     6,
+     3,
+     2,
+     4,
+     2,
+     9,
+     7,
+     5
+    ]
+   ],
+   [
+    [
+     [
+      [
+       2,
+       5,
+       5,
+       1
+      ],
+      [
+       3,
+       9,
+       7,
+       8
+      ],
+      [
+       6,
+       9,
+       9,
+       8
+      ],
+      [
+       1,
+       6,
+       2,
+       1
+      ],
+      [
+       5,
+       0,
+       5,
+       6
+      ]
+     ]
+    ],
+    [
+     2,
+     5,
+     5,
+     1,
+     8,
+     8,
+     1,
+     6,
+     5,
+     0,
+     5,
+     1,
+     6,
+     3,
+     9,
+     7,
+     9,
+     2,
+     6,
+     9
+    ]
+   ],
+   [
+    [
+     [
+      [
+       8,
+       0,
+       2,
+       5
+      ],
+      [
+       8,
+       2,
+       2,
+       1
+      ]
+     ]
+    ],
+    [
+     8,
+     0,
+     2,
+     5,
+     1,
+     2,
+     2,
+     8
+    ]
+   ],
+   [
+    [
+     [
+      [
+       6,
+       3,
+       8
+      ],
+      [
+       3,
+       5,
+       8
+      ],
+      [
+       7,
+       6,
+       0
+      ],
+      [
+       6,
+       9,
+       6
+      ]
+     ]
+    ],
+    [
+     6,
+     3,
+     8,
+     8,
+     0,
+     6,
+     9,
+     6,
+     7,
+     3,
+     5,
+     6
+    ]
+   ],
+   [
+    [
+     [
+      [
+       9,
+       5
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       8,
+       4
+      ]
+     ]
+    ],
+    [
+     9,
+     5,
+     8,
+     5,
+     4,
+     8,
+     1,
+     8
+    ]
+   ],
+   [
+    [
+     [
+      [
+       4,
+       3,
+       4,
+       4
+      ]
+     ]
+    ],
+    [
+     4,
+     3,
+     4,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      [
+       8,
+       2,
+       5,
+       3
+      ]
+     ]
+    ],
+    [
+     8,
+     2,
+     5,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      [
+       4,
+       4
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       4
+      ]
+     ]
+    ],
+    [
+     4,
+     4,
+     9,
+     6,
+     4,
+     5,
+     4,
+     8
+    ]
+   ],
+   [
+    [
+     [
+      [
+       5,
+       4,
+       3
+      ],
+      [
+       7,
+       4,
+       1
+      ],
+      [
+       1,
+       6,
+       2
+      ],
+      [
+       8,
+       2,
+       7
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ]
+    ],
+    [
+     5,
+     4,
+     3,
+     1,
+     2,
+     7,
+     1,
+     2,
+     1,
+     8,
+     1,
+     7,
+     4,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      [
+       6,
+       9,
+       2
+      ]
+     ]
+    ],
+    [
+     6,
+     9,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      [
+       6,
+       9,
+       2,
+       6
+      ],
+      [
+       9,
+       6,
+       9,
+       1
+      ]
+     ]
+    ],
+    [
+     6,
+     9,
+     2,
+     6,
+     1,
+     9,
+     6,
+     9
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-013",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "spiral-ccw",
+  "fn": "spiral_order",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def spiral_order(matrix: list[list[int]]) -> list[int]\n\nReturn the elements of a rectangular matrix in counter-clockwise spiral order, starting at the top-left corner and moving DOWN the first column first, then right along the bottom row, then up the last column, then left along the top row, and so on inward. An empty matrix ([] or [[]]) returns [].\n\nExamples:\n    spiral_order([[3, 6, 4, 4, 3], [7, 8, 5, 2, 9], [4, 9, 7, 9, 0], [0, 5, 2, 3, 2]]) == [3, 7, 4, 0, 5, 2, 3, 2, 0, 9, 3, 4, 4, 6, 8, 9, 7, 9, 2, 5]\n    spiral_order([[0, 0, 1, 5, 6], [4, 5, 0, 9, 8], [3, 4, 6, 3, 0]]) == [0, 4, 3, 4, 6, 3, 0, 8, 6, 5, 1, 0, 5, 0, 9]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      [
+       3,
+       6,
+       4,
+       4,
+       3
+      ],
+      [
+       7,
+       8,
+       5,
+       2,
+       9
+      ],
+      [
+       4,
+       9,
+       7,
+       9,
+       0
+      ],
+      [
+       0,
+       5,
+       2,
+       3,
+       2
+      ]
+     ]
+    ],
+    [
+     3,
+     7,
+     4,
+     0,
+     5,
+     2,
+     3,
+     2,
+     0,
+     9,
+     3,
+     4,
+     4,
+     6,
+     8,
+     9,
+     7,
+     9,
+     2,
+     5
+    ]
+   ],
+   [
+    [
+     [
+      [
+       0,
+       0,
+       1,
+       5,
+       6
+      ],
+      [
+       4,
+       5,
+       0,
+       9,
+       8
+      ],
+      [
+       3,
+       4,
+       6,
+       3,
+       0
+      ]
+     ]
+    ],
+    [
+     0,
+     4,
+     3,
+     4,
+     6,
+     3,
+     0,
+     8,
+     6,
+     5,
+     1,
+     0,
+     5,
+     0,
+     9
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    [
+     1
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    [
+     1,
+     3,
+     4,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      [
+       3,
+       6,
+       4,
+       4,
+       3
+      ],
+      [
+       7,
+       8,
+       5,
+       2,
+       9
+      ],
+      [
+       4,
+       9,
+       7,
+       9,
+       0
+      ],
+      [
+       0,
+       5,
+       2,
+       3,
+       2
+      ]
+     ]
+    ],
+    [
+     3,
+     7,
+     4,
+     0,
+     5,
+     2,
+     3,
+     2,
+     0,
+     9,
+     3,
+     4,
+     4,
+     6,
+     8,
+     9,
+     7,
+     9,
+     2,
+     5
+    ]
+   ],
+   [
+    [
+     [
+      [
+       0,
+       0,
+       1,
+       5,
+       6
+      ],
+      [
+       4,
+       5,
+       0,
+       9,
+       8
+      ],
+      [
+       3,
+       4,
+       6,
+       3,
+       0
+      ]
+     ]
+    ],
+    [
+     0,
+     4,
+     3,
+     4,
+     6,
+     3,
+     0,
+     8,
+     6,
+     5,
+     1,
+     0,
+     5,
+     0,
+     9
+    ]
+   ],
+   [
+    [
+     [
+      [
+       0,
+       4
+      ],
+      [
+       8,
+       9
+      ]
+     ]
+    ],
+    [
+     0,
+     8,
+     9,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      [
+       3,
+       5,
+       1,
+       5
+      ],
+      [
+       6,
+       3,
+       7,
+       0
+      ],
+      [
+       3,
+       1,
+       6,
+       3
+      ]
+     ]
+    ],
+    [
+     3,
+     6,
+     3,
+     1,
+     6,
+     3,
+     0,
+     5,
+     1,
+     5,
+     3,
+     7
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       6,
+       9,
+       4
+      ],
+      [
+       3,
+       1,
+       6,
+       1
+      ],
+      [
+       9,
+       4,
+       3,
+       7
+      ]
+     ]
+    ],
+    [
+     1,
+     3,
+     9,
+     4,
+     3,
+     7,
+     1,
+     4,
+     9,
+     6,
+     1,
+     6
+    ]
+   ],
+   [
+    [
+     [
+      [
+       7
+      ],
+      [
+       6
+      ],
+      [
+       2
+      ],
+      [
+       5
+      ]
+     ]
+    ],
+    [
+     7,
+     6,
+     2,
+     5
+    ]
+   ],
+   [
+    [
+     [
+      [
+       9,
+       2,
+       4
+      ],
+      [
+       2,
+       3,
+       4
+      ],
+      [
+       2,
+       7,
+       3
+      ],
+      [
+       7,
+       3,
+       9
+      ]
+     ]
+    ],
+    [
+     9,
+     2,
+     2,
+     7,
+     3,
+     9,
+     3,
+     4,
+     4,
+     2,
+     3,
+     7
+    ]
+   ],
+   [
+    [
+     [
+      [
+       0
+      ],
+      [
+       8
+      ]
+     ]
+    ],
+    [
+     0,
+     8
+    ]
+   ],
+   [
+    [
+     [
+      [
+       6,
+       6
+      ]
+     ]
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   [
+    [
+     [
+      [
+       3,
+       1,
+       6
+      ],
+      [
+       1,
+       7,
+       8
+      ]
+     ]
+    ],
+    [
+     3,
+     1,
+     7,
+     8,
+     6,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      [
+       8,
+       6,
+       5,
+       7,
+       7
+      ],
+      [
+       6,
+       1,
+       6,
+       0,
+       5
+      ],
+      [
+       4,
+       6,
+       9,
+       0,
+       8
+      ],
+      [
+       7,
+       6,
+       5,
+       2,
+       8
+      ]
+     ]
+    ],
+    [
+     8,
+     6,
+     4,
+     7,
+     6,
+     5,
+     2,
+     8,
+     8,
+     5,
+     7,
+     7,
+     5,
+     6,
+     1,
+     6,
+     9,
+     0,
+     0,
+     6
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-014",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "next-date",
+  "fn": "next_date",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def next_date(y: int, m: int, d: int) -> tuple[int, int, int]\n\nGiven a valid date in the proleptic Gregorian calendar, return the next day's date as a tuple (year, month, day). Leap years are divisible by 4, except century years, which are leap years only when divisible by 400. Do not import datetime or calendar.\n\nExamples:\n    next_date(1996, 2, 28) == [1996, 2, 29]\n    next_date(1902, 6, 6) == [1902, 6, 7]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     1996,
+     2,
+     28
+    ],
+    [
+     1996,
+     2,
+     29
+    ]
+   ],
+   [
+    [
+     1902,
+     6,
+     6
+    ],
+    [
+     1902,
+     6,
+     7
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     1900,
+     2,
+     28
+    ],
+    [
+     1900,
+     3,
+     1
+    ]
+   ],
+   [
+    [
+     2000,
+     2,
+     28
+    ],
+    [
+     2000,
+     2,
+     29
+    ]
+   ],
+   [
+    [
+     2024,
+     12,
+     31
+    ],
+    [
+     2025,
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     2100,
+     2,
+     28
+    ],
+    [
+     2100,
+     3,
+     1
+    ]
+   ],
+   [
+    [
+     1996,
+     2,
+     28
+    ],
+    [
+     1996,
+     2,
+     29
+    ]
+   ],
+   [
+    [
+     1902,
+     6,
+     6
+    ],
+    [
+     1902,
+     6,
+     7
+    ]
+   ],
+   [
+    [
+     2100,
+     4,
+     30
+    ],
+    [
+     2100,
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     2023,
+     2,
+     28
+    ],
+    [
+     2023,
+     3,
+     1
+    ]
+   ],
+   [
+    [
+     2000,
+     12,
+     31
+    ],
+    [
+     2001,
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     2100,
+     12,
+     31
+    ],
+    [
+     2101,
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     2024,
+     1,
+     1
+    ],
+    [
+     2024,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     1990,
+     11,
+     7
+    ],
+    [
+     1990,
+     11,
+     8
+    ]
+   ],
+   [
+    [
+     2026,
+     10,
+     21
+    ],
+    [
+     2026,
+     10,
+     22
+    ]
+   ],
+   [
+    [
+     1978,
+     9,
+     3
+    ],
+    [
+     1978,
+     9,
+     4
+    ]
+   ],
+   [
+    [
+     2100,
+     3,
+     1
+    ],
+    [
+     2100,
+     3,
+     2
+    ]
+   ],
+   [
+    [
+     1982,
+     2,
+     15
+    ],
+    [
+     1982,
+     2,
+     16
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-015",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "prev-date",
+  "fn": "prev_date",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def prev_date(y: int, m: int, d: int) -> tuple[int, int, int]\n\nGiven a valid date in the proleptic Gregorian calendar, return the previous day's date as a tuple (year, month, day). Leap years are divisible by 4, except century years, which are leap years only when divisible by 400. Do not import datetime or calendar.\n\nExamples:\n    prev_date(1897, 2, 24) == [1897, 2, 23]\n    prev_date(1973, 11, 24) == [1973, 11, 23]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     1897,
+     2,
+     24
+    ],
+    [
+     1897,
+     2,
+     23
+    ]
+   ],
+   [
+    [
+     1973,
+     11,
+     24
+    ],
+    [
+     1973,
+     11,
+     23
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     1900,
+     3,
+     1
+    ],
+    [
+     1900,
+     2,
+     28
+    ]
+   ],
+   [
+    [
+     2000,
+     3,
+     1
+    ],
+    [
+     2000,
+     2,
+     29
+    ]
+   ],
+   [
+    [
+     2024,
+     1,
+     1
+    ],
+    [
+     2023,
+     12,
+     31
+    ]
+   ],
+   [
+    [
+     2023,
+     5,
+     1
+    ],
+    [
+     2023,
+     4,
+     30
+    ]
+   ],
+   [
+    [
+     1897,
+     2,
+     24
+    ],
+    [
+     1897,
+     2,
+     23
+    ]
+   ],
+   [
+    [
+     1973,
+     11,
+     24
+    ],
+    [
+     1973,
+     11,
+     23
+    ]
+   ],
+   [
+    [
+     2024,
+     3,
+     1
+    ],
+    [
+     2024,
+     2,
+     29
+    ]
+   ],
+   [
+    [
+     2024,
+     2,
+     28
+    ],
+    [
+     2024,
+     2,
+     27
+    ]
+   ],
+   [
+    [
+     1996,
+     12,
+     31
+    ],
+    [
+     1996,
+     12,
+     30
+    ]
+   ],
+   [
+    [
+     1910,
+     9,
+     7
+    ],
+    [
+     1910,
+     9,
+     6
+    ]
+   ],
+   [
+    [
+     1996,
+     3,
+     1
+    ],
+    [
+     1996,
+     2,
+     29
+    ]
+   ],
+   [
+    [
+     2000,
+     4,
+     30
+    ],
+    [
+     2000,
+     4,
+     29
+    ]
+   ],
+   [
+    [
+     1900,
+     12,
+     31
+    ],
+    [
+     1900,
+     12,
+     30
+    ]
+   ],
+   [
+    [
+     1913,
+     11,
+     1
+    ],
+    [
+     1913,
+     10,
+     31
+    ]
+   ],
+   [
+    [
+     2072,
+     5,
+     1
+    ],
+    [
+     2072,
+     4,
+     30
+    ]
+   ],
+   [
+    [
+     1974,
+     5,
+     3
+    ],
+    [
+     1974,
+     5,
+     2
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-016",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "brackets",
+  "fn": "is_balanced",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def is_balanced(s: str) -> bool\n\nReturn True if every bracket in s is matched and properly nested. Brackets are (), [] and {}; every other character is ignored. The empty string is balanced.\n\nExamples:\n    is_balanced('baa}([{a)})}') == False\n    is_balanced('[a[(]') == False\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "baa}([{a)})}"
+    ],
+    false
+   ],
+   [
+    [
+     "[a[(]"
+    ],
+    false
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     ""
+    ],
+    true
+   ],
+   [
+    [
+     "([)]"
+    ],
+    false
+   ],
+   [
+    [
+     "a(b)c"
+    ],
+    true
+   ],
+   [
+    [
+     "(("
+    ],
+    false
+   ],
+   [
+    [
+     "baa}([{a)})}"
+    ],
+    false
+   ],
+   [
+    [
+     "[a[(]"
+    ],
+    false
+   ],
+   [
+    [
+     "[{})bb"
+    ],
+    false
+   ],
+   [
+    [
+     "{}"
+    ],
+    true
+   ],
+   [
+    [
+     "}(}){"
+    ],
+    false
+   ],
+   [
+    [
+     "b"
+    ],
+    true
+   ],
+   [
+    [
+     "a]b}a}"
+    ],
+    false
+   ],
+   [
+    [
+     "([][])[]"
+    ],
+    true
+   ],
+   [
+    [
+     "[(}"
+    ],
+    false
+   ],
+   [
+    [
+     "[()]"
+    ],
+    true
+   ],
+   [
+    [
+     "[]{}[]"
+    ],
+    true
+   ],
+   [
+    [
+     "{[]}{}"
+    ],
+    true
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-017",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "brackets-quotes",
+  "fn": "is_balanced",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def is_balanced(s: str) -> bool\n\nReturn True if every bracket in s is matched and properly nested. Brackets are (), [] and {}; every other character is ignored. Text inside double quotes (\"...\") is ignored entirely, brackets included. Inside quotes, a backslash escapes the next character (so \\\" does not end the quoted text). A quote that is never closed makes the string unbalanced. The empty string is balanced.\n\nExamples:\n    is_balanced('a(}}') == False\n    is_balanced('\"\\\\\"\"()\"(]\"\"(]\"') == True\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "a(}}"
+    ],
+    false
+   ],
+   [
+    [
+     "\"\\\"\"()\"(]\"\"(]\""
+    ],
+    true
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     ""
+    ],
+    true
+   ],
+   [
+    [
+     "\"(]\""
+    ],
+    true
+   ],
+   [
+    [
+     "(\"x\")"
+    ],
+    true
+   ],
+   [
+    [
+     "\"unclosed"
+    ],
+    false
+   ],
+   [
+    [
+     "\"a\\\"(\" )"
+    ],
+    false
+   ],
+   [
+    [
+     "(\"\\\\\")"
+    ],
+    true
+   ],
+   [
+    [
+     "a(}}"
+    ],
+    false
+   ],
+   [
+    [
+     "\"\\\"\"()\"(]\"\"(]\""
+    ],
+    true
+   ],
+   [
+    [
+     "{{}(){[)"
+    ],
+    false
+   ],
+   [
+    [
+     "{}{}"
+    ],
+    true
+   ],
+   [
+    [
+     ")[a\\)\\(baa"
+    ],
+    false
+   ],
+   [
+    [
+     "]]}[ab\\{)\\\""
+    ],
+    false
+   ],
+   [
+    [
+     "[[]\"(]\"()]"
+    ],
+    true
+   ],
+   [
+    [
+     "()"
+    ],
+    true
+   ],
+   [
+    [
+     "(\"(]\")"
+    ],
+    true
+   ],
+   [
+    [
+     "\"[{\\\\}}\\]b\\)("
+    ],
+    false
+   ],
+   [
+    [
+     "[{}\"\\\"\"{}]"
+    ],
+    true
+   ],
+   [
+    [
+     "\\(aba}{]}]["
+    ],
+    false
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-018",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "luhn",
+  "fn": "luhn_valid",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def luhn_valid(s: str) -> bool\n\nReturn True if s passes the Luhn checksum. Spaces are ignored. After removing them, s must be at least 2 characters and only digits 0-9, otherwise return False. Double every second digit counting from the right (subtract 9 from any result above 9) and check the total is divisible by 10.\n\nExamples:\n    luhn_valid('1253 9895 6798 13') == False\n    luhn_valid('66565466691874') == False\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "1253 9895 6798 13"
+    ],
+    false
+   ],
+   [
+    [
+     "66565466691874"
+    ],
+    false
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "4539 3195 0343 6467"
+    ],
+    true
+   ],
+   [
+    [
+     "0"
+    ],
+    false
+   ],
+   [
+    [
+     "00"
+    ],
+    true
+   ],
+   [
+    [
+     "059a"
+    ],
+    false
+   ],
+   [
+    [
+     "79927398713"
+    ],
+    true
+   ],
+   [
+    [
+     "1253 9895 6798 13"
+    ],
+    false
+   ],
+   [
+    [
+     "66565466691874"
+    ],
+    false
+   ],
+   [
+    [
+     "9565055591"
+    ],
+    false
+   ],
+   [
+    [
+     "28273010274"
+    ],
+    false
+   ],
+   [
+    [
+     "4333128593150213"
+    ],
+    false
+   ],
+   [
+    [
+     "10"
+    ],
+    false
+   ],
+   [
+    [
+     "0432 0184 9463 8"
+    ],
+    true
+   ],
+   [
+    [
+     "70204383"
+    ],
+    true
+   ],
+   [
+    [
+     "09790800"
+    ],
+    false
+   ],
+   [
+    [
+     "377697"
+    ],
+    true
+   ],
+   [
+    [
+     "487806628946"
+    ],
+    true
+   ],
+   [
+    [
+     "92"
+    ],
+    false
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-019",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "luhn-dashes",
+  "fn": "luhn_valid",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def luhn_valid(s: str) -> bool\n\nReturn True if s passes the Luhn checksum. Spaces and hyphens are ignored. After removing them, s must be at least 2 characters and only digits 0-9, otherwise return False. Double every second digit counting from the right (subtract 9 from any result above 9) and check the total is divisible by 10.\n\nExamples:\n    luhn_valid('704742') == True\n    luhn_valid('6043 0895 2278 2027') == True\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "704742"
+    ],
+    true
+   ],
+   [
+    [
+     "6043 0895 2278 2027"
+    ],
+    true
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "4539-3195-0343-6467"
+    ],
+    true
+   ],
+   [
+    [
+     "0"
+    ],
+    false
+   ],
+   [
+    [
+     "0-0"
+    ],
+    true
+   ],
+   [
+    [
+     "79927398713"
+    ],
+    true
+   ],
+   [
+    [
+     "704742"
+    ],
+    true
+   ],
+   [
+    [
+     "6043 0895 2278 2027"
+    ],
+    true
+   ],
+   [
+    [
+     "1059"
+    ],
+    false
+   ],
+   [
+    [
+     "0580218208701"
+    ],
+    true
+   ],
+   [
+    [
+     "5a14"
+    ],
+    false
+   ],
+   [
+    [
+     "7a458548306821606"
+    ],
+    false
+   ],
+   [
+    [
+     "00"
+    ],
+    true
+   ],
+   [
+    [
+     "63278757677"
+    ],
+    true
+   ],
+   [
+    [
+     "3059-3420-5777-868"
+    ],
+    false
+   ],
+   [
+    [
+     "9856-71"
+    ],
+    true
+   ],
+   [
+    [
+     "67"
+    ],
+    true
+   ],
+   [
+    [
+     "83"
+    ],
+    true
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-020",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "ranges",
+  "fn": "compress_ranges",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def compress_ranges(nums: list[int]) -> str\n\nSort the distinct integers in nums and describe them as comma-separated parts: a run of two or more consecutive integers is written 'first-last', a lone integer as itself. Example: [5, 1, 2, 3, 7, 8] -> '1-3,5,7-8'. Inputs are non-negative. An empty list returns ''.\n\nExamples:\n    compress_ranges([3, 1, 10, 8, 8]) == '1,3,8,10'\n    compress_ranges([3, 4, 14, 4, 13, 0, 2, 1, 2, 9]) == '0-4,9,13-14'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      3,
+      1,
+      10,
+      8,
+      8
+     ]
+    ],
+    "1,3,8,10"
+   ],
+   [
+    [
+     [
+      3,
+      4,
+      14,
+      4,
+      13,
+      0,
+      2,
+      1,
+      2,
+      9
+     ]
+    ],
+    "0-4,9,13-14"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     []
+    ],
+    ""
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "1"
+   ],
+   [
+    [
+     [
+      5,
+      1,
+      2,
+      3,
+      7,
+      8
+     ]
+    ],
+    "1-3,5,7-8"
+   ],
+   [
+    [
+     [
+      3,
+      1,
+      10,
+      8,
+      8
+     ]
+    ],
+    "1,3,8,10"
+   ],
+   [
+    [
+     [
+      3,
+      4,
+      14,
+      4,
+      13,
+      0,
+      2,
+      1,
+      2,
+      9
+     ]
+    ],
+    "0-4,9,13-14"
+   ],
+   [
+    [
+     [
+      2,
+      13,
+      9
+     ]
+    ],
+    "2,9,13"
+   ],
+   [
+    [
+     [
+      0
+     ]
+    ],
+    "0"
+   ],
+   [
+    [
+     [
+      6,
+      7,
+      14,
+      7,
+      8,
+      5,
+      0
+     ]
+    ],
+    "0,5-8,14"
+   ],
+   [
+    [
+     [
+      4,
+      0
+     ]
+    ],
+    "0,4"
+   ],
+   [
+    [
+     [
+      7,
+      4,
+      5,
+      0,
+      13,
+      12,
+      9
+     ]
+    ],
+    "0,4-5,7,9,12-13"
+   ],
+   [
+    [
+     [
+      2,
+      15,
+      5,
+      8
+     ]
+    ],
+    "2,5,8,15"
+   ],
+   [
+    [
+     [
+      12,
+      10,
+      9,
+      15,
+      10,
+      3,
+      11,
+      11,
+      6
+     ]
+    ],
+    "3,6,9-12,15"
+   ],
+   [
+    [
+     [
+      3,
+      15,
+      10,
+      11,
+      15,
+      5,
+      13,
+      12
+     ]
+    ],
+    "3,5,10-13,15"
+   ],
+   [
+    [
+     [
+      4,
+      12,
+      3,
+      4,
+      12
+     ]
+    ],
+    "3-4,12"
+   ],
+   [
+    [
+     [
+      7,
+      11,
+      8,
+      14,
+      15,
+      5
+     ]
+    ],
+    "5,7-8,11,14-15"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-021",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "ranges-pairs",
+  "fn": "compress_ranges",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def compress_ranges(nums: list[int]) -> str\n\nSort the distinct integers in nums (which may be negative) and describe them as comma-separated parts: a run of THREE or more consecutive integers is written 'first..last'; shorter runs are written as their individual integers. Example: [-3, -2, -1, 4, 5, 9] -> '-3..-1,4,5,9'. An empty list returns ''.\n\nExamples:\n    compress_ranges([12, 1, -6, 5, 6, -4]) == '-6,-4,1,5,6,12'\n    compress_ranges([3, -4, 5, -5, 14]) == '-5,-4,3,5,14'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      12,
+      1,
+      -6,
+      5,
+      6,
+      -4
+     ]
+    ],
+    "-6,-4,1,5,6,12"
+   ],
+   [
+    [
+     [
+      3,
+      -4,
+      5,
+      -5,
+      14
+     ]
+    ],
+    "-5,-4,3,5,14"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     []
+    ],
+    ""
+   ],
+   [
+    [
+     [
+      -3,
+      -2,
+      -1,
+      4,
+      5,
+      9
+     ]
+    ],
+    "-3..-1,4,5,9"
+   ],
+   [
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    "0,1"
+   ],
+   [
+    [
+     [
+      2,
+      2,
+      3,
+      4
+     ]
+    ],
+    "2..4"
+   ],
+   [
+    [
+     [
+      12,
+      1,
+      -6,
+      5,
+      6,
+      -4
+     ]
+    ],
+    "-6,-4,1,5,6,12"
+   ],
+   [
+    [
+     [
+      3,
+      -4,
+      5,
+      -5,
+      14
+     ]
+    ],
+    "-5,-4,3,5,14"
+   ],
+   [
+    [
+     [
+      -8,
+      -2,
+      6,
+      1,
+      2
+     ]
+    ],
+    "-8,-2,1,2,6"
+   ],
+   [
+    [
+     [
+      9,
+      -6
+     ]
+    ],
+    "-6,9"
+   ],
+   [
+    [
+     [
+      15,
+      4,
+      15,
+      11,
+      -6,
+      7
+     ]
+    ],
+    "-6,4,7,11,15"
+   ],
+   [
+    [
+     [
+      -1,
+      15,
+      3,
+      -3,
+      0,
+      6,
+      2,
+      -4,
+      4
+     ]
+    ],
+    "-4,-3,-1,0,2..4,6,15"
+   ],
+   [
+    [
+     [
+      8,
+      15,
+      3
+     ]
+    ],
+    "3,8,15"
+   ],
+   [
+    [
+     [
+      15,
+      -4,
+      -6,
+      -7,
+      8,
+      -1,
+      14
+     ]
+    ],
+    "-7,-6,-4,-1,8,14,15"
+   ],
+   [
+    [
+     [
+      9,
+      -5
+     ]
+    ],
+    "-5,9"
+   ],
+   [
+    [
+     [
+      -7,
+      10,
+      -1,
+      6,
+      -6,
+      0,
+      10,
+      8
+     ]
+    ],
+    "-7,-6,-1,0,6,8,10"
+   ],
+   [
+    [
+     [
+      7,
+      -7,
+      1,
+      0,
+      12,
+      8,
+      -8,
+      8
+     ]
+    ],
+    "-8,-7,0,1,7,8,12"
+   ],
+   [
+    [
+     [
+      10,
+      -8,
+      5,
+      -7
+     ]
+    ],
+    "-8,-7,5,10"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-022",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "camel-snake",
+  "fn": "camel_to_snake",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def camel_to_snake(name: str) -> str\n\nConvert a camelCase or PascalCase identifier (ASCII letters and digits only) to snake_case. Insert an underscore (1) between a lowercase letter or digit and a following uppercase letter, and (2) inside a run of uppercase letters, before the last capital of the run when that capital is followed by a lowercase letter. Then lowercase everything. Examples: 'HTTPServerError' -> 'http_server_error', 'getID' -> 'get_id', 'version2Update' -> 'version2_update', 'XMLHttp' -> 'xml_http'.\n\nExamples:\n    camel_to_snake('jsonParseget') == 'json_parseget'\n    camel_to_snake('urljson2') == 'urljson2'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "jsonParseget"
+    ],
+    "json_parseget"
+   ],
+   [
+    [
+     "urljson2"
+    ],
+    "urljson2"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "simple"
+    ],
+    "simple"
+   ],
+   [
+    [
+     "HTTPServerError"
+    ],
+    "http_server_error"
+   ],
+   [
+    [
+     "getID"
+    ],
+    "get_id"
+   ],
+   [
+    [
+     "ABC"
+    ],
+    "abc"
+   ],
+   [
+    [
+     "a2B"
+    ],
+    "a2_b"
+   ],
+   [
+    [
+     "jsonParseget"
+    ],
+    "json_parseget"
+   ],
+   [
+    [
+     "urljson2"
+    ],
+    "urljson2"
+   ],
+   [
+    [
+     "IDServerXMLurl"
+    ],
+    "id_server_xm_lurl"
+   ],
+   [
+    [
+     "IdIDurl"
+    ],
+    "id_i_durl"
+   ],
+   [
+    [
+     "2"
+    ],
+    "2"
+   ],
+   [
+    [
+     "getId2"
+    ],
+    "get_id2"
+   ],
+   [
+    [
+     "IDIdget"
+    ],
+    "id_idget"
+   ],
+   [
+    [
+     "Parse"
+    ],
+    "parse"
+   ],
+   [
+    [
+     "vvParse"
+    ],
+    "vv_parse"
+   ],
+   [
+    [
+     "ErrorErrorHTTP"
+    ],
+    "error_error_http"
+   ],
+   [
+    [
+     "HTTP2"
+    ],
+    "http2"
+   ],
+   [
+    [
+     "vServerServerXML"
+    ],
+    "v_server_server_xml"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-023",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "camel-kebab",
+  "fn": "camel_to_kebab",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def camel_to_kebab(name: str) -> str\n\nConvert a camelCase or PascalCase identifier (ASCII letters and digits only) to kebab-case. Insert a hyphen (1) between a lowercase letter or digit and a following uppercase letter, and (2) inside a run of uppercase letters, before the last capital of the run when that capital is followed by a lowercase letter. Then lowercase everything. Examples: 'HTTPServerError' -> 'http-server-error', 'getID' -> 'get-id', 'version2Update' -> 'version2-update', 'XMLHttp' -> 'xml-http'.\n\nExamples:\n    camel_to_kebab('jsonErrorError') == 'json-error-error'\n    camel_to_kebab('json2IdXML') == 'json2-id-xml'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "jsonErrorError"
+    ],
+    "json-error-error"
+   ],
+   [
+    [
+     "json2IdXML"
+    ],
+    "json2-id-xml"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "simple"
+    ],
+    "simple"
+   ],
+   [
+    [
+     "HTTPServerError"
+    ],
+    "http-server-error"
+   ],
+   [
+    [
+     "getID"
+    ],
+    "get-id"
+   ],
+   [
+    [
+     "ABC"
+    ],
+    "abc"
+   ],
+   [
+    [
+     "jsonErrorError"
+    ],
+    "json-error-error"
+   ],
+   [
+    [
+     "json2IdXML"
+    ],
+    "json2-id-xml"
+   ],
+   [
+    [
+     "vurl"
+    ],
+    "vurl"
+   ],
+   [
+    [
+     "XML"
+    ],
+    "xml"
+   ],
+   [
+    [
+     "url"
+    ],
+    "url"
+   ],
+   [
+    [
+     "jsonIDjson"
+    ],
+    "json-i-djson"
+   ],
+   [
+    [
+     "vId"
+    ],
+    "v-id"
+   ],
+   [
+    [
+     "ServerIDParse"
+    ],
+    "server-id-parse"
+   ],
+   [
+    [
+     "HTTPServer"
+    ],
+    "http-server"
+   ],
+   [
+    [
+     "HTTPId"
+    ],
+    "http-id"
+   ],
+   [
+    [
+     "ServerHTTP"
+    ],
+    "server-http"
+   ],
+   [
+    [
+     "Id"
+    ],
+    "id"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-024",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "rpn-trunc",
+  "fn": "eval_rpn",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def eval_rpn(tokens: list[str]) -> int\n\nEvaluate a valid Reverse Polish Notation expression. Tokens are integers (possibly negative, like '-7') and the operators +, -, *, /. Division is integer division that truncates toward zero (so -7 / 2 is -3). No division by zero occurs. Return the int result.\n\nExamples:\n    eval_rpn(['14']) == 14\n    eval_rpn(['-17', '13', '-15', '-6', '*', '+', '+']) == 86\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      "14"
+     ]
+    ],
+    14
+   ],
+   [
+    [
+     [
+      "-17",
+      "13",
+      "-15",
+      "-6",
+      "*",
+      "+",
+      "+"
+     ]
+    ],
+    86
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     [
+      "-7",
+      "2",
+      "/"
+     ]
+    ],
+    -3
+   ],
+   [
+    [
+     [
+      "7",
+      "-2",
+      "/"
+     ]
+    ],
+    -3
+   ],
+   [
+    [
+     [
+      "4"
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     [
+      "2",
+      "3",
+      "4",
+      "*",
+      "-"
+     ]
+    ],
+    -10
+   ],
+   [
+    [
+     [
+      "14"
+     ]
+    ],
+    14
+   ],
+   [
+    [
+     [
+      "-17",
+      "13",
+      "-15",
+      "-6",
+      "*",
+      "+",
+      "+"
+     ]
+    ],
+    86
+   ],
+   [
+    [
+     [
+      "20"
+     ]
+    ],
+    20
+   ],
+   [
+    [
+     [
+      "-4"
+     ]
+    ],
+    -4
+   ],
+   [
+    [
+     [
+      "3",
+      "-19",
+      "/",
+      "1",
+      "9",
+      "+",
+      "/",
+      "1",
+      "-"
+     ]
+    ],
+    -1
+   ],
+   [
+    [
+     [
+      "1"
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      "18"
+     ]
+    ],
+    18
+   ],
+   [
+    [
+     [
+      "-3"
+     ]
+    ],
+    -3
+   ],
+   [
+    [
+     [
+      "7",
+      "7",
+      "-",
+      "-7",
+      "1",
+      "*",
+      "+",
+      "3",
+      "-20",
+      "/",
+      "13",
+      "/",
+      "*"
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      "18",
+      "10",
+      "6",
+      "-",
+      "-",
+      "5",
+      "-1",
+      "*",
+      "-16",
+      "+",
+      "+"
+     ]
+    ],
+    -7
+   ],
+   [
+    [
+     [
+      "16"
+     ]
+    ],
+    16
+   ],
+   [
+    [
+     [
+      "-17",
+      "4",
+      "10",
+      "-",
+      "4",
+      "-15",
+      "*",
+      "/",
+      "+"
+     ]
+    ],
+    -17
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-025",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "rpn-floor",
+  "fn": "eval_rpn",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def eval_rpn(tokens: list[str]) -> int\n\nEvaluate a valid Reverse Polish Notation expression. Tokens are integers (possibly negative, like '-7') and the operators +, -, *, /. Division is floor division, as Python's // operator (so -7 / 2 is -4). No division by zero occurs. Return the int result.\n\nExamples:\n    eval_rpn(['-12', '16', '/', '-20', '-9', '+', '-', '16', '+']) == 44\n    eval_rpn(['-4', '-14', '-']) == 10\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      "-12",
+      "16",
+      "/",
+      "-20",
+      "-9",
+      "+",
+      "-",
+      "16",
+      "+"
+     ]
+    ],
+    44
+   ],
+   [
+    [
+     [
+      "-4",
+      "-14",
+      "-"
+     ]
+    ],
+    10
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     [
+      "-7",
+      "2",
+      "/"
+     ]
+    ],
+    -4
+   ],
+   [
+    [
+     [
+      "4"
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     [
+      "2",
+      "3",
+      "4",
+      "*",
+      "-"
+     ]
+    ],
+    -10
+   ],
+   [
+    [
+     [
+      "-12",
+      "16",
+      "/",
+      "-20",
+      "-9",
+      "+",
+      "-",
+      "16",
+      "+"
+     ]
+    ],
+    44
+   ],
+   [
+    [
+     [
+      "-4",
+      "-14",
+      "-"
+     ]
+    ],
+    10
+   ],
+   [
+    [
+     [
+      "-6"
+     ]
+    ],
+    -6
+   ],
+   [
+    [
+     [
+      "-15",
+      "-9",
+      "10",
+      "+",
+      "-12",
+      "-14",
+      "/",
+      "*",
+      "+"
+     ]
+    ],
+    -15
+   ],
+   [
+    [
+     [
+      "4",
+      "-8",
+      "*",
+      "12",
+      "+"
+     ]
+    ],
+    -20
+   ],
+   [
+    [
+     [
+      "-8"
+     ]
+    ],
+    -8
+   ],
+   [
+    [
+     [
+      "14"
+     ]
+    ],
+    14
+   ],
+   [
+    [
+     [
+      "11",
+      "-12",
+      "-"
+     ]
+    ],
+    23
+   ],
+   [
+    [
+     [
+      "17",
+      "9",
+      "+",
+      "-2",
+      "-11",
+      "/",
+      "-",
+      "4",
+      "6",
+      "*",
+      "14",
+      "-",
+      "+"
+     ]
+    ],
+    36
+   ],
+   [
+    [
+     [
+      "12",
+      "8",
+      "/",
+      "14",
+      "-2",
+      "+",
+      "*",
+      "18",
+      "-18",
+      "*",
+      "/"
+     ]
+    ],
+    -1
+   ],
+   [
+    [
+     [
+      "-12"
+     ]
+    ],
+    -12
+   ],
+   [
+    [
+     [
+      "-16",
+      "-18",
+      "14",
+      "*",
+      "6",
+      "*",
+      "*"
+     ]
+    ],
+    24192
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-026",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "to-base",
+  "fn": "to_base",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def to_base(n: int, base: int) -> str\n\nWrite the integer n in the given base (2 to 36) using digits 0-9 then lowercase a-z. Negative numbers get a leading '-'. Zero is '0'. No prefix such as '0x'.\n\nExamples:\n    to_base(404764, 15) == '7ede4'\n    to_base(-514124, 31) == '-h7uk'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     404764,
+     15
+    ],
+    "7ede4"
+   ],
+   [
+    [
+     -514124,
+     31
+    ],
+    "-h7uk"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     0,
+     2
+    ],
+    "0"
+   ],
+   [
+    [
+     -255,
+     16
+    ],
+    "-ff"
+   ],
+   [
+    [
+     35,
+     36
+    ],
+    "z"
+   ],
+   [
+    [
+     1000000000000,
+     7
+    ],
+    "132150634516021"
+   ],
+   [
+    [
+     404764,
+     15
+    ],
+    "7ede4"
+   ],
+   [
+    [
+     -514124,
+     31
+    ],
+    "-h7uk"
+   ],
+   [
+    [
+     42753,
+     20
+    ],
+    "56hd"
+   ],
+   [
+    [
+     -587312,
+     25
+    ],
+    "-1cehc"
+   ],
+   [
+    [
+     -611985,
+     4
+    ],
+    "-2111122101"
+   ],
+   [
+    [
+     -121926,
+     26
+    ],
+    "-6o9c"
+   ],
+   [
+    [
+     -747802,
+     34
+    ],
+    "-j0u6"
+   ],
+   [
+    [
+     776083,
+     9
+    ],
+    "1412524"
+   ],
+   [
+    [
+     -493418,
+     12
+    ],
+    "-1b9662"
+   ],
+   [
+    [
+     -125580,
+     27
+    ],
+    "-6a73"
+   ],
+   [
+    [
+     775650,
+     26
+    ],
+    "1i3ai"
+   ],
+   [
+    [
+     356961,
+     35
+    ],
+    "8bdv"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-027",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "to-base-upper",
+  "fn": "to_base",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def to_base(n: int, base: int) -> str\n\nWrite the integer n in the given base (2 to 36) using digits 0-9 then UPPERCASE A-Z. Negative numbers get a leading '-'. Zero is '0'. No prefix such as '0x'.\n\nExamples:\n    to_base(948334, 14) == '1A9862'\n    to_base(-208871, 8) == '-627747'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     948334,
+     14
+    ],
+    "1A9862"
+   ],
+   [
+    [
+     -208871,
+     8
+    ],
+    "-627747"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     0,
+     2
+    ],
+    "0"
+   ],
+   [
+    [
+     -255,
+     16
+    ],
+    "-FF"
+   ],
+   [
+    [
+     35,
+     36
+    ],
+    "Z"
+   ],
+   [
+    [
+     948334,
+     14
+    ],
+    "1A9862"
+   ],
+   [
+    [
+     -208871,
+     8
+    ],
+    "-627747"
+   ],
+   [
+    [
+     -216922,
+     33
+    ],
+    "-616D"
+   ],
+   [
+    [
+     371307,
+     7
+    ],
+    "3104346"
+   ],
+   [
+    [
+     165909,
+     9
+    ],
+    "272523"
+   ],
+   [
+    [
+     -856489,
+     4
+    ],
+    "-3101012221"
+   ],
+   [
+    [
+     879420,
+     24
+    ],
+    "2FEIC"
+   ],
+   [
+    [
+     -879205,
+     24
+    ],
+    "-2FE9D"
+   ],
+   [
+    [
+     47635,
+     14
+    ],
+    "13507"
+   ],
+   [
+    [
+     896101,
+     8
+    ],
+    "3326145"
+   ],
+   [
+    [
+     -342626,
+     3
+    ],
+    "-122101222212"
+   ],
+   [
+    [
+     486760,
+     25
+    ],
+    "163KA"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-028",
+  "kind": "code",
+  "difficulty": "easy",
+  "spec": "wrap",
+  "fn": "wrap",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def wrap(text: str, width: int) -> list[str]\n\nGreedy word wrap. Split text into words on any whitespace, then fill lines left to right: put the next word on the current line (joined by one space) if the line stays at most width characters, otherwise start a new line. A word longer than width goes on a line of its own, unbroken. Return the list of lines; empty or all-whitespace text returns [].\n\nExamples:\n    wrap('', 6) == []\n    wrap('ac ', 6) == ['ac']\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "",
+     6
+    ],
+    []
+   ],
+   [
+    [
+     "ac ",
+     6
+    ],
+    [
+     "ac"
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "",
+     5
+    ],
+    []
+   ],
+   [
+    [
+     "   ",
+     3
+    ],
+    []
+   ],
+   [
+    [
+     "abcdefgh ab",
+     4
+    ],
+    [
+     "abcdefgh",
+     "ab"
+    ]
+   ],
+   [
+    [
+     "a b c",
+     1
+    ],
+    [
+     "a",
+     "b",
+     "c"
+    ]
+   ],
+   [
+    [
+     "",
+     6
+    ],
+    []
+   ],
+   [
+    [
+     "ac ",
+     6
+    ],
+    [
+     "ac"
+    ]
+   ],
+   [
+    [
+     "eec  dbedgcf dchdbeef\nda ",
+     8
+    ],
+    [
+     "eec",
+     "dbedgcf",
+     "dchdbeef",
+     "da"
+    ]
+   ],
+   [
+    [
+     "hbdahhg  aghgdaf  cebaah ",
+     10
+    ],
+    [
+     "hbdahhg",
+     "aghgdaf",
+     "cebaah"
+    ]
+   ],
+   [
+    [
+     "cgfefa  eagae  egff \tdbe\nga \tgcfbge fc \t",
+     5
+    ],
+    [
+     "cgfefa",
+     "eagae",
+     "egff",
+     "dbe",
+     "ga",
+     "gcfbge",
+     "fc"
+    ]
+   ],
+   [
+    [
+     "cbecf eadaabhd \tdfcb  ",
+     12
+    ],
+    [
+     "cbecf",
+     "eadaabhd",
+     "dfcb"
+    ]
+   ],
+   [
+    [
+     "degeggb  fbbggefgh e  gad bageacg  h  bedfdh\n",
+     7
+    ],
+    [
+     "degeggb",
+     "fbbggefgh",
+     "e gad",
+     "bageacg",
+     "h",
+     "bedfdh"
+    ]
+   ],
+   [
+    [
+     "defdbbh \thdd  c\nchabgdeb eddece egdedc  ghbadcef\nhddcf\ncb ",
+     10
+    ],
+    [
+     "defdbbh",
+     "hdd c",
+     "chabgdeb",
+     "eddece",
+     "egdedc",
+     "ghbadcef",
+     "hddcf cb"
+    ]
+   ],
+   [
+    [
+     "ef hcfaefhaf fcd\nghehahgf  bbf\ngedhdagh\ngcegdfe ",
+     9
+    ],
+    [
+     "ef",
+     "hcfaefhaf",
+     "fcd",
+     "ghehahgf",
+     "bbf",
+     "gedhdagh",
+     "gcegdfe"
+    ]
+   ],
+   [
+    [
+     "f a eecchbcgh  gfbdecf  cfcb ",
+     10
+    ],
+    [
+     "f a",
+     "eecchbcgh",
+     "gfbdecf",
+     "cfcb"
+    ]
+   ],
+   [
+    [
+     "g\ngheaeg ",
+     8
+    ],
+    [
+     "g gheaeg"
+    ]
+   ],
+   [
+    [
+     "egghage  cdfgb  gd \thha  fddcgcccb\nbhagbfa\n",
+     4
+    ],
+    [
+     "egghage",
+     "cdfgb",
+     "gd",
+     "hha",
+     "fddcgcccb",
+     "bhagbfa"
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code-029",
+  "kind": "code",
+  "difficulty": "hard",
+  "spec": "wrap-split",
+  "fn": "wrap",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def wrap(text: str, width: int) -> list[str]\n\nGreedy word wrap that breaks long words. Split text into words on any whitespace. First, cut every word longer than width into pieces of exactly width characters (the last piece may be shorter); the pieces then act as separate words. Then fill lines left to right: put the next word on the current line (joined by one space) if the line stays at most width characters, otherwise start a new line. Return the list of lines; empty or all-whitespace text returns [].\n\nExamples:\n    wrap('ggbaeefc \\tfehghebg  ddggbchf  hbhfe\\nacbdh dcddchh  adhdcfbce\\n', 12) == ['ggbaeefc', 'fehghebg', 'ddggbchf', 'hbhfe acbdh', 'dcddchh', 'adhdcfbce']\n    wrap('feg  ge ', 4) == ['feg', 'ge']\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "ggbaeefc \tfehghebg  ddggbchf  hbhfe\nacbdh dcddchh  adhdcfbce\n",
+     12
+    ],
+    [
+     "ggbaeefc",
+     "fehghebg",
+     "ddggbchf",
+     "hbhfe acbdh",
+     "dcddchh",
+     "adhdcfbce"
+    ]
+   ],
+   [
+    [
+     "feg  ge ",
+     4
+    ],
+    [
+     "feg",
+     "ge"
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "",
+     5
+    ],
+    []
+   ],
+   [
+    [
+     "abcdefghij ab",
+     4
+    ],
+    [
+     "abcd",
+     "efgh",
+     "ij",
+     "ab"
+    ]
+   ],
+   [
+    [
+     "a b c",
+     1
+    ],
+    [
+     "a",
+     "b",
+     "c"
+    ]
+   ],
+   [
+    [
+     "abcd",
+     2
+    ],
+    [
+     "ab",
+     "cd"
+    ]
+   ],
+   [
+    [
+     "ggbaeefc \tfehghebg  ddggbchf  hbhfe\nacbdh dcddchh  adhdcfbce\n",
+     12
+    ],
+    [
+     "ggbaeefc",
+     "fehghebg",
+     "ddggbchf",
+     "hbhfe acbdh",
+     "dcddchh",
+     "adhdcfbce"
+    ]
+   ],
+   [
+    [
+     "feg  ge ",
+     4
+    ],
+    [
+     "feg",
+     "ge"
+    ]
+   ],
+   [
+    [
+     "fbecf\nbgbdgfeed \tdcb \the \te\ndeagh hf  ",
+     9
+    ],
+    [
+     "fbecf",
+     "bgbdgfeed",
+     "dcb he e",
+     "deagh hf"
+    ]
+   ],
+   [
+    [
+     "bhafea  bdfbhhgah  h \tbhegfef \teb cfgeebff hdha \teca  bfaedfeh\n",
+     8
+    ],
+    [
+     "bhafea",
+     "bdfbhhga",
+     "h h",
+     "bhegfef",
+     "eb",
+     "cfgeebff",
+     "hdha eca",
+     "bfaedfeh"
+    ]
+   ],
+   [
+    [
+     "",
+     9
+    ],
+    []
+   ],
+   [
+    [
+     "dbcedebdc \te hgcabdaaf gacaba \tcgg\negdb  ",
+     6
+    ],
+    [
+     "dbcede",
+     "bdc e",
+     "hgcabd",
+     "aaf",
+     "gacaba",
+     "cgg",
+     "egdb"
+    ]
+   ],
+   [
+    [
+     "",
+     6
+    ],
+    []
+   ],
+   [
+    [
+     "eceef cfdcdff \thf  cahgfdda eeegfc  abbhdccbe \tddhdde\n",
+     8
+    ],
+    [
+     "eceef",
+     "cfdcdff",
+     "hf",
+     "cahgfdda",
+     "eeegfc",
+     "abbhdccb",
+     "e ddhdde"
+    ]
+   ],
+   [
+    [
+     "eda \teb adehach \tg \tagdgaabdf\nbbcbgehge cg  ",
+     11
+    ],
+    [
+     "eda eb",
+     "adehach g",
+     "agdgaabdf",
+     "bbcbgehge",
+     "cg"
+    ]
+   ],
+   [
+    [
+     "dgcbaagge\ne  ",
+     11
+    ],
+    [
+     "dgcbaagge e"
+    ]
+   ],
+   [
+    [
+     "chddbagdh fh dbdhh  fafebdf \tbedcgbecb \tgcabfgda aaedchgfh  fbeb deh \t",
+     12
+    ],
+    [
+     "chddbagdh fh",
+     "dbdhh",
+     "fafebdf",
+     "bedcgbecb",
+     "gcabfgda",
+     "aaedchgfh",
+     "fbeb deh"
+    ]
+   ],
+   [
+    [
+     "a \t",
+     9
+    ],
+    [
+     "a"
+    ]
+   ]
+  ],
+  "key": null
+ }
+]
