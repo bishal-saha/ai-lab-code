@@ -61,7 +61,7 @@ This experiment runs the real support agent on 24 tickets under each lever, one 
 
   In the routing conditions each model sees its own earlier thinking and not the other model's, so each model's history only ever grows by appending.
 - **Grading** ([`grading.py`](src/bill/grading.py)): from the ledger of tool calls only. Each attempt is resolved, handed off, or failed.
-- **Cost:** every model call is priced from the usage the API reports (input, cache writes, cache reads, output). The cap's summaries are counted.
+- **Cost:** every model call is priced from the usage the API reports (input, cache writes, cache reads, output), at the list prices in [`pricing.py`](src/bill/pricing.py). Cache reads are 0.05× input on Sonnet 5.5 and 0.1× on Haiku 5.5. The cap's summaries are counted.
   - **All-in cost per ticket** follows the article: every attempt plus human time, divided by tickets.
   - Human time uses the article's illustrative $6 per handoff and $9 per abandoned ticket. These are placeholders, labelled as such, and a tokens-only figure is always reported beside them.
 - **The planning model** ([`planning_model.py`](src/bill/planning_model.py)): the article's `ticket_cost.py`, copied verbatim. A test checks it reproduces the article's ten printed lines.
@@ -75,13 +75,14 @@ This experiment runs the real support agent on 24 tickets under each lever, one 
 uv sync
 uv run pytest                                 # the vendored model, tickets, conditions, accounting; offline
 uv run bill-for-one-ticket --dry-run          # a fake that bills like the API; $0
-uv run bill-for-one-ticket --estimate         # a rough projection (it undercounts: the real run cost $9.09)
+uv run bill-for-one-ticket --estimate         # a rough projection (it undercounts: the real run cost $8.97)
 
 cp .env.example .env                          # add ANTHROPIC_API_KEY
 uv run --env-file .env bill-for-one-ticket --cache-min-check      # a few cents
 uv run --env-file .env bill-for-one-ticket --pilot --max-usd 2
 uv run --env-file .env bill-for-one-ticket --max-usd 12           # resumes from results/tickets.jsonl
 uv run python -m bill.report                                       # tables and charts/
+uv run python -m bill.reprice                                      # after a price change: reprice the logged usage, $0
 ```
 
 The dry run proves the accounting. Its fake model reports usage from a small cache simulator, and every recorded cost must recompute exactly from that usage. The simulator must also bill the conditions in the expected order: no caching and the cache break above the baseline, Haiku and phase routing below.
@@ -113,7 +114,9 @@ Then change something:
 
 ## Results
 
-**A cheaper model was the biggest lever here, caching the next, and the article's model predicted the rest once given real step counts.** Haiku cut cost per ticket by 95% and resolved every ticket, as Sonnet did, so the failure costs the article's "weaker lever" argument rests on never arose. Turning caching off raised cost by 86%; a timestamp at the top of the system prompt raised it by 125%, silently. A history cap cost 73% more on these short tickets; phase routing saved 24%, and switching models every call saved 17% instead of costing more. Real input was 2.1x the one-step-times-steps estimate. Filled from an 8-ticket pilot, the article's planning model was within ±25% for 4 of 7 conditions, and for all 7 once averaged over the real step counts. A flaw found in the pilot (conditions sharing a cached prompt for the same ticket) is disclosed and fixed. Each claim is judged in [RESULTS.md](RESULTS.md).
+> **Correction, 11 Dec 2026:** Sonnet 5.5 cache reads were priced at 0.1× input instead of 0.05×; costs were recomputed from the logged tokens, with no new API calls. The ranking of the conditions and every claim's verdict are unchanged; the planning model's fit over the real step mix went from 7 of 7 conditions within ±25% to 6 of 7. Details at the top of [RESULTS.md](RESULTS.md).
+
+**A cheaper model was the biggest lever here, caching the next, and the article's model came close on the rest once given real step counts.** Haiku cut cost per ticket by 95% and resolved every ticket, as Sonnet did, so the failure costs the article's "weaker lever" argument rests on never arose. Turning caching off raised cost by 97%; a timestamp at the top of the system prompt raised it by 138%, silently. A history cap cost 81% more on these short tickets; phase routing saved 22%, and switching models every call saved 13% instead of costing more. Real input was 2.1x the one-step-times-steps estimate. Filled from an 8-ticket pilot, the article's planning model was within ±25% for 4 of 7 conditions, and for 6 of 7 once averaged over the real step counts (`phase` at +25.3%). A flaw found in the pilot (conditions sharing a cached prompt for the same ticket) is disclosed and fixed. Each claim is judged in [RESULTS.md](RESULTS.md).
 
 ## Licence
 

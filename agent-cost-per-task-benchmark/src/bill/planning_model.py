@@ -15,6 +15,8 @@ from __future__ import annotations
 from dataclasses import dataclass, replace
 from statistics import mean, median
 
+from bill.pricing import CACHE_READ_MULT, PRICES
+
 # ---------------------------------------------------------------------------------------------
 # Verbatim from the article (ticket_cost.py)
 # ---------------------------------------------------------------------------------------------
@@ -132,9 +134,14 @@ def article_output() -> list[str]:
 # Filling the model from measured attempts
 # ---------------------------------------------------------------------------------------------
 
-# This experiment's prices (USD per million tokens): pricing.py's table.
-SONNET = (2.00, 10.00)
-HAIKU = (0.10, 0.50)
+# This experiment's prices (USD per million tokens) and cache-read multipliers: pricing.py's table.
+# The article's model has one read multiplier for both models. It is filled with Sonnet's (0.05x),
+# the baseline model; `haiku` uses Haiku's (0.1x). Phase and switching keep Sonnet's: Haiku's reads
+# cost 1/40 of Sonnet's there, so the difference is a rounding error.
+SONNET = PRICES["claude-sonnet-5-5"]
+HAIKU = PRICES["claude-haiku-5-5"]
+SONNET_READ = CACHE_READ_MULT["claude-sonnet-5-5"]
+HAIKU_READ = CACHE_READ_MULT["claude-haiku-5-5"]
 
 
 def fit(baseline_attempts: list[dict]) -> Run:
@@ -160,6 +167,7 @@ def fit(baseline_attempts: list[dict]) -> Run:
         price_out=SONNET[1],
         cheap_in=HAIKU[0],
         cheap_out=HAIKU[1],
+        read_mult=SONNET_READ,
     )
 
 
@@ -176,7 +184,7 @@ def predict(condition: str, base: Run) -> float:
     elif condition == "cap":
         r = replace(base, history_cap=2)
     elif condition == "haiku":
-        r = replace(base, price_in=base.cheap_in, price_out=base.cheap_out)
+        r = replace(base, price_in=base.cheap_in, price_out=base.cheap_out, read_mult=HAIKU_READ)
     elif condition == "phase":
         r = replace(base, cheap_first=2)
     elif condition == "switch":

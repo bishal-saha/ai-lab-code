@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import asyncio
+import json
 from collections import Counter
+from pathlib import Path
 
 import pytest
 from bill.agent import Message, build_window
@@ -12,6 +14,7 @@ from bill.grading import grade
 from bill.ledger import Ledger
 from bill.models import FakeModel
 from bill.planning_model import Run, article_output, attempt_cost, fit, predict
+from bill.pricing import cost_usd
 from bill.run import dry_run, execute, jobs, recompute
 from bill.scenarios import build_scenarios, dataset
 from bill.tools import Tools
@@ -173,3 +176,30 @@ def test_jobs_never_share_a_first_message(scenarios):
     asyncio.run(execute(jobs(1, 1, ["cache", "phase"]), fake, 1e9, 1, None, quiet=True))
     firsts = {m for m in seen}
     assert len(firsts) == 2 and all("(job " in m for m in firsts)
+
+
+def test_prices_per_token():
+    """Claude API list prices, https://platform.claude.com/docs/en/about-claude/pricing (2026-12-11).
+    Sonnet 5.5 cache reads are 0.05x input ($0.10/MTok); Haiku 5.5's are 0.1x ($0.01/MTok)."""
+    n = 100_000  # a tenth of a million, inside Haiku's short-prompt tier
+    for model, inp, out, write, read in (
+        ("claude-sonnet-5-5", 2.00, 10.00, 2.50, 0.10),
+        ("claude-haiku-5-5", 0.10, 0.50, 0.125, 0.01),
+    ):
+        assert cost_usd(model, n, 0) == pytest.approx(inp / 10)
+        assert cost_usd(model, 0, n) == pytest.approx(out / 10)
+        assert cost_usd(model, 0, 0, cache_write=n) == pytest.approx(write / 10)
+        assert cost_usd(model, 0, 0, cache_read=n) == pytest.approx(read / 10)
+
+
+def test_haiku_long_prompts_are_refused():
+    with pytest.raises(ValueError):
+        cost_usd("claude-haiku-5-5", 1_000, 10, cache_read=99_001)
+
+
+def test_committed_results_recompute_from_usage():
+    """Every committed ticket's cost is its logged usage at today's prices (repriced 2026-12-11)."""
+    results = Path(__file__).resolve().parents[1] / "results"
+    for path in (results / "tickets.jsonl", results / "shared-cache-v1" / "tickets.jsonl"):
+        rows = [json.loads(x) for x in path.read_text().splitlines() if x.strip()]
+        assert rows and all(abs(recompute(r) - r["cost_usd"]) < 1e-5 for r in rows)
