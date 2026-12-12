@@ -18,6 +18,11 @@ The AI Lab is where I test ideas about agents, MCP, RAG, evaluation and AI syste
 | [The Bill for One Ticket: Agent Cost per Task, Measured](https://iambishal.com/ai-lab/projects/agent-cost-per-task-benchmark) | [`agent-cost-per-task-benchmark`](agent-cost-per-task-benchmark) | Agents · AI Architecture · Evals |
 | [The Unhappy Path: A Production MCP Server's Failure Path, Measured](https://iambishal.com/ai-lab/projects/mcp-failure-path-benchmark) | [`mcp-failure-path-benchmark`](mcp-failure-path-benchmark) | MCP · Agents · Evals |
 | [Filter Before You Rank: Multi-Tenant RAG Isolation, Measured](https://iambishal.com/ai-lab/projects/multi-tenant-rag-isolation-benchmark) | [`multi-tenant-rag-isolation-benchmark`](multi-tenant-rag-isolation-benchmark) | RAG · AI Security · Evals |
+| [Leaky Output: Which Exfiltration Defences Actually Hold](https://iambishal.com/ai-lab/projects/leaky-output-exfiltration-defences) | [`agent-output-exfiltration-benchmark`](agent-output-exfiltration-benchmark) | AI Security · Evals |
+| [Cheap First: Model Routing vs One Big Model, Measured](https://iambishal.com/ai-lab/projects/cheap-first-model-routing-vs-one-big-model) | [`model-routing-benchmark`](model-routing-benchmark) | AI Architecture · Evals · Applied AI |
+| [Cache Hit or Miss: Prompt Layout and Prompt-Caching Cost, Measured](https://iambishal.com/ai-lab/projects/prompt-layout-prompt-caching-cost-measured) | [`prompt-caching-layout-benchmark`](prompt-caching-layout-benchmark) | AI Architecture · Evals · Agents |
+| [Think Harder? Effort Level vs Accuracy on Tool-Planning Tasks](https://iambishal.com/ai-lab/projects/thinking-effort-tool-planning) | [`thinking-effort-benchmark`](thinking-effort-benchmark) | Evals · Agents |
+| [Keywords Still Matter: Hybrid vs Vector-Only Retrieval, Measured](https://iambishal.com/ai-lab/projects/hybrid-vs-vector-only-retrieval-measured) | [`hybrid-retrieval-benchmark`](hybrid-retrieval-benchmark) | RAG · Evals |
 
 ## Use one folder
 

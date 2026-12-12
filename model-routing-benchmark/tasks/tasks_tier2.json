@@ -1,0 +1,6797 @@
+[
+ {
+  "id": "extract2-000",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-57487  (replaces INV-44330, voided: wrong ship-to address)\nInvoice date: 15 November 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Larkspur Dental Group, account ACC-1455, a subsidiary of Harbor & Pine Ltd (parent account ACC-7099).\nBilling contact: Chloe Patel.\n\nItems (listed unit prices before any volume discount):\n  GW-500  Gateway unit                                 qty  30   $  303.36 each\n  LB-077  Label roll                                   qty  24   $   23.19 each   REMOVED at the customer's request: not billed\n  TR-090  Operator training (service, tax-exempt)      qty  30   $   70.68 each\n  KX-104  Trail sensor                                 qty   1   $    5.13 each\n  SV-220  Installation (service, tax-exempt)           qty   6   $  160.44 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 20 or more gets 10% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is not taxable in the destination state.\nSales tax: 8.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-192 for $120.40 was already applied to INV-44330 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-57487  (replaces INV-44330, voided: wrong ship-to address)\nInvoice date: 15 November 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Larkspur Dental Group, account ACC-1455, a subsidiary of Harbor & Pine Ltd (parent account ACC-7099).\nBilling contact: Chloe Patel.\n\nItems (listed unit prices before any volume discount):\n  GW-500  Gateway unit                                 qty  30   $  303.36 each\n  LB-077  Label roll                                   qty  24   $   23.19 each   REMOVED at the customer's request: not billed\n  TR-090  Operator training (service, tax-exempt)      qty  30   $   70.68 each\n  KX-104  Trail sensor                                 qty   1   $    5.13 each\n  SV-220  Installation (service, tax-exempt)           qty   6   $  160.44 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 20 or more gets 10% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is not taxable in the destination state.\nSales tax: 8.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-192 for $120.40 was already applied to INV-44330 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "GW-500": {
+     "qty": 30,
+     "listed": 303.36,
+     "taxable": true
+    },
+    "LB-077": {
+     "qty": 24,
+     "listed": 23.19,
+     "taxable": true
+    },
+    "TR-090": {
+     "qty": 30,
+     "listed": 70.68,
+     "taxable": false
+    },
+    "KX-104": {
+     "qty": 1,
+     "listed": 5.13,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 6,
+     "listed": 160.44,
+     "taxable": false
+    }
+   },
+   "volume_rule": [
+    20,
+    10
+   ],
+   "tax_rate": 8.25,
+   "shipping": 15.0,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-57487",
+   "bill_to": {
+    "name": "Larkspur Dental Group",
+    "account": "ACC-1455"
+   },
+   "lines": [
+    {
+     "sku": "GW-500",
+     "qty": 30,
+     "unit_price": 273.02,
+     "line_total": 8190.6,
+     "taxable": true
+    },
+    {
+     "sku": "TR-090",
+     "qty": 30,
+     "unit_price": 63.61,
+     "line_total": 1908.3,
+     "taxable": false
+    },
+    {
+     "sku": "KX-104",
+     "qty": 1,
+     "unit_price": 5.13,
+     "line_total": 5.13,
+     "taxable": true
+    }
+   ],
+   "subtotal": 10104.03,
+   "shipping": 15.0,
+   "tax": 676.15,
+   "credit": 0.0,
+   "total": 10795.18,
+   "due_date": "2028-01-14"
+  },
+  "distractors": {
+   "old_invoice": "INV-44330",
+   "parent_account": "ACC-7099",
+   "memo": 120.4
+  }
+ },
+ {
+  "id": "extract2-001",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-54458  (replaces INV-93660, voided: wrong ship-to address)\nInvoice date: 30 October 2027. Terms: Net 30 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-7741, a subsidiary of Harbor & Pine Ltd (parent account ACC-7207).\nBilling contact: Dev Silva.\n\nItems (listed unit prices before any volume discount):\n  CB-018  Shielded cable 5 m                           qty  24   $  161.14 each\n  PW-330  Battery pack                                 qty   6   $   76.22 each   BACKORDERED: ships and is invoiced separately later\n  SV-310  Remote configuration (service, tax-exempt)   qty   8   $  236.81 each\n  KX-210  Mounting bracket                             qty  14   $   64.83 each\n  SV-220  Installation (service, tax-exempt)           qty  30   $  264.29 each\n  KX-104  Trail sensor                                 qty  14   $  174.44 each   REMOVED at the customer's request: not billed\n  GW-500  Gateway unit                                 qty  24   $  220.06 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $0.00. Shipping is not taxable in the destination state.\nSales tax: 6.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-851 for $112.59 was already applied to INV-93660 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-54458  (replaces INV-93660, voided: wrong ship-to address)\nInvoice date: 30 October 2027. Terms: Net 30 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-7741, a subsidiary of Harbor & Pine Ltd (parent account ACC-7207).\nBilling contact: Dev Silva.\n\nItems (listed unit prices before any volume discount):\n  CB-018  Shielded cable 5 m                           qty  24   $  161.14 each\n  PW-330  Battery pack                                 qty   6   $   76.22 each   BACKORDERED: ships and is invoiced separately later\n  SV-310  Remote configuration (service, tax-exempt)   qty   8   $  236.81 each\n  KX-210  Mounting bracket                             qty  14   $   64.83 each\n  SV-220  Installation (service, tax-exempt)           qty  30   $  264.29 each\n  KX-104  Trail sensor                                 qty  14   $  174.44 each   REMOVED at the customer's request: not billed\n  GW-500  Gateway unit                                 qty  24   $  220.06 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $0.00. Shipping is not taxable in the destination state.\nSales tax: 6.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-851 for $112.59 was already applied to INV-93660 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "CB-018": {
+     "qty": 24,
+     "listed": 161.14,
+     "taxable": true
+    },
+    "PW-330": {
+     "qty": 6,
+     "listed": 76.22,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 8,
+     "listed": 236.81,
+     "taxable": false
+    },
+    "KX-210": {
+     "qty": 14,
+     "listed": 64.83,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 30,
+     "listed": 264.29,
+     "taxable": false
+    },
+    "KX-104": {
+     "qty": 14,
+     "listed": 174.44,
+     "taxable": true
+    },
+    "GW-500": {
+     "qty": 24,
+     "listed": 220.06,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 6.25,
+   "shipping": 0.0,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-54458",
+   "bill_to": {
+    "name": "Orchid Lane Bakery",
+    "account": "ACC-7741"
+   },
+   "lines": [
+    {
+     "sku": "CB-018",
+     "qty": 24,
+     "unit_price": 148.25,
+     "line_total": 3558.0,
+     "taxable": true
+    },
+    {
+     "sku": "SV-310",
+     "qty": 8,
+     "unit_price": 236.81,
+     "line_total": 1894.48,
+     "taxable": false
+    },
+    {
+     "sku": "KX-210",
+     "qty": 14,
+     "unit_price": 59.64,
+     "line_total": 834.96,
+     "taxable": true
+    },
+    {
+     "sku": "SV-220",
+     "qty": 30,
+     "unit_price": 243.15,
+     "line_total": 7294.5,
+     "taxable": false
+    },
+    {
+     "sku": "GW-500",
+     "qty": 24,
+     "unit_price": 202.46,
+     "line_total": 4859.04,
+     "taxable": true
+    }
+   ],
+   "subtotal": 18440.98,
+   "shipping": 0.0,
+   "tax": 578.25,
+   "credit": 0.0,
+   "total": 19019.23,
+   "due_date": "2027-11-29"
+  },
+  "distractors": {
+   "old_invoice": "INV-93660",
+   "parent_account": "ACC-7207",
+   "memo": 112.59
+  }
+ },
+ {
+  "id": "extract2-002",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-28839  (replaces INV-79672, voided: wrong ship-to address)\nInvoice date: 4 January 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Ferrous Robotics, account ACC-8262, a subsidiary of Tidewater Logistics (parent account ACC-7051).\nBilling contact: Elena Mensah.\n\nItems (listed unit prices before any volume discount):\n  SV-220  Installation (service, tax-exempt)           qty  20   $  215.29 each\n  TR-090  Operator training (service, tax-exempt)      qty   1   $  193.26 each\n  KX-104  Trail sensor                                 qty   2   $  192.50 each\n  GW-500  Gateway unit                                 qty   4   $   98.21 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty   2   $    5.78 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 20 or more gets 10% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is not taxable in the destination state.\nSales tax: 8.875% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-557 for $127.83 was already applied to INV-79672 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-28839  (replaces INV-79672, voided: wrong ship-to address)\nInvoice date: 4 January 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Ferrous Robotics, account ACC-8262, a subsidiary of Tidewater Logistics (parent account ACC-7051).\nBilling contact: Elena Mensah.\n\nItems (listed unit prices before any volume discount):\n  SV-220  Installation (service, tax-exempt)           qty  20   $  215.29 each\n  TR-090  Operator training (service, tax-exempt)      qty   1   $  193.26 each\n  KX-104  Trail sensor                                 qty   2   $  192.50 each\n  GW-500  Gateway unit                                 qty   4   $   98.21 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty   2   $    5.78 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 20 or more gets 10% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is not taxable in the destination state.\nSales tax: 8.875% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-557 for $127.83 was already applied to INV-79672 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "SV-220": {
+     "qty": 20,
+     "listed": 215.29,
+     "taxable": false
+    },
+    "TR-090": {
+     "qty": 1,
+     "listed": 193.26,
+     "taxable": false
+    },
+    "KX-104": {
+     "qty": 2,
+     "listed": 192.5,
+     "taxable": true
+    },
+    "GW-500": {
+     "qty": 4,
+     "listed": 98.21,
+     "taxable": true
+    },
+    "LB-077": {
+     "qty": 2,
+     "listed": 5.78,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    20,
+    10
+   ],
+   "tax_rate": 8.875,
+   "shipping": 15.0,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-28839",
+   "bill_to": {
+    "name": "Ferrous Robotics",
+    "account": "ACC-8262"
+   },
+   "lines": [
+    {
+     "sku": "SV-220",
+     "qty": 20,
+     "unit_price": 193.76,
+     "line_total": 3875.2,
+     "taxable": false
+    },
+    {
+     "sku": "TR-090",
+     "qty": 1,
+     "unit_price": 193.26,
+     "line_total": 193.26,
+     "taxable": false
+    },
+    {
+     "sku": "KX-104",
+     "qty": 2,
+     "unit_price": 192.5,
+     "line_total": 385.0,
+     "taxable": true
+    }
+   ],
+   "subtotal": 4453.46,
+   "shipping": 15.0,
+   "tax": 34.17,
+   "credit": 0.0,
+   "total": 4502.63,
+   "due_date": "2027-03-05"
+  },
+  "distractors": {
+   "old_invoice": "INV-79672",
+   "parent_account": "ACC-7051",
+   "memo": 127.83
+  }
+ },
+ {
+  "id": "extract2-003",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-92522  (replaces INV-34732, voided: wrong ship-to address)\nInvoice date: 26 June 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Bluepeak Analytics, account ACC-7162, a subsidiary of Copperleaf Studios (parent account ACC-6462).\nBilling contact: Farid Silva.\n\nItems (listed unit prices before any volume discount):\n  SV-220  Installation (service, tax-exempt)           qty   1   $  234.78 each\n  CB-018  Shielded cable 5 m                           qty   6   $   61.29 each   BACKORDERED: ships and is invoiced separately later\n  GW-500  Gateway unit                                 qty  30   $   55.31 each\n  KX-210  Mounting bracket                             qty   1   $   37.68 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty   6   $  177.25 each\n  SV-310  Remote configuration (service, tax-exempt)   qty  12   $  186.97 each\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $0.00. Shipping is not taxable in the destination state.\nSales tax: 6.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-147 for $118.48 was already applied to INV-34732 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-92522  (replaces INV-34732, voided: wrong ship-to address)\nInvoice date: 26 June 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Bluepeak Analytics, account ACC-7162, a subsidiary of Copperleaf Studios (parent account ACC-6462).\nBilling contact: Farid Silva.\n\nItems (listed unit prices before any volume discount):\n  SV-220  Installation (service, tax-exempt)           qty   1   $  234.78 each\n  CB-018  Shielded cable 5 m                           qty   6   $   61.29 each   BACKORDERED: ships and is invoiced separately later\n  GW-500  Gateway unit                                 qty  30   $   55.31 each\n  KX-210  Mounting bracket                             qty   1   $   37.68 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty   6   $  177.25 each\n  SV-310  Remote configuration (service, tax-exempt)   qty  12   $  186.97 each\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $0.00. Shipping is not taxable in the destination state.\nSales tax: 6.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-147 for $118.48 was already applied to INV-34732 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "SV-220": {
+     "qty": 1,
+     "listed": 234.78,
+     "taxable": false
+    },
+    "CB-018": {
+     "qty": 6,
+     "listed": 61.29,
+     "taxable": true
+    },
+    "GW-500": {
+     "qty": 30,
+     "listed": 55.31,
+     "taxable": true
+    },
+    "KX-210": {
+     "qty": 1,
+     "listed": 37.68,
+     "taxable": true
+    },
+    "LB-077": {
+     "qty": 6,
+     "listed": 177.25,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 12,
+     "listed": 186.97,
+     "taxable": false
+    }
+   },
+   "volume_rule": [
+    10,
+    5
+   ],
+   "tax_rate": 6.25,
+   "shipping": 0.0,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-92522",
+   "bill_to": {
+    "name": "Bluepeak Analytics",
+    "account": "ACC-7162"
+   },
+   "lines": [
+    {
+     "sku": "SV-220",
+     "qty": 1,
+     "unit_price": 234.78,
+     "line_total": 234.78,
+     "taxable": false
+    },
+    {
+     "sku": "GW-500",
+     "qty": 30,
+     "unit_price": 52.54,
+     "line_total": 1576.2,
+     "taxable": true
+    },
+    {
+     "sku": "LB-077",
+     "qty": 6,
+     "unit_price": 177.25,
+     "line_total": 1063.5,
+     "taxable": true
+    },
+    {
+     "sku": "SV-310",
+     "qty": 12,
+     "unit_price": 177.62,
+     "line_total": 2131.44,
+     "taxable": false
+    }
+   ],
+   "subtotal": 5005.92,
+   "shipping": 0.0,
+   "tax": 164.98,
+   "credit": 0.0,
+   "total": 5170.9,
+   "due_date": "2027-08-25"
+  },
+  "distractors": {
+   "old_invoice": "INV-34732",
+   "parent_account": "ACC-6462",
+   "memo": 118.48
+  }
+ },
+ {
+  "id": "extract2-004",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-58944  (replaces INV-58652, voided: wrong ship-to address)\nInvoice date: 1 July 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-9844, a subsidiary of Ferrous Robotics (parent account ACC-3211).\nBilling contact: Dev Patel.\n\nItems (listed unit prices before any volume discount):\n  GW-500  Gateway unit                                 qty   6   $  296.67 each\n  PW-330  Battery pack                                 qty  30   $   38.03 each\n  TR-090  Operator training (service, tax-exempt)      qty  10   $   97.32 each   REMOVED at the customer's request: not billed\n  KX-104  Trail sensor                                 qty   1   $  158.59 each\n  CB-018  Shielded cable 5 m                           qty  30   $  200.85 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $38.50. Shipping is not taxable in the destination state.\nSales tax: 9.5% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-858 for $100.81 was already applied to INV-58652 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-58944  (replaces INV-58652, voided: wrong ship-to address)\nInvoice date: 1 July 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-9844, a subsidiary of Ferrous Robotics (parent account ACC-3211).\nBilling contact: Dev Patel.\n\nItems (listed unit prices before any volume discount):\n  GW-500  Gateway unit                                 qty   6   $  296.67 each\n  PW-330  Battery pack                                 qty  30   $   38.03 each\n  TR-090  Operator training (service, tax-exempt)      qty  10   $   97.32 each   REMOVED at the customer's request: not billed\n  KX-104  Trail sensor                                 qty   1   $  158.59 each\n  CB-018  Shielded cable 5 m                           qty  30   $  200.85 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $38.50. Shipping is not taxable in the destination state.\nSales tax: 9.5% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-858 for $100.81 was already applied to INV-58652 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "GW-500": {
+     "qty": 6,
+     "listed": 296.67,
+     "taxable": true
+    },
+    "PW-330": {
+     "qty": 30,
+     "listed": 38.03,
+     "taxable": true
+    },
+    "TR-090": {
+     "qty": 10,
+     "listed": 97.32,
+     "taxable": false
+    },
+    "KX-104": {
+     "qty": 1,
+     "listed": 158.59,
+     "taxable": true
+    },
+    "CB-018": {
+     "qty": 30,
+     "listed": 200.85,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    10,
+    5
+   ],
+   "tax_rate": 9.5,
+   "shipping": 38.5,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-58944",
+   "bill_to": {
+    "name": "Orchid Lane Bakery",
+    "account": "ACC-9844"
+   },
+   "lines": [
+    {
+     "sku": "GW-500",
+     "qty": 6,
+     "unit_price": 296.67,
+     "line_total": 1780.02,
+     "taxable": true
+    },
+    {
+     "sku": "PW-330",
+     "qty": 30,
+     "unit_price": 36.13,
+     "line_total": 1083.9,
+     "taxable": true
+    },
+    {
+     "sku": "KX-104",
+     "qty": 1,
+     "unit_price": 158.59,
+     "line_total": 158.59,
+     "taxable": true
+    }
+   ],
+   "subtotal": 3022.51,
+   "shipping": 38.5,
+   "tax": 287.14,
+   "credit": 0.0,
+   "total": 3348.15,
+   "due_date": "2027-07-16"
+  },
+  "distractors": {
+   "old_invoice": "INV-58652",
+   "parent_account": "ACC-3211",
+   "memo": 100.81
+  }
+ },
+ {
+  "id": "extract2-005",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-54308  (replaces INV-81202, voided: wrong ship-to address)\nInvoice date: 22 August 2027. Terms: Net 45 (2% discount if paid within 10 days, optional).\nBill to: Tidewater Logistics, account ACC-6642, a subsidiary of Quillstone Media (parent account ACC-9852).\nBilling contact: Ben Reyes.\n\nItems (listed unit prices before any volume discount):\n  LB-077  Label roll                                   qty   1   $  302.50 each   BACKORDERED: ships and is invoiced separately later\n  CB-018  Shielded cable 5 m                           qty  10   $  284.60 each\n  SV-220  Installation (service, tax-exempt)           qty   3   $  298.28 each   REMOVED at the customer's request: not billed\n  GW-500  Gateway unit                                 qty  10   $  157.81 each\n  PW-330  Battery pack                                 qty  30   $  296.49 each\n  KX-104  Trail sensor                                 qty  12   $  287.65 each\n  KX-210  Mounting bracket                             qty  10   $  220.74 each\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-905 for $37.62 was already applied to INV-81202 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-54308  (replaces INV-81202, voided: wrong ship-to address)\nInvoice date: 22 August 2027. Terms: Net 45 (2% discount if paid within 10 days, optional).\nBill to: Tidewater Logistics, account ACC-6642, a subsidiary of Quillstone Media (parent account ACC-9852).\nBilling contact: Ben Reyes.\n\nItems (listed unit prices before any volume discount):\n  LB-077  Label roll                                   qty   1   $  302.50 each   BACKORDERED: ships and is invoiced separately later\n  CB-018  Shielded cable 5 m                           qty  10   $  284.60 each\n  SV-220  Installation (service, tax-exempt)           qty   3   $  298.28 each   REMOVED at the customer's request: not billed\n  GW-500  Gateway unit                                 qty  10   $  157.81 each\n  PW-330  Battery pack                                 qty  30   $  296.49 each\n  KX-104  Trail sensor                                 qty  12   $  287.65 each\n  KX-210  Mounting bracket                             qty  10   $  220.74 each\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-905 for $37.62 was already applied to INV-81202 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "LB-077": {
+     "qty": 1,
+     "listed": 302.5,
+     "taxable": true
+    },
+    "CB-018": {
+     "qty": 10,
+     "listed": 284.6,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 3,
+     "listed": 298.28,
+     "taxable": false
+    },
+    "GW-500": {
+     "qty": 10,
+     "listed": 157.81,
+     "taxable": true
+    },
+    "PW-330": {
+     "qty": 30,
+     "listed": 296.49,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 12,
+     "listed": 287.65,
+     "taxable": true
+    },
+    "KX-210": {
+     "qty": 10,
+     "listed": 220.74,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    10,
+    5
+   ],
+   "tax_rate": 6.25,
+   "shipping": 15.0,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-54308",
+   "bill_to": {
+    "name": "Tidewater Logistics",
+    "account": "ACC-6642"
+   },
+   "lines": [
+    {
+     "sku": "CB-018",
+     "qty": 10,
+     "unit_price": 270.37,
+     "line_total": 2703.7,
+     "taxable": true
+    },
+    {
+     "sku": "GW-500",
+     "qty": 10,
+     "unit_price": 149.92,
+     "line_total": 1499.2,
+     "taxable": true
+    },
+    {
+     "sku": "PW-330",
+     "qty": 30,
+     "unit_price": 281.67,
+     "line_total": 8450.1,
+     "taxable": true
+    },
+    {
+     "sku": "KX-104",
+     "qty": 12,
+     "unit_price": 273.27,
+     "line_total": 3279.24,
+     "taxable": true
+    },
+    {
+     "sku": "KX-210",
+     "qty": 10,
+     "unit_price": 209.7,
+     "line_total": 2097.0,
+     "taxable": true
+    }
+   ],
+   "subtotal": 18029.24,
+   "shipping": 15.0,
+   "tax": 1127.77,
+   "credit": 0.0,
+   "total": 19172.01,
+   "due_date": "2027-10-06"
+  },
+  "distractors": {
+   "old_invoice": "INV-81202",
+   "parent_account": "ACC-9852",
+   "memo": 37.62
+  }
+ },
+ {
+  "id": "extract2-006",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-21571  (replaces INV-13899, voided: wrong ship-to address)\nInvoice date: 5 November 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-9129, a subsidiary of Harbor & Pine Ltd (parent account ACC-5061).\nBilling contact: Ines Tanaka.\n\nItems (listed unit prices before any volume discount):\n  PW-330  Battery pack                                 qty  12   $   90.50 each   BACKORDERED: ships and is invoiced separately later\n  SV-310  Remote configuration (service, tax-exempt)   qty  12   $  111.44 each\n  CB-018  Shielded cable 5 m                           qty   1   $  234.73 each\n  SV-220  Installation (service, tax-exempt)           qty  12   $  212.69 each\n  KX-104  Trail sensor                                 qty  24   $  224.14 each\n  TR-090  Operator training (service, tax-exempt)      qty   8   $   57.78 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty   4   $   15.82 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $60.00. Shipping is not taxable in the destination state.\nSales tax: 8.875% on taxable goods; services are exempt.\nA store credit of $70.40 is applied to this invoice after tax. Note: credit memo CM-728 for $45.00 was already applied to INV-13899 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-21571  (replaces INV-13899, voided: wrong ship-to address)\nInvoice date: 5 November 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-9129, a subsidiary of Harbor & Pine Ltd (parent account ACC-5061).\nBilling contact: Ines Tanaka.\n\nItems (listed unit prices before any volume discount):\n  PW-330  Battery pack                                 qty  12   $   90.50 each   BACKORDERED: ships and is invoiced separately later\n  SV-310  Remote configuration (service, tax-exempt)   qty  12   $  111.44 each\n  CB-018  Shielded cable 5 m                           qty   1   $  234.73 each\n  SV-220  Installation (service, tax-exempt)           qty  12   $  212.69 each\n  KX-104  Trail sensor                                 qty  24   $  224.14 each\n  TR-090  Operator training (service, tax-exempt)      qty   8   $   57.78 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty   4   $   15.82 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $60.00. Shipping is not taxable in the destination state.\nSales tax: 8.875% on taxable goods; services are exempt.\nA store credit of $70.40 is applied to this invoice after tax. Note: credit memo CM-728 for $45.00 was already applied to INV-13899 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "PW-330": {
+     "qty": 12,
+     "listed": 90.5,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 12,
+     "listed": 111.44,
+     "taxable": false
+    },
+    "CB-018": {
+     "qty": 1,
+     "listed": 234.73,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 12,
+     "listed": 212.69,
+     "taxable": false
+    },
+    "KX-104": {
+     "qty": 24,
+     "listed": 224.14,
+     "taxable": true
+    },
+    "TR-090": {
+     "qty": 8,
+     "listed": 57.78,
+     "taxable": false
+    },
+    "LB-077": {
+     "qty": 4,
+     "listed": 15.82,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 8.875,
+   "shipping": 60.0,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-21571",
+   "bill_to": {
+    "name": "Orchid Lane Bakery",
+    "account": "ACC-9129"
+   },
+   "lines": [
+    {
+     "sku": "SV-310",
+     "qty": 12,
+     "unit_price": 102.52,
+     "line_total": 1230.24,
+     "taxable": false
+    },
+    {
+     "sku": "CB-018",
+     "qty": 1,
+     "unit_price": 234.73,
+     "line_total": 234.73,
+     "taxable": true
+    },
+    {
+     "sku": "SV-220",
+     "qty": 12,
+     "unit_price": 195.67,
+     "line_total": 2348.04,
+     "taxable": false
+    },
+    {
+     "sku": "KX-104",
+     "qty": 24,
+     "unit_price": 206.21,
+     "line_total": 4949.04,
+     "taxable": true
+    },
+    {
+     "sku": "LB-077",
+     "qty": 4,
+     "unit_price": 15.82,
+     "line_total": 63.28,
+     "taxable": true
+    }
+   ],
+   "subtotal": 8825.33,
+   "shipping": 60.0,
+   "tax": 465.68,
+   "credit": 70.4,
+   "total": 9280.61,
+   "due_date": "2027-11-20"
+  },
+  "distractors": {
+   "old_invoice": "INV-13899",
+   "parent_account": "ACC-5061",
+   "memo": 45.0
+  }
+ },
+ {
+  "id": "extract2-007",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-97321  (replaces INV-15096, voided: wrong ship-to address)\nInvoice date: 7 May 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Bluepeak Analytics, account ACC-5002, a subsidiary of Ferrous Robotics (parent account ACC-4270).\nBilling contact: Elena Novak.\n\nItems (listed unit prices before any volume discount):\n  LB-077  Label roll                                   qty  12   $  221.31 each   REMOVED at the customer's request: not billed\n  PW-330  Battery pack                                 qty   2   $  219.93 each\n  TR-090  Operator training (service, tax-exempt)      qty   6   $   22.36 each\n  SV-220  Installation (service, tax-exempt)           qty   3   $   93.52 each\n  KX-210  Mounting bracket                             qty  14   $   26.53 each   BACKORDERED: ships and is invoiced separately later\n  SV-310  Remote configuration (service, tax-exempt)   qty  14   $   68.63 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $24.95. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-208 for $93.05 was already applied to INV-15096 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-97321  (replaces INV-15096, voided: wrong ship-to address)\nInvoice date: 7 May 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Bluepeak Analytics, account ACC-5002, a subsidiary of Ferrous Robotics (parent account ACC-4270).\nBilling contact: Elena Novak.\n\nItems (listed unit prices before any volume discount):\n  LB-077  Label roll                                   qty  12   $  221.31 each   REMOVED at the customer's request: not billed\n  PW-330  Battery pack                                 qty   2   $  219.93 each\n  TR-090  Operator training (service, tax-exempt)      qty   6   $   22.36 each\n  SV-220  Installation (service, tax-exempt)           qty   3   $   93.52 each\n  KX-210  Mounting bracket                             qty  14   $   26.53 each   BACKORDERED: ships and is invoiced separately later\n  SV-310  Remote configuration (service, tax-exempt)   qty  14   $   68.63 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $24.95. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-208 for $93.05 was already applied to INV-15096 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "LB-077": {
+     "qty": 12,
+     "listed": 221.31,
+     "taxable": true
+    },
+    "PW-330": {
+     "qty": 2,
+     "listed": 219.93,
+     "taxable": true
+    },
+    "TR-090": {
+     "qty": 6,
+     "listed": 22.36,
+     "taxable": false
+    },
+    "SV-220": {
+     "qty": 3,
+     "listed": 93.52,
+     "taxable": false
+    },
+    "KX-210": {
+     "qty": 14,
+     "listed": 26.53,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 14,
+     "listed": 68.63,
+     "taxable": false
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 6.25,
+   "shipping": 24.95,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-97321",
+   "bill_to": {
+    "name": "Bluepeak Analytics",
+    "account": "ACC-5002"
+   },
+   "lines": [
+    {
+     "sku": "PW-330",
+     "qty": 2,
+     "unit_price": 219.93,
+     "line_total": 439.86,
+     "taxable": true
+    },
+    {
+     "sku": "TR-090",
+     "qty": 6,
+     "unit_price": 22.36,
+     "line_total": 134.16,
+     "taxable": false
+    },
+    {
+     "sku": "SV-220",
+     "qty": 3,
+     "unit_price": 93.52,
+     "line_total": 280.56,
+     "taxable": false
+    },
+    {
+     "sku": "SV-310",
+     "qty": 14,
+     "unit_price": 63.14,
+     "line_total": 883.96,
+     "taxable": false
+    }
+   ],
+   "subtotal": 1738.54,
+   "shipping": 24.95,
+   "tax": 29.05,
+   "credit": 0.0,
+   "total": 1792.54,
+   "due_date": "2027-05-22"
+  },
+  "distractors": {
+   "old_invoice": "INV-15096",
+   "parent_account": "ACC-4270",
+   "memo": 93.05
+  }
+ },
+ {
+  "id": "extract2-008",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-85730  (replaces INV-79670, voided: wrong ship-to address)\nInvoice date: 3 January 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Bluepeak Analytics, account ACC-3511, a subsidiary of Copperleaf Studios (parent account ACC-4186).\nBilling contact: Ines Lindqvist.\n\nItems (listed unit prices before any volume discount):\n  GW-500  Gateway unit                                 qty   2   $   41.77 each   BACKORDERED: ships and is invoiced separately later\n  CB-018  Shielded cable 5 m                           qty   1   $  127.90 each\n  KX-210  Mounting bracket                             qty  24   $  307.37 each\n  SV-220  Installation (service, tax-exempt)           qty  30   $  236.55 each   REMOVED at the customer's request: not billed\n  TR-090  Operator training (service, tax-exempt)      qty   1   $  237.21 each\n  LB-077  Label roll                                   qty  30   $   36.46 each\n  KX-104  Trail sensor                                 qty   2   $  215.71 each\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is not taxable in the destination state.\nSales tax: 8.875% on taxable goods; services are exempt.\nA store credit of $83.23 is applied to this invoice after tax. Note: credit memo CM-393 for $46.66 was already applied to INV-79670 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-85730  (replaces INV-79670, voided: wrong ship-to address)\nInvoice date: 3 January 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Bluepeak Analytics, account ACC-3511, a subsidiary of Copperleaf Studios (parent account ACC-4186).\nBilling contact: Ines Lindqvist.\n\nItems (listed unit prices before any volume discount):\n  GW-500  Gateway unit                                 qty   2   $   41.77 each   BACKORDERED: ships and is invoiced separately later\n  CB-018  Shielded cable 5 m                           qty   1   $  127.90 each\n  KX-210  Mounting bracket                             qty  24   $  307.37 each\n  SV-220  Installation (service, tax-exempt)           qty  30   $  236.55 each   REMOVED at the customer's request: not billed\n  TR-090  Operator training (service, tax-exempt)      qty   1   $  237.21 each\n  LB-077  Label roll                                   qty  30   $   36.46 each\n  KX-104  Trail sensor                                 qty   2   $  215.71 each\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is not taxable in the destination state.\nSales tax: 8.875% on taxable goods; services are exempt.\nA store credit of $83.23 is applied to this invoice after tax. Note: credit memo CM-393 for $46.66 was already applied to INV-79670 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "GW-500": {
+     "qty": 2,
+     "listed": 41.77,
+     "taxable": true
+    },
+    "CB-018": {
+     "qty": 1,
+     "listed": 127.9,
+     "taxable": true
+    },
+    "KX-210": {
+     "qty": 24,
+     "listed": 307.37,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 30,
+     "listed": 236.55,
+     "taxable": false
+    },
+    "TR-090": {
+     "qty": 1,
+     "listed": 237.21,
+     "taxable": false
+    },
+    "LB-077": {
+     "qty": 30,
+     "listed": 36.46,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 2,
+     "listed": 215.71,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    10,
+    5
+   ],
+   "tax_rate": 8.875,
+   "shipping": 15.0,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-85730",
+   "bill_to": {
+    "name": "Bluepeak Analytics",
+    "account": "ACC-3511"
+   },
+   "lines": [
+    {
+     "sku": "CB-018",
+     "qty": 1,
+     "unit_price": 127.9,
+     "line_total": 127.9,
+     "taxable": true
+    },
+    {
+     "sku": "KX-210",
+     "qty": 24,
+     "unit_price": 292.0,
+     "line_total": 7008.0,
+     "taxable": true
+    },
+    {
+     "sku": "TR-090",
+     "qty": 1,
+     "unit_price": 237.21,
+     "line_total": 237.21,
+     "taxable": false
+    },
+    {
+     "sku": "LB-077",
+     "qty": 30,
+     "unit_price": 34.64,
+     "line_total": 1039.2,
+     "taxable": true
+    },
+    {
+     "sku": "KX-104",
+     "qty": 2,
+     "unit_price": 215.71,
+     "line_total": 431.42,
+     "taxable": true
+    }
+   ],
+   "subtotal": 8843.73,
+   "shipping": 15.0,
+   "tax": 763.83,
+   "credit": 83.23,
+   "total": 9539.33,
+   "due_date": "2027-03-04"
+  },
+  "distractors": {
+   "old_invoice": "INV-79670",
+   "parent_account": "ACC-4186",
+   "memo": 46.66
+  }
+ },
+ {
+  "id": "extract2-009",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-72648  (replaces INV-12286, voided: wrong ship-to address)\nInvoice date: 13 July 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Ferrous Robotics, account ACC-7941, a subsidiary of Summit Ridge Outfitters (parent account ACC-8779).\nBilling contact: Chloe Moreau.\n\nItems (listed unit prices before any volume discount):\n  CB-018  Shielded cable 5 m                           qty  24   $  194.68 each\n  LB-077  Label roll                                   qty   8   $  269.68 each\n  GW-500  Gateway unit                                 qty  12   $  308.16 each   BACKORDERED: ships and is invoiced separately later\n  KX-210  Mounting bracket                             qty  30   $   32.84 each\n  KX-104  Trail sensor                                 qty  14   $  310.73 each\n  PW-330  Battery pack                                 qty   2   $  204.68 each   REMOVED at the customer's request: not billed\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is taxable in the destination state.\nSales tax: 8.25% on taxable goods and shipping; services are exempt.\nA store credit of $93.79 is applied to this invoice after tax. Note: credit memo CM-232 for $99.00 was already applied to INV-12286 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-72648  (replaces INV-12286, voided: wrong ship-to address)\nInvoice date: 13 July 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Ferrous Robotics, account ACC-7941, a subsidiary of Summit Ridge Outfitters (parent account ACC-8779).\nBilling contact: Chloe Moreau.\n\nItems (listed unit prices before any volume discount):\n  CB-018  Shielded cable 5 m                           qty  24   $  194.68 each\n  LB-077  Label roll                                   qty   8   $  269.68 each\n  GW-500  Gateway unit                                 qty  12   $  308.16 each   BACKORDERED: ships and is invoiced separately later\n  KX-210  Mounting bracket                             qty  30   $   32.84 each\n  KX-104  Trail sensor                                 qty  14   $  310.73 each\n  PW-330  Battery pack                                 qty   2   $  204.68 each   REMOVED at the customer's request: not billed\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is taxable in the destination state.\nSales tax: 8.25% on taxable goods and shipping; services are exempt.\nA store credit of $93.79 is applied to this invoice after tax. Note: credit memo CM-232 for $99.00 was already applied to INV-12286 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "CB-018": {
+     "qty": 24,
+     "listed": 194.68,
+     "taxable": true
+    },
+    "LB-077": {
+     "qty": 8,
+     "listed": 269.68,
+     "taxable": true
+    },
+    "GW-500": {
+     "qty": 12,
+     "listed": 308.16,
+     "taxable": true
+    },
+    "KX-210": {
+     "qty": 30,
+     "listed": 32.84,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 14,
+     "listed": 310.73,
+     "taxable": true
+    },
+    "PW-330": {
+     "qty": 2,
+     "listed": 204.68,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 8.25,
+   "shipping": 15.0,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-72648",
+   "bill_to": {
+    "name": "Ferrous Robotics",
+    "account": "ACC-7941"
+   },
+   "lines": [
+    {
+     "sku": "CB-018",
+     "qty": 24,
+     "unit_price": 179.11,
+     "line_total": 4298.64,
+     "taxable": true
+    },
+    {
+     "sku": "LB-077",
+     "qty": 8,
+     "unit_price": 269.68,
+     "line_total": 2157.44,
+     "taxable": true
+    },
+    {
+     "sku": "KX-210",
+     "qty": 30,
+     "unit_price": 30.21,
+     "line_total": 906.3,
+     "taxable": true
+    },
+    {
+     "sku": "KX-104",
+     "qty": 14,
+     "unit_price": 285.87,
+     "line_total": 4002.18,
+     "taxable": true
+    }
+   ],
+   "subtotal": 11364.56,
+   "shipping": 15.0,
+   "tax": 938.81,
+   "credit": 93.79,
+   "total": 12224.58,
+   "due_date": "2027-09-11"
+  },
+  "distractors": {
+   "old_invoice": "INV-12286",
+   "parent_account": "ACC-8779",
+   "memo": 99.0
+  }
+ },
+ {
+  "id": "extract2-010",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-23793  (replaces INV-64771, voided: wrong ship-to address)\nInvoice date: 6 June 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Tidewater Logistics, account ACC-3714, a subsidiary of Quillstone Media (parent account ACC-9731).\nBilling contact: Asha Patel.\n\nItems (listed unit prices before any volume discount):\n  CB-018  Shielded cable 5 m                           qty   4   $   31.65 each\n  KX-104  Trail sensor                                 qty  14   $  223.93 each\n  GW-500  Gateway unit                                 qty  30   $  127.81 each\n  SV-220  Installation (service, tax-exempt)           qty   8   $  185.56 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty  24   $  100.99 each   BACKORDERED: ships and is invoiced separately later\n  SV-310  Remote configuration (service, tax-exempt)   qty   2   $  197.38 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $60.00. Shipping is not taxable in the destination state.\nSales tax: 8.875% on taxable goods; services are exempt.\nA store credit of $126.11 is applied to this invoice after tax. Note: credit memo CM-536 for $81.06 was already applied to INV-64771 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-23793  (replaces INV-64771, voided: wrong ship-to address)\nInvoice date: 6 June 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Tidewater Logistics, account ACC-3714, a subsidiary of Quillstone Media (parent account ACC-9731).\nBilling contact: Asha Patel.\n\nItems (listed unit prices before any volume discount):\n  CB-018  Shielded cable 5 m                           qty   4   $   31.65 each\n  KX-104  Trail sensor                                 qty  14   $  223.93 each\n  GW-500  Gateway unit                                 qty  30   $  127.81 each\n  SV-220  Installation (service, tax-exempt)           qty   8   $  185.56 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty  24   $  100.99 each   BACKORDERED: ships and is invoiced separately later\n  SV-310  Remote configuration (service, tax-exempt)   qty   2   $  197.38 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $60.00. Shipping is not taxable in the destination state.\nSales tax: 8.875% on taxable goods; services are exempt.\nA store credit of $126.11 is applied to this invoice after tax. Note: credit memo CM-536 for $81.06 was already applied to INV-64771 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "CB-018": {
+     "qty": 4,
+     "listed": 31.65,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 14,
+     "listed": 223.93,
+     "taxable": true
+    },
+    "GW-500": {
+     "qty": 30,
+     "listed": 127.81,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 8,
+     "listed": 185.56,
+     "taxable": false
+    },
+    "LB-077": {
+     "qty": 24,
+     "listed": 100.99,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 2,
+     "listed": 197.38,
+     "taxable": false
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 8.875,
+   "shipping": 60.0,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-23793",
+   "bill_to": {
+    "name": "Tidewater Logistics",
+    "account": "ACC-3714"
+   },
+   "lines": [
+    {
+     "sku": "CB-018",
+     "qty": 4,
+     "unit_price": 31.65,
+     "line_total": 126.6,
+     "taxable": true
+    },
+    {
+     "sku": "KX-104",
+     "qty": 14,
+     "unit_price": 206.02,
+     "line_total": 2884.28,
+     "taxable": true
+    },
+    {
+     "sku": "GW-500",
+     "qty": 30,
+     "unit_price": 117.59,
+     "line_total": 3527.7,
+     "taxable": true
+    },
+    {
+     "sku": "SV-310",
+     "qty": 2,
+     "unit_price": 197.38,
+     "line_total": 394.76,
+     "taxable": false
+    }
+   ],
+   "subtotal": 6933.34,
+   "shipping": 60.0,
+   "tax": 580.3,
+   "credit": 126.11,
+   "total": 7447.53,
+   "due_date": "2027-06-21"
+  },
+  "distractors": {
+   "old_invoice": "INV-64771",
+   "parent_account": "ACC-9731",
+   "memo": 81.06
+  }
+ },
+ {
+  "id": "extract2-011",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-91598  (replaces INV-81978, voided: wrong ship-to address)\nInvoice date: 6 April 2027. Terms: Net 30 (2% discount if paid within 10 days, optional).\nBill to: Summit Ridge Outfitters, account ACC-9827, a subsidiary of Orchid Lane Bakery (parent account ACC-3029).\nBilling contact: Dev Moreau.\n\nItems (listed unit prices before any volume discount):\n  PW-330  Battery pack                                 qty   2   $  252.06 each\n  SV-310  Remote configuration (service, tax-exempt)   qty   4   $  195.99 each\n  GW-500  Gateway unit                                 qty  10   $  241.61 each   REMOVED at the customer's request: not billed\n  SV-220  Installation (service, tax-exempt)           qty  30   $  175.84 each\n  KX-210  Mounting bracket                             qty   8   $  139.86 each\n  LB-077  Label roll                                   qty  24   $  155.86 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $0.00. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nA store credit of $61.75 is applied to this invoice after tax. Note: credit memo CM-557 for $62.55 was already applied to INV-81978 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-91598  (replaces INV-81978, voided: wrong ship-to address)\nInvoice date: 6 April 2027. Terms: Net 30 (2% discount if paid within 10 days, optional).\nBill to: Summit Ridge Outfitters, account ACC-9827, a subsidiary of Orchid Lane Bakery (parent account ACC-3029).\nBilling contact: Dev Moreau.\n\nItems (listed unit prices before any volume discount):\n  PW-330  Battery pack                                 qty   2   $  252.06 each\n  SV-310  Remote configuration (service, tax-exempt)   qty   4   $  195.99 each\n  GW-500  Gateway unit                                 qty  10   $  241.61 each   REMOVED at the customer's request: not billed\n  SV-220  Installation (service, tax-exempt)           qty  30   $  175.84 each\n  KX-210  Mounting bracket                             qty   8   $  139.86 each\n  LB-077  Label roll                                   qty  24   $  155.86 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $0.00. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nA store credit of $61.75 is applied to this invoice after tax. Note: credit memo CM-557 for $62.55 was already applied to INV-81978 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "PW-330": {
+     "qty": 2,
+     "listed": 252.06,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 4,
+     "listed": 195.99,
+     "taxable": false
+    },
+    "GW-500": {
+     "qty": 10,
+     "listed": 241.61,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 30,
+     "listed": 175.84,
+     "taxable": false
+    },
+    "KX-210": {
+     "qty": 8,
+     "listed": 139.86,
+     "taxable": true
+    },
+    "LB-077": {
+     "qty": 24,
+     "listed": 155.86,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    10,
+    5
+   ],
+   "tax_rate": 6.25,
+   "shipping": 0.0,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-91598",
+   "bill_to": {
+    "name": "Summit Ridge Outfitters",
+    "account": "ACC-9827"
+   },
+   "lines": [
+    {
+     "sku": "PW-330",
+     "qty": 2,
+     "unit_price": 252.06,
+     "line_total": 504.12,
+     "taxable": true
+    },
+    {
+     "sku": "SV-310",
+     "qty": 4,
+     "unit_price": 195.99,
+     "line_total": 783.96,
+     "taxable": false
+    },
+    {
+     "sku": "SV-220",
+     "qty": 30,
+     "unit_price": 167.05,
+     "line_total": 5011.5,
+     "taxable": false
+    },
+    {
+     "sku": "KX-210",
+     "qty": 8,
+     "unit_price": 139.86,
+     "line_total": 1118.88,
+     "taxable": true
+    }
+   ],
+   "subtotal": 7418.46,
+   "shipping": 0.0,
+   "tax": 101.44,
+   "credit": 61.75,
+   "total": 7458.15,
+   "due_date": "2027-05-06"
+  },
+  "distractors": {
+   "old_invoice": "INV-81978",
+   "parent_account": "ACC-3029",
+   "memo": 62.55
+  }
+ },
+ {
+  "id": "extract2-012",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-68632  (replaces INV-10183, voided: wrong ship-to address)\nInvoice date: 15 September 2027. Terms: Net 45 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-7035, a subsidiary of Northwind Cycles (parent account ACC-5737).\nBilling contact: Asha Okafor.\n\nItems (listed unit prices before any volume discount):\n  PW-330  Battery pack                                 qty   3   $  219.99 each\n  KX-210  Mounting bracket                             qty  14   $  100.00 each   REMOVED at the customer's request: not billed\n  SV-310  Remote configuration (service, tax-exempt)   qty  24   $  278.99 each\n  CB-018  Shielded cable 5 m                           qty  12   $   73.10 each\n  TR-090  Operator training (service, tax-exempt)      qty   3   $  240.04 each   BACKORDERED: ships and is invoiced separately later\n  LB-077  Label roll                                   qty  30   $   37.72 each\n  KX-104  Trail sensor                                 qty   3   $  227.97 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is not taxable in the destination state.\nSales tax: 6.25% on taxable goods; services are exempt.\nA store credit of $140.05 is applied to this invoice after tax. Note: credit memo CM-366 for $146.23 was already applied to INV-10183 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-68632  (replaces INV-10183, voided: wrong ship-to address)\nInvoice date: 15 September 2027. Terms: Net 45 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-7035, a subsidiary of Northwind Cycles (parent account ACC-5737).\nBilling contact: Asha Okafor.\n\nItems (listed unit prices before any volume discount):\n  PW-330  Battery pack                                 qty   3   $  219.99 each\n  KX-210  Mounting bracket                             qty  14   $  100.00 each   REMOVED at the customer's request: not billed\n  SV-310  Remote configuration (service, tax-exempt)   qty  24   $  278.99 each\n  CB-018  Shielded cable 5 m                           qty  12   $   73.10 each\n  TR-090  Operator training (service, tax-exempt)      qty   3   $  240.04 each   BACKORDERED: ships and is invoiced separately later\n  LB-077  Label roll                                   qty  30   $   37.72 each\n  KX-104  Trail sensor                                 qty   3   $  227.97 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is not taxable in the destination state.\nSales tax: 6.25% on taxable goods; services are exempt.\nA store credit of $140.05 is applied to this invoice after tax. Note: credit memo CM-366 for $146.23 was already applied to INV-10183 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "PW-330": {
+     "qty": 3,
+     "listed": 219.99,
+     "taxable": true
+    },
+    "KX-210": {
+     "qty": 14,
+     "listed": 100.0,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 24,
+     "listed": 278.99,
+     "taxable": false
+    },
+    "CB-018": {
+     "qty": 12,
+     "listed": 73.1,
+     "taxable": true
+    },
+    "TR-090": {
+     "qty": 3,
+     "listed": 240.04,
+     "taxable": false
+    },
+    "LB-077": {
+     "qty": 30,
+     "listed": 37.72,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 3,
+     "listed": 227.97,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 6.25,
+   "shipping": 15.0,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-68632",
+   "bill_to": {
+    "name": "Orchid Lane Bakery",
+    "account": "ACC-7035"
+   },
+   "lines": [
+    {
+     "sku": "PW-330",
+     "qty": 3,
+     "unit_price": 219.99,
+     "line_total": 659.97,
+     "taxable": true
+    },
+    {
+     "sku": "SV-310",
+     "qty": 24,
+     "unit_price": 256.67,
+     "line_total": 6160.08,
+     "taxable": false
+    },
+    {
+     "sku": "CB-018",
+     "qty": 12,
+     "unit_price": 67.25,
+     "line_total": 807.0,
+     "taxable": true
+    },
+    {
+     "sku": "LB-077",
+     "qty": 30,
+     "unit_price": 34.7,
+     "line_total": 1041.0,
+     "taxable": true
+    },
+    {
+     "sku": "KX-104",
+     "qty": 3,
+     "unit_price": 227.97,
+     "line_total": 683.91,
+     "taxable": true
+    }
+   ],
+   "subtotal": 9351.96,
+   "shipping": 15.0,
+   "tax": 199.49,
+   "credit": 140.05,
+   "total": 9426.4,
+   "due_date": "2027-10-30"
+  },
+  "distractors": {
+   "old_invoice": "INV-10183",
+   "parent_account": "ACC-5737",
+   "memo": 146.23
+  }
+ },
+ {
+  "id": "extract2-013",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-28878  (replaces INV-98729, voided: wrong ship-to address)\nInvoice date: 26 February 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Summit Ridge Outfitters, account ACC-6012, a subsidiary of Harbor & Pine Ltd (parent account ACC-7904).\nBilling contact: Kofi Lindqvist.\n\nItems (listed unit prices before any volume discount):\n  TR-090  Operator training (service, tax-exempt)      qty   8   $   77.15 each   BACKORDERED: ships and is invoiced separately later\n  KX-104  Trail sensor                                 qty  22   $  257.94 each\n  CB-018  Shielded cable 5 m                           qty  20   $   41.12 each\n  KX-210  Mounting bracket                             qty   2   $  245.37 each\n  SV-220  Installation (service, tax-exempt)           qty   4   $  197.59 each   REMOVED at the customer's request: not billed\n  PW-330  Battery pack                                 qty   6   $   58.20 each\n\nVolume discount: any line with a quantity of 20 or more gets 10% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $38.50. Shipping is taxable in the destination state.\nSales tax: 8.875% on taxable goods and shipping; services are exempt.\nA store credit of $72.32 is applied to this invoice after tax. Note: credit memo CM-736 for $121.93 was already applied to INV-98729 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-28878  (replaces INV-98729, voided: wrong ship-to address)\nInvoice date: 26 February 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Summit Ridge Outfitters, account ACC-6012, a subsidiary of Harbor & Pine Ltd (parent account ACC-7904).\nBilling contact: Kofi Lindqvist.\n\nItems (listed unit prices before any volume discount):\n  TR-090  Operator training (service, tax-exempt)      qty   8   $   77.15 each   BACKORDERED: ships and is invoiced separately later\n  KX-104  Trail sensor                                 qty  22   $  257.94 each\n  CB-018  Shielded cable 5 m                           qty  20   $   41.12 each\n  KX-210  Mounting bracket                             qty   2   $  245.37 each\n  SV-220  Installation (service, tax-exempt)           qty   4   $  197.59 each   REMOVED at the customer's request: not billed\n  PW-330  Battery pack                                 qty   6   $   58.20 each\n\nVolume discount: any line with a quantity of 20 or more gets 10% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $38.50. Shipping is taxable in the destination state.\nSales tax: 8.875% on taxable goods and shipping; services are exempt.\nA store credit of $72.32 is applied to this invoice after tax. Note: credit memo CM-736 for $121.93 was already applied to INV-98729 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "TR-090": {
+     "qty": 8,
+     "listed": 77.15,
+     "taxable": false
+    },
+    "KX-104": {
+     "qty": 22,
+     "listed": 257.94,
+     "taxable": true
+    },
+    "CB-018": {
+     "qty": 20,
+     "listed": 41.12,
+     "taxable": true
+    },
+    "KX-210": {
+     "qty": 2,
+     "listed": 245.37,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 4,
+     "listed": 197.59,
+     "taxable": false
+    },
+    "PW-330": {
+     "qty": 6,
+     "listed": 58.2,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    20,
+    10
+   ],
+   "tax_rate": 8.875,
+   "shipping": 38.5,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-28878",
+   "bill_to": {
+    "name": "Summit Ridge Outfitters",
+    "account": "ACC-6012"
+   },
+   "lines": [
+    {
+     "sku": "KX-104",
+     "qty": 22,
+     "unit_price": 232.15,
+     "line_total": 5107.3,
+     "taxable": true
+    },
+    {
+     "sku": "CB-018",
+     "qty": 20,
+     "unit_price": 37.01,
+     "line_total": 740.2,
+     "taxable": true
+    },
+    {
+     "sku": "KX-210",
+     "qty": 2,
+     "unit_price": 245.37,
+     "line_total": 490.74,
+     "taxable": true
+    },
+    {
+     "sku": "PW-330",
+     "qty": 6,
+     "unit_price": 58.2,
+     "line_total": 349.2,
+     "taxable": true
+    }
+   ],
+   "subtotal": 6687.44,
+   "shipping": 38.5,
+   "tax": 596.93,
+   "credit": 72.32,
+   "total": 7250.55,
+   "due_date": "2027-03-13"
+  },
+  "distractors": {
+   "old_invoice": "INV-98729",
+   "parent_account": "ACC-7904",
+   "memo": 121.93
+  }
+ },
+ {
+  "id": "extract2-014",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-28610  (replaces INV-24938, voided: wrong ship-to address)\nInvoice date: 19 October 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Ferrous Robotics, account ACC-7923, a subsidiary of Harbor & Pine Ltd (parent account ACC-5656).\nBilling contact: Hiro Mensah.\n\nItems (listed unit prices before any volume discount):\n  KX-210  Mounting bracket                             qty   8   $   66.25 each   BACKORDERED: ships and is invoiced separately later\n  CB-018  Shielded cable 5 m                           qty  24   $   76.31 each\n  PW-330  Battery pack                                 qty   1   $  124.51 each\n  SV-310  Remote configuration (service, tax-exempt)   qty  30   $  277.03 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty   6   $  156.95 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $24.95. Shipping is taxable in the destination state.\nSales tax: 8.25% on taxable goods and shipping; services are exempt.\nA store credit of $70.42 is applied to this invoice after tax. Note: credit memo CM-360 for $108.70 was already applied to INV-24938 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-28610  (replaces INV-24938, voided: wrong ship-to address)\nInvoice date: 19 October 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Ferrous Robotics, account ACC-7923, a subsidiary of Harbor & Pine Ltd (parent account ACC-5656).\nBilling contact: Hiro Mensah.\n\nItems (listed unit prices before any volume discount):\n  KX-210  Mounting bracket                             qty   8   $   66.25 each   BACKORDERED: ships and is invoiced separately later\n  CB-018  Shielded cable 5 m                           qty  24   $   76.31 each\n  PW-330  Battery pack                                 qty   1   $  124.51 each\n  SV-310  Remote configuration (service, tax-exempt)   qty  30   $  277.03 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty   6   $  156.95 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $24.95. Shipping is taxable in the destination state.\nSales tax: 8.25% on taxable goods and shipping; services are exempt.\nA store credit of $70.42 is applied to this invoice after tax. Note: credit memo CM-360 for $108.70 was already applied to INV-24938 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "KX-210": {
+     "qty": 8,
+     "listed": 66.25,
+     "taxable": true
+    },
+    "CB-018": {
+     "qty": 24,
+     "listed": 76.31,
+     "taxable": true
+    },
+    "PW-330": {
+     "qty": 1,
+     "listed": 124.51,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 30,
+     "listed": 277.03,
+     "taxable": false
+    },
+    "LB-077": {
+     "qty": 6,
+     "listed": 156.95,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 8.25,
+   "shipping": 24.95,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-28610",
+   "bill_to": {
+    "name": "Ferrous Robotics",
+    "account": "ACC-7923"
+   },
+   "lines": [
+    {
+     "sku": "CB-018",
+     "qty": 24,
+     "unit_price": 70.21,
+     "line_total": 1685.04,
+     "taxable": true
+    },
+    {
+     "sku": "PW-330",
+     "qty": 1,
+     "unit_price": 124.51,
+     "line_total": 124.51,
+     "taxable": true
+    },
+    {
+     "sku": "LB-077",
+     "qty": 6,
+     "unit_price": 156.95,
+     "line_total": 941.7,
+     "taxable": true
+    }
+   ],
+   "subtotal": 2751.25,
+   "shipping": 24.95,
+   "tax": 229.04,
+   "credit": 70.42,
+   "total": 2934.82,
+   "due_date": "2027-11-03"
+  },
+  "distractors": {
+   "old_invoice": "INV-24938",
+   "parent_account": "ACC-5656",
+   "memo": 108.7
+  }
+ },
+ {
+  "id": "extract2-015",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-88266  (replaces INV-55431, voided: wrong ship-to address)\nInvoice date: 21 April 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Northwind Cycles, account ACC-6575, a subsidiary of Orchid Lane Bakery (parent account ACC-6360).\nBilling contact: Dev Novak.\n\nItems (listed unit prices before any volume discount):\n  KX-210  Mounting bracket                             qty  30   $   95.84 each\n  SV-310  Remote configuration (service, tax-exempt)   qty  24   $  274.77 each\n  CB-018  Shielded cable 5 m                           qty   8   $  200.05 each\n  LB-077  Label roll                                   qty  24   $   28.18 each   BACKORDERED: ships and is invoiced separately later\n  KX-104  Trail sensor                                 qty  24   $   54.22 each   REMOVED at the customer's request: not billed\n  SV-220  Installation (service, tax-exempt)           qty   8   $  286.11 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $24.95. Shipping is taxable in the destination state.\nSales tax: 8.25% on taxable goods and shipping; services are exempt.\nA store credit of $135.18 is applied to this invoice after tax. Note: credit memo CM-835 for $93.49 was already applied to INV-55431 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-88266  (replaces INV-55431, voided: wrong ship-to address)\nInvoice date: 21 April 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Northwind Cycles, account ACC-6575, a subsidiary of Orchid Lane Bakery (parent account ACC-6360).\nBilling contact: Dev Novak.\n\nItems (listed unit prices before any volume discount):\n  KX-210  Mounting bracket                             qty  30   $   95.84 each\n  SV-310  Remote configuration (service, tax-exempt)   qty  24   $  274.77 each\n  CB-018  Shielded cable 5 m                           qty   8   $  200.05 each\n  LB-077  Label roll                                   qty  24   $   28.18 each   BACKORDERED: ships and is invoiced separately later\n  KX-104  Trail sensor                                 qty  24   $   54.22 each   REMOVED at the customer's request: not billed\n  SV-220  Installation (service, tax-exempt)           qty   8   $  286.11 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $24.95. Shipping is taxable in the destination state.\nSales tax: 8.25% on taxable goods and shipping; services are exempt.\nA store credit of $135.18 is applied to this invoice after tax. Note: credit memo CM-835 for $93.49 was already applied to INV-55431 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "KX-210": {
+     "qty": 30,
+     "listed": 95.84,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 24,
+     "listed": 274.77,
+     "taxable": false
+    },
+    "CB-018": {
+     "qty": 8,
+     "listed": 200.05,
+     "taxable": true
+    },
+    "LB-077": {
+     "qty": 24,
+     "listed": 28.18,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 24,
+     "listed": 54.22,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 8,
+     "listed": 286.11,
+     "taxable": false
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 8.25,
+   "shipping": 24.95,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-88266",
+   "bill_to": {
+    "name": "Northwind Cycles",
+    "account": "ACC-6575"
+   },
+   "lines": [
+    {
+     "sku": "KX-210",
+     "qty": 30,
+     "unit_price": 88.17,
+     "line_total": 2645.1,
+     "taxable": true
+    },
+    {
+     "sku": "SV-310",
+     "qty": 24,
+     "unit_price": 252.79,
+     "line_total": 6066.96,
+     "taxable": false
+    },
+    {
+     "sku": "CB-018",
+     "qty": 8,
+     "unit_price": 200.05,
+     "line_total": 1600.4,
+     "taxable": true
+    },
+    {
+     "sku": "SV-220",
+     "qty": 8,
+     "unit_price": 286.11,
+     "line_total": 2288.88,
+     "taxable": false
+    }
+   ],
+   "subtotal": 12601.34,
+   "shipping": 24.95,
+   "tax": 352.31,
+   "credit": 135.18,
+   "total": 12843.42,
+   "due_date": "2027-06-20"
+  },
+  "distractors": {
+   "old_invoice": "INV-55431",
+   "parent_account": "ACC-6360",
+   "memo": 93.49
+  }
+ },
+ {
+  "id": "extract2-016",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-87300  (replaces INV-27795, voided: wrong ship-to address)\nInvoice date: 22 August 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Quillstone Media, account ACC-4214, a subsidiary of Ferrous Robotics (parent account ACC-3470).\nBilling contact: Farid Novak.\n\nItems (listed unit prices before any volume discount):\n  SV-310  Remote configuration (service, tax-exempt)   qty   2   $  287.54 each\n  PW-330  Battery pack                                 qty   2   $  281.35 each\n  TR-090  Operator training (service, tax-exempt)      qty   2   $  148.61 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty  30   $   96.49 each\n  KX-104  Trail sensor                                 qty   3   $  129.31 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $38.50. Shipping is not taxable in the destination state.\nSales tax: 8.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-241 for $147.56 was already applied to INV-27795 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-87300  (replaces INV-27795, voided: wrong ship-to address)\nInvoice date: 22 August 2027. Terms: Net 60 (2% discount if paid within 10 days, optional).\nBill to: Quillstone Media, account ACC-4214, a subsidiary of Ferrous Robotics (parent account ACC-3470).\nBilling contact: Farid Novak.\n\nItems (listed unit prices before any volume discount):\n  SV-310  Remote configuration (service, tax-exempt)   qty   2   $  287.54 each\n  PW-330  Battery pack                                 qty   2   $  281.35 each\n  TR-090  Operator training (service, tax-exempt)      qty   2   $  148.61 each   REMOVED at the customer's request: not billed\n  LB-077  Label roll                                   qty  30   $   96.49 each\n  KX-104  Trail sensor                                 qty   3   $  129.31 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 10 or more gets 5% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $38.50. Shipping is not taxable in the destination state.\nSales tax: 8.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-241 for $147.56 was already applied to INV-27795 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "SV-310": {
+     "qty": 2,
+     "listed": 287.54,
+     "taxable": false
+    },
+    "PW-330": {
+     "qty": 2,
+     "listed": 281.35,
+     "taxable": true
+    },
+    "TR-090": {
+     "qty": 2,
+     "listed": 148.61,
+     "taxable": false
+    },
+    "LB-077": {
+     "qty": 30,
+     "listed": 96.49,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 3,
+     "listed": 129.31,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    10,
+    5
+   ],
+   "tax_rate": 8.25,
+   "shipping": 38.5,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-87300",
+   "bill_to": {
+    "name": "Quillstone Media",
+    "account": "ACC-4214"
+   },
+   "lines": [
+    {
+     "sku": "SV-310",
+     "qty": 2,
+     "unit_price": 287.54,
+     "line_total": 575.08,
+     "taxable": false
+    },
+    {
+     "sku": "PW-330",
+     "qty": 2,
+     "unit_price": 281.35,
+     "line_total": 562.7,
+     "taxable": true
+    },
+    {
+     "sku": "LB-077",
+     "qty": 30,
+     "unit_price": 91.67,
+     "line_total": 2750.1,
+     "taxable": true
+    }
+   ],
+   "subtotal": 3887.88,
+   "shipping": 38.5,
+   "tax": 273.31,
+   "credit": 0.0,
+   "total": 4199.69,
+   "due_date": "2027-10-21"
+  },
+  "distractors": {
+   "old_invoice": "INV-27795",
+   "parent_account": "ACC-3470",
+   "memo": 147.56
+  }
+ },
+ {
+  "id": "extract2-017",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-76947  (replaces INV-82507, voided: wrong ship-to address)\nInvoice date: 22 April 2027. Terms: Net 30 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-4137, a subsidiary of Larkspur Dental Group (parent account ACC-8227).\nBilling contact: Farid Lindqvist.\n\nItems (listed unit prices before any volume discount):\n  SV-220  Installation (service, tax-exempt)           qty   4   $  105.59 each\n  PW-330  Battery pack                                 qty  12   $   30.91 each   BACKORDERED: ships and is invoiced separately later\n  KX-210  Mounting bracket                             qty   2   $  265.00 each   REMOVED at the customer's request: not billed\n  GW-500  Gateway unit                                 qty  24   $  192.95 each\n  SV-310  Remote configuration (service, tax-exempt)   qty   2   $  194.23 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $0.00. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-919 for $117.00 was already applied to INV-82507 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-76947  (replaces INV-82507, voided: wrong ship-to address)\nInvoice date: 22 April 2027. Terms: Net 30 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-4137, a subsidiary of Larkspur Dental Group (parent account ACC-8227).\nBilling contact: Farid Lindqvist.\n\nItems (listed unit prices before any volume discount):\n  SV-220  Installation (service, tax-exempt)           qty   4   $  105.59 each\n  PW-330  Battery pack                                 qty  12   $   30.91 each   BACKORDERED: ships and is invoiced separately later\n  KX-210  Mounting bracket                             qty   2   $  265.00 each   REMOVED at the customer's request: not billed\n  GW-500  Gateway unit                                 qty  24   $  192.95 each\n  SV-310  Remote configuration (service, tax-exempt)   qty   2   $  194.23 each\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $0.00. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-919 for $117.00 was already applied to INV-82507 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "SV-220": {
+     "qty": 4,
+     "listed": 105.59,
+     "taxable": false
+    },
+    "PW-330": {
+     "qty": 12,
+     "listed": 30.91,
+     "taxable": true
+    },
+    "KX-210": {
+     "qty": 2,
+     "listed": 265.0,
+     "taxable": true
+    },
+    "GW-500": {
+     "qty": 24,
+     "listed": 192.95,
+     "taxable": true
+    },
+    "SV-310": {
+     "qty": 2,
+     "listed": 194.23,
+     "taxable": false
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 6.25,
+   "shipping": 0.0,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-76947",
+   "bill_to": {
+    "name": "Orchid Lane Bakery",
+    "account": "ACC-4137"
+   },
+   "lines": [
+    {
+     "sku": "SV-220",
+     "qty": 4,
+     "unit_price": 105.59,
+     "line_total": 422.36,
+     "taxable": false
+    },
+    {
+     "sku": "GW-500",
+     "qty": 24,
+     "unit_price": 177.51,
+     "line_total": 4260.24,
+     "taxable": true
+    },
+    {
+     "sku": "SV-310",
+     "qty": 2,
+     "unit_price": 194.23,
+     "line_total": 388.46,
+     "taxable": false
+    }
+   ],
+   "subtotal": 5071.06,
+   "shipping": 0.0,
+   "tax": 266.27,
+   "credit": 0.0,
+   "total": 5337.33,
+   "due_date": "2027-05-22"
+  },
+  "distractors": {
+   "old_invoice": "INV-82507",
+   "parent_account": "ACC-8227",
+   "memo": 117.0
+  }
+ },
+ {
+  "id": "extract2-018",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-59038  (replaces INV-59224, voided: wrong ship-to address)\nInvoice date: 28 April 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-8469, a subsidiary of Summit Ridge Outfitters (parent account ACC-8953).\nBilling contact: Grace Okafor.\n\nItems (listed unit prices before any volume discount):\n  LB-077  Label roll                                   qty   1   $   64.10 each\n  GW-500  Gateway unit                                 qty  22   $  144.15 each   BACKORDERED: ships and is invoiced separately later\n  KX-104  Trail sensor                                 qty   1   $  262.19 each\n  SV-220  Installation (service, tax-exempt)           qty  22   $   10.23 each   REMOVED at the customer's request: not billed\n  SV-310  Remote configuration (service, tax-exempt)   qty   3   $  119.99 each\n\nVolume discount: any line with a quantity of 20 or more gets 10% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $38.50. Shipping is not taxable in the destination state.\nSales tax: 6.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-808 for $10.97 was already applied to INV-59224 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-59038  (replaces INV-59224, voided: wrong ship-to address)\nInvoice date: 28 April 2027. Terms: Net 15 (2% discount if paid within 10 days, optional).\nBill to: Orchid Lane Bakery, account ACC-8469, a subsidiary of Summit Ridge Outfitters (parent account ACC-8953).\nBilling contact: Grace Okafor.\n\nItems (listed unit prices before any volume discount):\n  LB-077  Label roll                                   qty   1   $   64.10 each\n  GW-500  Gateway unit                                 qty  22   $  144.15 each   BACKORDERED: ships and is invoiced separately later\n  KX-104  Trail sensor                                 qty   1   $  262.19 each\n  SV-220  Installation (service, tax-exempt)           qty  22   $   10.23 each   REMOVED at the customer's request: not billed\n  SV-310  Remote configuration (service, tax-exempt)   qty   3   $  119.99 each\n\nVolume discount: any line with a quantity of 20 or more gets 10% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $38.50. Shipping is not taxable in the destination state.\nSales tax: 6.25% on taxable goods; services are exempt.\nNo store credit applies to this invoice. Note: credit memo CM-808 for $10.97 was already applied to INV-59224 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "LB-077": {
+     "qty": 1,
+     "listed": 64.1,
+     "taxable": true
+    },
+    "GW-500": {
+     "qty": 22,
+     "listed": 144.15,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 1,
+     "listed": 262.19,
+     "taxable": true
+    },
+    "SV-220": {
+     "qty": 22,
+     "listed": 10.23,
+     "taxable": false
+    },
+    "SV-310": {
+     "qty": 3,
+     "listed": 119.99,
+     "taxable": false
+    }
+   },
+   "volume_rule": [
+    20,
+    10
+   ],
+   "tax_rate": 6.25,
+   "shipping": 38.5,
+   "shipping_taxable": false
+  },
+  "key": {
+   "invoice_id": "INV-59038",
+   "bill_to": {
+    "name": "Orchid Lane Bakery",
+    "account": "ACC-8469"
+   },
+   "lines": [
+    {
+     "sku": "LB-077",
+     "qty": 1,
+     "unit_price": 64.1,
+     "line_total": 64.1,
+     "taxable": true
+    },
+    {
+     "sku": "KX-104",
+     "qty": 1,
+     "unit_price": 262.19,
+     "line_total": 262.19,
+     "taxable": true
+    },
+    {
+     "sku": "SV-310",
+     "qty": 3,
+     "unit_price": 119.99,
+     "line_total": 359.97,
+     "taxable": false
+    }
+   ],
+   "subtotal": 686.26,
+   "shipping": 38.5,
+   "tax": 20.39,
+   "credit": 0.0,
+   "total": 745.15,
+   "due_date": "2027-05-13"
+  },
+  "distractors": {
+   "old_invoice": "INV-59224",
+   "parent_account": "ACC-8953",
+   "memo": 10.97
+  }
+ },
+ {
+  "id": "extract2-019",
+  "tier": 2,
+  "kind": "extract2",
+  "difficulty": "hard",
+  "prompt": "Document:\n<<<\nPURCHASE INVOICE INV-82447  (replaces INV-40484, voided: wrong ship-to address)\nInvoice date: 18 September 2027. Terms: Net 30 (2% discount if paid within 10 days, optional).\nBill to: Bluepeak Analytics, account ACC-8049, a subsidiary of Ferrous Robotics (parent account ACC-1852).\nBilling contact: Grace Tanaka.\n\nItems (listed unit prices before any volume discount):\n  SV-310  Remote configuration (service, tax-exempt)   qty  14   $  171.11 each\n  SV-220  Installation (service, tax-exempt)           qty   2   $   21.29 each\n  CB-018  Shielded cable 5 m                           qty   6   $  206.29 each   REMOVED at the customer's request: not billed\n  KX-210  Mounting bracket                             qty  12   $  283.41 each\n  LB-077  Label roll                                   qty  12   $  118.32 each\n  KX-104  Trail sensor                                 qty  14   $  310.81 each\n  PW-330  Battery pack                                 qty  12   $  267.89 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nA store credit of $73.36 is applied to this invoice after tax. Note: credit memo CM-319 for $53.11 was already applied to INV-40484 and does not carry over.\n>>>\n\nReturn only a JSON object (no prose, no code fence) with exactly these keys:\n- \"invoice_id\": string, the id of this invoice (INV-12345)\n- \"bill_to\": object {\"name\": string, \"account\": string}: the company billed and its account number\n- \"lines\": array of the line items billed on THIS invoice, in document order, each an object\n  {\"sku\": string, \"qty\": integer, \"unit_price\": number (after any volume discount, in USD),\n   \"line_total\": number (qty x unit_price, rounded to the cent), \"taxable\": boolean}\n- \"subtotal\": number, sum of the billed line totals\n- \"shipping\": number\n- \"tax\": number, sales tax on the taxable base, rounded to the cent (half a cent rounds up)\n- \"credit\": number, store credit applied to this invoice (0 if none)\n- \"total\": number, subtotal + shipping + tax - credit: the amount due by the due date (ignore any optional early-payment discount)\n- \"due_date\": string, YYYY-MM-DD\nAll money values in USD with at most two decimals.",
+  "document": "PURCHASE INVOICE INV-82447  (replaces INV-40484, voided: wrong ship-to address)\nInvoice date: 18 September 2027. Terms: Net 30 (2% discount if paid within 10 days, optional).\nBill to: Bluepeak Analytics, account ACC-8049, a subsidiary of Ferrous Robotics (parent account ACC-1852).\nBilling contact: Grace Tanaka.\n\nItems (listed unit prices before any volume discount):\n  SV-310  Remote configuration (service, tax-exempt)   qty  14   $  171.11 each\n  SV-220  Installation (service, tax-exempt)           qty   2   $   21.29 each\n  CB-018  Shielded cable 5 m                           qty   6   $  206.29 each   REMOVED at the customer's request: not billed\n  KX-210  Mounting bracket                             qty  12   $  283.41 each\n  LB-077  Label roll                                   qty  12   $  118.32 each\n  KX-104  Trail sensor                                 qty  14   $  310.81 each\n  PW-330  Battery pack                                 qty  12   $  267.89 each   BACKORDERED: ships and is invoiced separately later\n\nVolume discount: any line with a quantity of 12 or more gets 8% off its unit price (the discounted unit price is rounded to the cent).\nShipping: $15.00. Shipping is taxable in the destination state.\nSales tax: 6.25% on taxable goods and shipping; services are exempt.\nA store credit of $73.36 is applied to this invoice after tax. Note: credit memo CM-319 for $53.11 was already applied to INV-40484 and does not carry over.\n",
+  "facts": {
+   "table": {
+    "SV-310": {
+     "qty": 14,
+     "listed": 171.11,
+     "taxable": false
+    },
+    "SV-220": {
+     "qty": 2,
+     "listed": 21.29,
+     "taxable": false
+    },
+    "CB-018": {
+     "qty": 6,
+     "listed": 206.29,
+     "taxable": true
+    },
+    "KX-210": {
+     "qty": 12,
+     "listed": 283.41,
+     "taxable": true
+    },
+    "LB-077": {
+     "qty": 12,
+     "listed": 118.32,
+     "taxable": true
+    },
+    "KX-104": {
+     "qty": 14,
+     "listed": 310.81,
+     "taxable": true
+    },
+    "PW-330": {
+     "qty": 12,
+     "listed": 267.89,
+     "taxable": true
+    }
+   },
+   "volume_rule": [
+    12,
+    8
+   ],
+   "tax_rate": 6.25,
+   "shipping": 15.0,
+   "shipping_taxable": true
+  },
+  "key": {
+   "invoice_id": "INV-82447",
+   "bill_to": {
+    "name": "Bluepeak Analytics",
+    "account": "ACC-8049"
+   },
+   "lines": [
+    {
+     "sku": "SV-310",
+     "qty": 14,
+     "unit_price": 157.42,
+     "line_total": 2203.88,
+     "taxable": false
+    },
+    {
+     "sku": "SV-220",
+     "qty": 2,
+     "unit_price": 21.29,
+     "line_total": 42.58,
+     "taxable": false
+    },
+    {
+     "sku": "KX-210",
+     "qty": 12,
+     "unit_price": 260.74,
+     "line_total": 3128.88,
+     "taxable": true
+    },
+    {
+     "sku": "LB-077",
+     "qty": 12,
+     "unit_price": 108.85,
+     "line_total": 1306.2,
+     "taxable": true
+    },
+    {
+     "sku": "KX-104",
+     "qty": 14,
+     "unit_price": 285.95,
+     "line_total": 4003.3,
+     "taxable": true
+    }
+   ],
+   "subtotal": 10684.84,
+   "shipping": 15.0,
+   "tax": 528.34,
+   "credit": 73.36,
+   "total": 11154.82,
+   "due_date": "2027-10-18"
+  },
+  "distractors": {
+   "old_invoice": "INV-40484",
+   "parent_account": "ACC-1852",
+   "memo": 53.11
+  }
+ },
+ {
+  "id": "math2-000",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "Asha is paid $24.04 per hour. Hours worked over a two-week pay period: week 1: Mon 9.25h, Tue 12.25h, Wed 7.25h, Thu 11.25h, Fri 10.25h; week 2: Mon 10.5h, Tue 8h, Wed 8.25h, Thu 9.75h. Hours above 40 in a single week (Monday to Saturday) are overtime, paid at 1.5 times the hourly rate; overtime is worked out for each week separately. Gross pay is rounded to the cent. Withholding is 10% of the part of gross pay above $800 for the pay period, rounded to the cent (half a cent rounds up). Net pay is gross minus withholding.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"regular_hours\": number, total non-overtime hours in the period\n- \"overtime_hours\": number, total overtime hours in the period\n- \"gross_cents\": integer\n- \"withholding_cents\": integer\n- \"net_cents\": integer",
+  "facts": {
+   "template": "payroll",
+   "rate": 24.04,
+   "total_hours": 86.75,
+   "threshold": 800.0,
+   "pct": 10.0
+  },
+  "answer_field": "net_cents",
+  "key": {
+   "regular_hours": 76.5,
+   "overtime_hours": 10.25,
+   "gross_cents": 220868,
+   "withholding_cents": 14087,
+   "net_cents": 206781
+  }
+ },
+ {
+  "id": "math2-001",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "An electricity meter has five digits and rolls over from 99999 to 00000. Last month it read 99454; this month it reads 00505 (the meter turned at most once). Energy is billed in tiers: the first 500 kWh at 12.05 cents per kWh, the next 500 kWh at 15.6 cents, and every kWh above 1,000 at 17.25 cents. The energy charge is rounded to the cent. A fixed service charge of $9.50 is added. A 7.25% utility tax applies to the energy charge only (not the fixed charge), rounded to the cent (half a cent rounds up). Last year's bill for the same month was for 1134 kWh.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"kwh\": integer, energy used this month\n- \"energy_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount billed",
+  "facts": {
+   "template": "electric",
+   "tiers": [
+    12.05,
+    15.6,
+    17.25
+   ],
+   "fixed": 9.5,
+   "tax_pct": 7.25
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "kwh": 1051,
+   "energy_cents": 14705,
+   "tax_cents": 1066,
+   "total_cents": 16721
+  }
+ },
+ {
+  "id": "math2-002",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A van drives from the depot to a customer 289 miles away and back again by the same road. It uses 5.4 litres of fuel per 100 km. Fuel costs $3.663 per US gallon. Use 1 mile = 1.609344 km and 1 US gallon = 3.785411784 litres. Do not round until the end: the fuel cost is rounded once, to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"km\": number, total distance driven in km, to one decimal place\n- \"litres\": number, fuel used, to two decimal places\n- \"cost_cents\": integer, the fuel cost",
+  "facts": {
+   "template": "fuel",
+   "cons": 5.4,
+   "price": 3.663
+  },
+  "answer_field": "cost_cents",
+  "key": {
+   "km": 930.2,
+   "litres": 50.23,
+   "cost_cents": 4861
+  }
+ },
+ {
+  "id": "math2-003",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A loan of $13,890 has an annual interest rate of 7.25%. Each month, interest equal to the current balance times 7.25%/12 is added, rounded to the cent (half a cent rounds up); then the fixed monthly payment of $469.75 is subtracted. The first interest charge is at the end of month 1. What is the balance after the payment in month 9?\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"total_interest_cents\": integer, interest charged over the months\n- \"balance_cents\": integer, the balance after the month's payment",
+  "facts": {
+   "template": "loan",
+   "principal": 13890.0,
+   "payment": 469.75,
+   "months": 9
+  },
+  "answer_field": "balance_cents",
+  "key": {
+   "total_interest_cents": 67015,
+   "balance_cents": 1033240
+  }
+ },
+ {
+  "id": "math2-004",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A cart holds 2 pairs of socks at $4.99 each; 2 hiking poles at $23.39 each; 1 rain jackets at $69.51 each. Socks are 3-for-2: for every three pairs, one pair is free. After that, a 10% coupon applies to the merchandise (gift cards excluded) if the merchandise after the socks promotion comes to at least $75; the coupon is rounded to the cent. Sales tax of 7% applies to the merchandise after both discounts (gift cards are not taxed), rounded to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"subtotal_cents\": integer, everything in the cart at full price, gift card included\n- \"promo_cents\": integer, the socks discount\n- \"coupon_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount paid",
+  "facts": {
+   "template": "cart",
+   "gift": 0.0,
+   "min_order": 75.0,
+   "coupon_pct": 10.0,
+   "tax_pct": 7.0,
+   "full_price_cents": 12627
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "subtotal_cents": 12627,
+   "promo_cents": 0,
+   "coupon_cents": 1263,
+   "tax_cents": 795,
+   "total_cents": 12159
+  }
+ },
+ {
+  "id": "math2-005",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "Farid is paid $37.81 per hour. Hours worked over a two-week pay period: week 1: Mon 11.00h, Tue 9.50h, Wed 11.75h, Thu 7.25h, Fri 9.50h; week 2: Mon 10h, Tue 9h, Wed 9.75h, Thu 10h. Hours above 40 in a single week (Monday to Saturday) are overtime, paid at 1.5 times the hourly rate; overtime is worked out for each week separately. Gross pay is rounded to the cent. Withholding is 12% of the part of gross pay above $1000 for the pay period, rounded to the cent (half a cent rounds up). Net pay is gross minus withholding.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"regular_hours\": number, total non-overtime hours in the period\n- \"overtime_hours\": number, total overtime hours in the period\n- \"gross_cents\": integer\n- \"withholding_cents\": integer\n- \"net_cents\": integer",
+  "facts": {
+   "template": "payroll",
+   "rate": 37.81,
+   "total_hours": 87.75,
+   "threshold": 1000.0,
+   "pct": 12.0
+  },
+  "answer_field": "net_cents",
+  "key": {
+   "regular_hours": 78.75,
+   "overtime_hours": 9.0,
+   "gross_cents": 348797,
+   "withholding_cents": 29856,
+   "net_cents": 318941
+  }
+ },
+ {
+  "id": "math2-006",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "An electricity meter has five digits and rolls over from 99999 to 00000. Last month it read 99088; this month it reads 00407 (the meter turned at most once). Energy is billed in tiers: the first 500 kWh at 12.05 cents per kWh, the next 500 kWh at 15.6 cents, and every kWh above 1,000 at 18.9 cents. The energy charge is rounded to the cent. A fixed service charge of $12.00 is added. A 6% utility tax applies to the energy charge only (not the fixed charge), rounded to the cent (half a cent rounds up). Last year's bill for the same month was for 989 kWh.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"kwh\": integer, energy used this month\n- \"energy_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount billed",
+  "facts": {
+   "template": "electric",
+   "tiers": [
+    12.05,
+    15.6,
+    18.9
+   ],
+   "fixed": 12.0,
+   "tax_pct": 6.0
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "kwh": 1319,
+   "energy_cents": 19854,
+   "tax_cents": 1191,
+   "total_cents": 22245
+  }
+ },
+ {
+  "id": "math2-007",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A van drives from the depot to a customer 414.9 miles away and back again by the same road. It uses 6.7 litres of fuel per 100 km. Fuel costs $5.117 per US gallon. Use 1 mile = 1.609344 km and 1 US gallon = 3.785411784 litres. Do not round until the end: the fuel cost is rounded once, to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"km\": number, total distance driven in km, to one decimal place\n- \"litres\": number, fuel used, to two decimal places\n- \"cost_cents\": integer, the fuel cost",
+  "facts": {
+   "template": "fuel",
+   "cons": 6.7,
+   "price": 5.117
+  },
+  "answer_field": "cost_cents",
+  "key": {
+   "km": 1335.4,
+   "litres": 89.47,
+   "cost_cents": 12095
+  }
+ },
+ {
+  "id": "math2-008",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A loan of $28,620 has an annual interest rate of 6.9%. Each month, interest equal to the current balance times 6.9%/12 is added, rounded to the cent (half a cent rounds up); then the fixed monthly payment of $684.93 is subtracted. The first interest charge is at the end of month 1. What is the balance after the payment in month 8?\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"total_interest_cents\": integer, interest charged over the months\n- \"balance_cents\": integer, the balance after the month's payment",
+  "facts": {
+   "template": "loan",
+   "principal": 28620.0,
+   "payment": 684.93,
+   "months": 8
+  },
+  "answer_field": "balance_cents",
+  "key": {
+   "total_interest_cents": 123177,
+   "balance_cents": 2437233
+  }
+ },
+ {
+  "id": "math2-009",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A cart holds 5 pairs of socks at $4.99 each; 1 rain jackets at $15.94 each; 2 a water filter at $72.46 each. Socks are 3-for-2: for every three pairs, one pair is free. After that, a 10% coupon applies to the merchandise (gift cards excluded) if the merchandise after the socks promotion comes to at least $75; the coupon is rounded to the cent. Sales tax of 7% applies to the merchandise after both discounts (gift cards are not taxed), rounded to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"subtotal_cents\": integer, everything in the cart at full price, gift card included\n- \"promo_cents\": integer, the socks discount\n- \"coupon_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount paid",
+  "facts": {
+   "template": "cart",
+   "gift": 0.0,
+   "min_order": 75.0,
+   "coupon_pct": 10.0,
+   "tax_pct": 7.0,
+   "full_price_cents": 18581
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "subtotal_cents": 18581,
+   "promo_cents": 499,
+   "coupon_cents": 1808,
+   "tax_cents": 1139,
+   "total_cents": 17413
+  }
+ },
+ {
+  "id": "math2-010",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "Ben is paid $22.64 per hour. Hours worked over a two-week pay period: week 1: Mon 7.25h, Tue 10.25h, Wed 11.00h, Thu 7.25h, Fri 9.50h; week 2: Mon 8.25h, Tue 11h, Wed 9.75h, Thu 7.5h. Hours above 40 in a single week (Monday to Saturday) are overtime, paid at 1.5 times the hourly rate; overtime is worked out for each week separately. Gross pay is rounded to the cent. Withholding is 10% of the part of gross pay above $800 for the pay period, rounded to the cent (half a cent rounds up). Net pay is gross minus withholding.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"regular_hours\": number, total non-overtime hours in the period\n- \"overtime_hours\": number, total overtime hours in the period\n- \"gross_cents\": integer\n- \"withholding_cents\": integer\n- \"net_cents\": integer",
+  "facts": {
+   "template": "payroll",
+   "rate": 22.64,
+   "total_hours": 81.75,
+   "threshold": 800.0,
+   "pct": 10.0
+  },
+  "answer_field": "net_cents",
+  "key": {
+   "regular_hours": 76.5,
+   "overtime_hours": 5.25,
+   "gross_cents": 191025,
+   "withholding_cents": 11103,
+   "net_cents": 179922
+  }
+ },
+ {
+  "id": "math2-011",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "An electricity meter has five digits and rolls over from 99999 to 00000. Last month it read 99364; this month it reads 01176 (the meter turned at most once). Energy is billed in tiers: the first 500 kWh at 12.05 cents per kWh, the next 500 kWh at 15.6 cents, and every kWh above 1,000 at 18.9 cents. The energy charge is rounded to the cent. A fixed service charge of $12.00 is added. A 5% utility tax applies to the energy charge only (not the fixed charge), rounded to the cent (half a cent rounds up). Last year's bill for the same month was for 1141 kWh.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"kwh\": integer, energy used this month\n- \"energy_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount billed",
+  "facts": {
+   "template": "electric",
+   "tiers": [
+    12.05,
+    15.6,
+    18.9
+   ],
+   "fixed": 12.0,
+   "tax_pct": 5.0
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "kwh": 1812,
+   "energy_cents": 29172,
+   "tax_cents": 1459,
+   "total_cents": 31831
+  }
+ },
+ {
+  "id": "math2-012",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A van drives from the depot to a customer 114.4 miles away and back again by the same road. It uses 5.2 litres of fuel per 100 km. Fuel costs $4.385 per US gallon. Use 1 mile = 1.609344 km and 1 US gallon = 3.785411784 litres. Do not round until the end: the fuel cost is rounded once, to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"km\": number, total distance driven in km, to one decimal place\n- \"litres\": number, fuel used, to two decimal places\n- \"cost_cents\": integer, the fuel cost",
+  "facts": {
+   "template": "fuel",
+   "cons": 5.2,
+   "price": 4.385
+  },
+  "answer_field": "cost_cents",
+  "key": {
+   "km": 368.2,
+   "litres": 19.15,
+   "cost_cents": 2218
+  }
+ },
+ {
+  "id": "math2-013",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A loan of $5,480 has an annual interest rate of 11.5%. Each month, interest equal to the current balance times 11.5%/12 is added, rounded to the cent (half a cent rounds up); then the fixed monthly payment of $235.18 is subtracted. The first interest charge is at the end of month 1. What is the balance after the payment in month 5?\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"total_interest_cents\": integer, interest charged over the months\n- \"balance_cents\": integer, the balance after the month's payment",
+  "facts": {
+   "template": "loan",
+   "principal": 5480.0,
+   "payment": 235.18,
+   "months": 5
+  },
+  "answer_field": "balance_cents",
+  "key": {
+   "total_interest_cents": 24491,
+   "balance_cents": 454901
+  }
+ },
+ {
+  "id": "math2-014",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A cart holds 4 pairs of socks at $6.5 each; 1 a water filter at $24.62 each; 3 rain jackets at $89.87 each. Socks are 3-for-2: for every three pairs, one pair is free. After that, a 15% coupon applies to the merchandise (gift cards excluded) if the merchandise after the socks promotion comes to at least $150; the coupon is rounded to the cent. Sales tax of 6% applies to the merchandise after both discounts (gift cards are not taxed), rounded to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"subtotal_cents\": integer, everything in the cart at full price, gift card included\n- \"promo_cents\": integer, the socks discount\n- \"coupon_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount paid",
+  "facts": {
+   "template": "cart",
+   "gift": 0.0,
+   "min_order": 150.0,
+   "coupon_pct": 15.0,
+   "tax_pct": 6.0,
+   "full_price_cents": 32023
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "subtotal_cents": 32023,
+   "promo_cents": 650,
+   "coupon_cents": 4706,
+   "tax_cents": 1600,
+   "total_cents": 28267
+  }
+ },
+ {
+  "id": "math2-015",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "Ben is paid $32.92 per hour. Hours worked over a two-week pay period: week 1: Mon 9.50h, Tue 11.75h, Wed 9.75h, Thu 8.75h, Fri 9.75h, Sat 11.00h; week 2: Mon 8.5h, Tue 7.5h, Wed 8.5h, Thu 8.5h. Hours above 40 in a single week (Monday to Saturday) are overtime, paid at 1.5 times the hourly rate; overtime is worked out for each week separately. Gross pay is rounded to the cent. Withholding is 15% of the part of gross pay above $1000 for the pay period, rounded to the cent (half a cent rounds up). Net pay is gross minus withholding.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"regular_hours\": number, total non-overtime hours in the period\n- \"overtime_hours\": number, total overtime hours in the period\n- \"gross_cents\": integer\n- \"withholding_cents\": integer\n- \"net_cents\": integer",
+  "facts": {
+   "template": "payroll",
+   "rate": 32.92,
+   "total_hours": 93.5,
+   "threshold": 1000.0,
+   "pct": 15.0
+  },
+  "answer_field": "net_cents",
+  "key": {
+   "regular_hours": 73.0,
+   "overtime_hours": 20.5,
+   "gross_cents": 341545,
+   "withholding_cents": 36232,
+   "net_cents": 305313
+  }
+ },
+ {
+  "id": "math2-016",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "An electricity meter has five digits and rolls over from 99999 to 00000. Last month it read 13847; this month it reads 14259 (the meter turned at most once). Energy is billed in tiers: the first 500 kWh at 10.8 cents per kWh, the next 500 kWh at 14.15 cents, and every kWh above 1,000 at 17.25 cents. The energy charge is rounded to the cent. A fixed service charge of $14.75 is added. A 6% utility tax applies to the energy charge only (not the fixed charge), rounded to the cent (half a cent rounds up). Last year's bill for the same month was for 1233 kWh.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"kwh\": integer, energy used this month\n- \"energy_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount billed",
+  "facts": {
+   "template": "electric",
+   "tiers": [
+    10.8,
+    14.15,
+    17.25
+   ],
+   "fixed": 14.75,
+   "tax_pct": 6.0
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "kwh": 412,
+   "energy_cents": 4450,
+   "tax_cents": 267,
+   "total_cents": 6192
+  }
+ },
+ {
+  "id": "math2-017",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A van drives from the depot to a customer 170.3 miles away and back again by the same road. It uses 7 litres of fuel per 100 km. Fuel costs $3.383 per US gallon. Use 1 mile = 1.609344 km and 1 US gallon = 3.785411784 litres. Do not round until the end: the fuel cost is rounded once, to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"km\": number, total distance driven in km, to one decimal place\n- \"litres\": number, fuel used, to two decimal places\n- \"cost_cents\": integer, the fuel cost",
+  "facts": {
+   "template": "fuel",
+   "cons": 7.0,
+   "price": 3.383
+  },
+  "answer_field": "cost_cents",
+  "key": {
+   "km": 548.1,
+   "litres": 38.37,
+   "cost_cents": 3429
+  }
+ },
+ {
+  "id": "math2-018",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A loan of $29,240 has an annual interest rate of 7.25%. Each month, interest equal to the current balance times 7.25%/12 is added, rounded to the cent (half a cent rounds up); then the fixed monthly payment of $889.83 is subtracted. The first interest charge is at the end of month 1. What is the balance after the payment in month 9?\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"total_interest_cents\": integer, interest charged over the months\n- \"balance_cents\": integer, the balance after the month's payment",
+  "facts": {
+   "template": "loan",
+   "principal": 29240.0,
+   "payment": 889.83,
+   "months": 9
+  },
+  "answer_field": "balance_cents",
+  "key": {
+   "total_interest_cents": 143259,
+   "balance_cents": 2266412
+  }
+ },
+ {
+  "id": "math2-019",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A cart holds 2 pairs of socks at $8.99 each; 2 hiking poles at $33.41 each; 2 a water filter at $46.69 each. Socks are 3-for-2: for every three pairs, one pair is free. After that, a 10% coupon applies to the merchandise (gift cards excluded) if the merchandise after the socks promotion comes to at least $100; the coupon is rounded to the cent. Sales tax of 7% applies to the merchandise after both discounts (gift cards are not taxed), rounded to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"subtotal_cents\": integer, everything in the cart at full price, gift card included\n- \"promo_cents\": integer, the socks discount\n- \"coupon_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount paid",
+  "facts": {
+   "template": "cart",
+   "gift": 0.0,
+   "min_order": 100.0,
+   "coupon_pct": 10.0,
+   "tax_pct": 7.0,
+   "full_price_cents": 17818
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "subtotal_cents": 17818,
+   "promo_cents": 0,
+   "coupon_cents": 1782,
+   "tax_cents": 1123,
+   "total_cents": 17159
+  }
+ },
+ {
+  "id": "math2-020",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "Kofi is paid $39.31 per hour. Hours worked over a two-week pay period: week 1: Mon 9.25h, Tue 8.75h, Wed 9.50h, Thu 9.75h, Fri 7.25h; week 2: Mon 8.5h, Tue 7.5h, Wed 8h, Thu 7.5h. Hours above 40 in a single week (Monday to Saturday) are overtime, paid at 1.5 times the hourly rate; overtime is worked out for each week separately. Gross pay is rounded to the cent. Withholding is 15% of the part of gross pay above $800 for the pay period, rounded to the cent (half a cent rounds up). Net pay is gross minus withholding.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"regular_hours\": number, total non-overtime hours in the period\n- \"overtime_hours\": number, total overtime hours in the period\n- \"gross_cents\": integer\n- \"withholding_cents\": integer\n- \"net_cents\": integer",
+  "facts": {
+   "template": "payroll",
+   "rate": 39.31,
+   "total_hours": 76.0,
+   "threshold": 800.0,
+   "pct": 15.0
+  },
+  "answer_field": "net_cents",
+  "key": {
+   "regular_hours": 71.5,
+   "overtime_hours": 4.5,
+   "gross_cents": 307601,
+   "withholding_cents": 34140,
+   "net_cents": 273461
+  }
+ },
+ {
+  "id": "math2-021",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "An electricity meter has five digits and rolls over from 99999 to 00000. Last month it read 38185; this month it reads 39166 (the meter turned at most once). Energy is billed in tiers: the first 500 kWh at 10.8 cents per kWh, the next 500 kWh at 13.4 cents, and every kWh above 1,000 at 17.25 cents. The energy charge is rounded to the cent. A fixed service charge of $12.00 is added. A 6% utility tax applies to the energy charge only (not the fixed charge), rounded to the cent (half a cent rounds up). Last year's bill for the same month was for 637 kWh.\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"kwh\": integer, energy used this month\n- \"energy_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount billed",
+  "facts": {
+   "template": "electric",
+   "tiers": [
+    10.8,
+    13.4,
+    17.25
+   ],
+   "fixed": 12.0,
+   "tax_pct": 6.0
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "kwh": 981,
+   "energy_cents": 11845,
+   "tax_cents": 711,
+   "total_cents": 13756
+  }
+ },
+ {
+  "id": "math2-022",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A van drives from the depot to a customer 276.1 miles away and back again by the same road. It uses 11.2 litres of fuel per 100 km. Fuel costs $3.382 per US gallon. Use 1 mile = 1.609344 km and 1 US gallon = 3.785411784 litres. Do not round until the end: the fuel cost is rounded once, to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"km\": number, total distance driven in km, to one decimal place\n- \"litres\": number, fuel used, to two decimal places\n- \"cost_cents\": integer, the fuel cost",
+  "facts": {
+   "template": "fuel",
+   "cons": 11.2,
+   "price": 3.382
+  },
+  "answer_field": "cost_cents",
+  "key": {
+   "km": 888.7,
+   "litres": 99.53,
+   "cost_cents": 8892
+  }
+ },
+ {
+  "id": "math2-023",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A loan of $27,830 has an annual interest rate of 7.25%. Each month, interest equal to the current balance times 7.25%/12 is added, rounded to the cent (half a cent rounds up); then the fixed monthly payment of $647.97 is subtracted. The first interest charge is at the end of month 1. What is the balance after the payment in month 8?\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"total_interest_cents\": integer, interest charged over the months\n- \"balance_cents\": integer, the balance after the month's payment",
+  "facts": {
+   "template": "loan",
+   "principal": 27830.0,
+   "payment": 647.97,
+   "months": 8
+  },
+  "answer_field": "balance_cents",
+  "key": {
+   "total_interest_cents": 126296,
+   "balance_cents": 2390920
+  }
+ },
+ {
+  "id": "math2-024",
+  "tier": 2,
+  "kind": "math2",
+  "difficulty": "hard",
+  "prompt": "A cart holds 8 pairs of socks at $8.99 each; 2 a water filter at $46.43 each; 2 hiking poles at $21.8 each and a $25 gift card. Socks are 3-for-2: for every three pairs, one pair is free. After that, a 15% coupon applies to the merchandise (gift cards excluded) if the merchandise after the socks promotion comes to at least $150; the coupon is rounded to the cent. Sales tax of 6% applies to the merchandise after both discounts (gift cards are not taxed), rounded to the cent (half a cent rounds up).\n\nReply with only a JSON object (no prose, no code fence) with exactly these keys:\n- \"subtotal_cents\": integer, everything in the cart at full price, gift card included\n- \"promo_cents\": integer, the socks discount\n- \"coupon_cents\": integer\n- \"tax_cents\": integer\n- \"total_cents\": integer, the amount paid",
+  "facts": {
+   "template": "cart",
+   "gift": 25.0,
+   "min_order": 150.0,
+   "coupon_pct": 15.0,
+   "tax_pct": 6.0,
+   "full_price_cents": 23338
+  },
+  "answer_field": "total_cents",
+  "key": {
+   "subtotal_cents": 23338,
+   "promo_cents": 1798,
+   "coupon_cents": 2856,
+   "tax_cents": 971,
+   "total_cents": 19655
+  }
+ },
+ {
+  "id": "code2-000",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "semver",
+  "fn": "semver_compare",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def semver_compare(a: str, b: str) -> int\n\nCompare two valid Semantic Versioning 2.0.0 strings; return -1 if a < b, 0 if equal, 1 if a > b. MAJOR.MINOR.PATCH compare numerically. A version with a pre-release (after '-') is lower than the same version without one. Pre-release identifiers (dot-separated) compare left to right: two numeric identifiers numerically, two alphanumeric ones in ASCII order, and a numeric identifier is lower than an alphanumeric one; if all shared identifiers are equal, the shorter list is lower. Build metadata (after '+') is ignored.\n\nExamples:\n    semver_compare('2.5.0-alpha', '0.9.1-alpha') == 1\n    semver_compare('0.6.3-alpha+001', '0.6.3') == -1\n    semver_compare('2.8.0', '1.0.2-beta.2') == 1\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "2.5.0-alpha",
+     "0.9.1-alpha"
+    ],
+    1
+   ],
+   [
+    [
+     "0.6.3-alpha+001",
+     "0.6.3"
+    ],
+    -1
+   ],
+   [
+    [
+     "2.8.0",
+     "1.0.2-beta.2"
+    ],
+    1
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "1.0.0",
+     "1.0.0+x"
+    ],
+    0
+   ],
+   [
+    [
+     "1.0.0-alpha",
+     "1.0.0"
+    ],
+    -1
+   ],
+   [
+    [
+     "1.0.0-alpha.1",
+     "1.0.0-alpha.beta"
+    ],
+    -1
+   ],
+   [
+    [
+     "1.0.0-2",
+     "1.0.0-11"
+    ],
+    -1
+   ],
+   [
+    [
+     "1.0.0-rc.1",
+     "1.0.0-rc.1.1"
+    ],
+    -1
+   ],
+   [
+    [
+     "1.10.0",
+     "1.9.9"
+    ],
+    1
+   ],
+   [
+    [
+     "2.5.0-alpha",
+     "0.9.1-alpha"
+    ],
+    1
+   ],
+   [
+    [
+     "0.6.3-alpha+001",
+     "0.6.3"
+    ],
+    -1
+   ],
+   [
+    [
+     "2.8.0",
+     "1.0.2-beta.2"
+    ],
+    1
+   ],
+   [
+    [
+     "1.2.2-alpha.beta",
+     "1.2.2-alpha"
+    ],
+    1
+   ],
+   [
+    [
+     "2.9.2-1+001",
+     "2.0.2-2"
+    ],
+    1
+   ],
+   [
+    [
+     "2.10.0-beta.2",
+     "0.3.1-alpha+build.5"
+    ],
+    1
+   ],
+   [
+    [
+     "1.6.1-alpha.1+001",
+     "1.6.1-beta.2"
+    ],
+    -1
+   ],
+   [
+    [
+     "2.6.1+build.5",
+     "0.3.3-1+build.5"
+    ],
+    1
+   ],
+   [
+    [
+     "0.3.3+001",
+     "0.3.3+x"
+    ],
+    0
+   ],
+   [
+    [
+     "1.4.0-beta.11+build.5",
+     "1.4.0"
+    ],
+    -1
+   ],
+   [
+    [
+     "1.8.0-beta+build.5",
+     "2.4.1-alpha.1"
+    ],
+    -1
+   ],
+   [
+    [
+     "2.10.1-beta.2+001",
+     "1.9.2-beta.11+001"
+    ],
+    1
+   ],
+   [
+    [
+     "2.7.3-2",
+     "0.3.3"
+    ],
+    1
+   ],
+   [
+    [
+     "2.4.0-beta+build.5",
+     "1.9.0-beta"
+    ],
+    1
+   ],
+   [
+    [
+     "0.0.0-beta",
+     "0.0.0-rc.1"
+    ],
+    -1
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-001",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "csv-line",
+  "fn": "parse_csv_line",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def parse_csv_line(line: str) -> list[str]\n\nSplit one CSV line into fields. Fields are separated by commas. A field that starts with a double quote is quoted: it runs to the matching closing quote, commas inside it are literal, and two double quotes in a row inside it stand for one literal quote. After a closing quote the next character must be a comma or the end of the line, otherwise raise ValueError; a quoted field that is never closed also raises ValueError. Unquoted fields are taken verbatim (no trimming; a quote in the middle of an unquoted field is literal). An empty line is one empty field.\n\nExamples:\n    parse_csv_line('a,\"x,y\"') == ['a', 'x,y']\n    parse_csv_line('\"\",\"b c\", sp ') == ['', 'b c', ' sp ']\n    parse_csv_line('b c, sp , sp ') == ['b c', ' sp ', ' sp ']\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "a,\"x,y\""
+    ],
+    [
+     "a",
+     "x,y"
+    ]
+   ],
+   [
+    [
+     "\"\",\"b c\", sp "
+    ],
+    [
+     "",
+     "b c",
+     " sp "
+    ]
+   ],
+   [
+    [
+     "b c, sp , sp "
+    ],
+    [
+     "b c",
+     " sp ",
+     " sp "
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     ""
+    ],
+    [
+     ""
+    ]
+   ],
+   [
+    [
+     ","
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   [
+    [
+     "\"a,b\",c"
+    ],
+    [
+     "a,b",
+     "c"
+    ]
+   ],
+   [
+    [
+     "\"a\"\"b\""
+    ],
+    [
+     "a\"b"
+    ]
+   ],
+   [
+    [
+     "\"x\"y"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "\"open"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "a\"b,c"
+    ],
+    [
+     "a\"b",
+     "c"
+    ]
+   ],
+   [
+    [
+     "\" a \","
+    ],
+    [
+     " a ",
+     ""
+    ]
+   ],
+   [
+    [
+     "a,\"x,y\""
+    ],
+    [
+     "a",
+     "x,y"
+    ]
+   ],
+   [
+    [
+     "\"\",\"b c\", sp "
+    ],
+    [
+     "",
+     "b c",
+     " sp "
+    ]
+   ],
+   [
+    [
+     "b c, sp , sp "
+    ],
+    [
+     "b c",
+     " sp ",
+     " sp "
+    ]
+   ],
+   [
+    [
+     "\"x,y\""
+    ],
+    [
+     "x,y"
+    ]
+   ],
+   [
+    [
+     "\" sp \","
+    ],
+    [
+     " sp ",
+     ""
+    ]
+   ],
+   [
+    [
+     ",\"x,y\""
+    ],
+    [
+     "",
+     "x,y"
+    ]
+   ],
+   [
+    [
+     "\"ab\"c, sp , sp ,,"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "\"ab\"c,\"\",b c,b c"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     ",\"b c\",\"say \"\"hi\"\"\","
+    ],
+    [
+     "",
+     "b c",
+     "say \"hi\"",
+     ""
+    ]
+   ],
+   [
+    [
+     "\"say \"\"hi\"\"\",b c,\"x,y"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "1.5,\"say \"\"hi\"\"\",\"x,y"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "\"say \"\"hi\"\"\",b c,\"x,y\",\"b c\",\"1.5"
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     "1.5,\"x,y\""
+    ],
+    [
+     "1.5",
+     "x,y"
+    ]
+   ],
+   [
+    [
+     "1.5,,1.5,\"say \"\"hi\"\"\""
+    ],
+    [
+     "1.5",
+     "",
+     "1.5",
+     "say \"hi\""
+    ]
+   ],
+   [
+    [
+     "a,,\"1.5\""
+    ],
+    [
+     "a",
+     "",
+     "1.5"
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-002",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "glob",
+  "fn": "glob_match",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def glob_match(pattern: str, s: str) -> bool\n\nReturn True if the whole string s matches the glob pattern. '*' matches any run of characters (including none), '?' matches exactly one character, and '[...]' matches one character from a set: the set may contain single characters and ranges like 'a-c', and a leading '!' negates it. A '[' with no closing ']' later in the pattern is a literal '['. Every other character matches itself. Sets in the tests are never empty.\n\nExamples:\n    glob_match('cc', 'aca') == False\n    glob_match('[a-b]c[ab]c?', 'c[b') == False\n    glob_match('b*', 'ba') == True\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "cc",
+     "aca"
+    ],
+    false
+   ],
+   [
+    [
+     "[a-b]c[ab]c?",
+     "c[b"
+    ],
+    false
+   ],
+   [
+    [
+     "b*",
+     "ba"
+    ],
+    true
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "*",
+     ""
+    ],
+    true
+   ],
+   [
+    [
+     "a*",
+     "a"
+    ],
+    true
+   ],
+   [
+    [
+     "[!a]",
+     "a"
+    ],
+    false
+   ],
+   [
+    [
+     "[a-c]?",
+     "bz"
+    ],
+    true
+   ],
+   [
+    [
+     "a[",
+     "a["
+    ],
+    true
+   ],
+   [
+    [
+     "[",
+     "["
+    ],
+    true
+   ],
+   [
+    [
+     "*a*b",
+     "xaxb"
+    ],
+    true
+   ],
+   [
+    [
+     "cc",
+     "aca"
+    ],
+    false
+   ],
+   [
+    [
+     "[a-b]c[ab]c?",
+     "c[b"
+    ],
+    false
+   ],
+   [
+    [
+     "b*",
+     "ba"
+    ],
+    true
+   ],
+   [
+    [
+     "a?",
+     "ac"
+    ],
+    true
+   ],
+   [
+    [
+     "*abb[ab]",
+     "abba"
+    ],
+    true
+   ],
+   [
+    [
+     "c[!a]bb[a-b]",
+     "b"
+    ],
+    false
+   ],
+   [
+    [
+     "[a-b]a[[!a]",
+     "ba[c"
+    ],
+    false
+   ],
+   [
+    [
+     "?ca*",
+     "acaab"
+    ],
+    true
+   ],
+   [
+    [
+     "*b[a-b]",
+     "a"
+    ],
+    false
+   ],
+   [
+    [
+     "[ab]c[ab][ab][a-b]",
+     "acaab"
+    ],
+    true
+   ],
+   [
+    [
+     "?b[ab]a[a-b]",
+     "cbaab"
+    ],
+    true
+   ],
+   [
+    [
+     "bc[",
+     "b"
+    ],
+    false
+   ],
+   [
+    [
+     "[!a]",
+     "ac"
+    ],
+    false
+   ],
+   [
+    [
+     "*[ab]",
+     "aba"
+    ],
+    true
+   ],
+   [
+    [
+     "c",
+     "c"
+    ],
+    true
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-003",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "expr",
+  "fn": "eval_expr",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def eval_expr(s: str) -> int\n\nEvaluate an integer arithmetic expression with non-negative integer literals, the binary operators + - * /, unary minus and plus (which may repeat, as in '- -3'), parentheses and arbitrary spaces. * and / bind tighter than + and -; operators of equal precedence group left to right; unary operators bind tighter than any binary one. / is integer division that truncates toward zero (so -7/2 is -3). The tests never divide by zero. Do not use eval.\n\nExamples:\n    eval_expr('-20') == -20\n    eval_expr('23+ -20+21') == 24\n    eval_expr('29*-((-1*24-30)/- 7+28*23)-27-3/(12)') == -18906\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "-20"
+    ],
+    -20
+   ],
+   [
+    [
+     "23+ -20+21"
+    ],
+    24
+   ],
+   [
+    [
+     "29*-((-1*24-30)/- 7+28*23)-27-3/(12)"
+    ],
+    -18906
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "-7/2"
+    ],
+    -3
+   ],
+   [
+    [
+     "2*-3"
+    ],
+    -6
+   ],
+   [
+    [
+     "- -4"
+    ],
+    4
+   ],
+   [
+    [
+     "1-2-3"
+    ],
+    -4
+   ],
+   [
+    [
+     "(1+2)*3"
+    ],
+    9
+   ],
+   [
+    [
+     "8/3/2"
+    ],
+    1
+   ],
+   [
+    [
+     "-(2+3)*2"
+    ],
+    -10
+   ],
+   [
+    [
+     "-20"
+    ],
+    -20
+   ],
+   [
+    [
+     "23+ -20+21"
+    ],
+    24
+   ],
+   [
+    [
+     "29*-((-1*24-30)/- 7+28*23)-27-3/(12)"
+    ],
+    -18906
+   ],
+   [
+    [
+     "- 15*- (-13+(22*- 25))- - (-2/(-24*18- - 23/8-9*15)+29/-15)"
+    ],
+    -8446
+   ],
+   [
+    [
+     "(-(24*30+21*25)- - (-11))"
+    ],
+    -1256
+   ],
+   [
+    [
+     "-((23)*27-(- 25)/24)+ - 30"
+    ],
+    -652
+   ],
+   [
+    [
+     "5"
+    ],
+    5
+   ],
+   [
+    [
+     "10*- (- (-14*-7-16/22))"
+    ],
+    980
+   ],
+   [
+    [
+     "(- 27+ -22)+ -21*-15+ - 9"
+    ],
+    257
+   ],
+   [
+    [
+     "(- 13/- 27+23*14)+ - (-7+23/23)+19"
+    ],
+    347
+   ],
+   [
+    [
+     "-9+ -((12/-19+ - 26*21)-(13*-2- - 8))*-26+(- 10/-(6-14*- 28))/7"
+    ],
+    -13737
+   ],
+   [
+    [
+     "-10+ - 7*- 22"
+    ],
+    144
+   ],
+   [
+    [
+     "- 17-11-7"
+    ],
+    -35
+   ],
+   [
+    [
+     "- (- 4/- 17)-15/22- -4*9"
+    ],
+    36
+   ],
+   [
+    [
+     "(11/(- 11)+ -29*- 17)+21"
+    ],
+    513
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-004",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "normpath",
+  "fn": "normalize_path",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def normalize_path(p: str) -> str\n\nNormalize a POSIX path without touching the filesystem. Collapse repeated slashes, drop '.' components, and let '..' remove the previous component. In an absolute path (one that starts with '/', however many) a '..' at the root is dropped and the result starts with exactly one '/'. In a relative path, '..' components that cannot be resolved are kept at the front. No trailing slash except for the root '/'. An empty result for a relative path is '.'.\n\nExamples:\n    normalize_path('././..') == '..'\n    normalize_path('b/a//b//b/.') == 'b/a/b/b'\n    normalize_path('/c/../') == '/'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "././.."
+    ],
+    ".."
+   ],
+   [
+    [
+     "b/a//b//b/."
+    ],
+    "b/a/b/b"
+   ],
+   [
+    [
+     "/c/../"
+    ],
+    "/"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     ""
+    ],
+    "."
+   ],
+   [
+    [
+     "/"
+    ],
+    "/"
+   ],
+   [
+    [
+     "//a//b/"
+    ],
+    "/a/b"
+   ],
+   [
+    [
+     "/../a"
+    ],
+    "/a"
+   ],
+   [
+    [
+     "../../a/.."
+    ],
+    "../.."
+   ],
+   [
+    [
+     "a/../.."
+    ],
+    ".."
+   ],
+   [
+    [
+     "./."
+    ],
+    "."
+   ],
+   [
+    [
+     "././.."
+    ],
+    ".."
+   ],
+   [
+    [
+     "b/a//b//b/."
+    ],
+    "b/a/b/b"
+   ],
+   [
+    [
+     "/c/../"
+    ],
+    "/"
+   ],
+   [
+    [
+     "//a"
+    ],
+    "/a"
+   ],
+   [
+    [
+     "///./b/b//b/"
+    ],
+    "/b/b/b"
+   ],
+   [
+    [
+     "//b/./.."
+    ],
+    "/"
+   ],
+   [
+    [
+     "/b/b/c//b/.."
+    ],
+    "/b/b/c"
+   ],
+   [
+    [
+     "/b/./"
+    ],
+    "/b"
+   ],
+   [
+    [
+     "//."
+    ],
+    "/"
+   ],
+   [
+    [
+     "a/c/b"
+    ],
+    "a/c/b"
+   ],
+   [
+    [
+     "///b/a/b/c"
+    ],
+    "/b/a/b/c"
+   ],
+   [
+    [
+     "/a//.././b"
+    ],
+    "/b"
+   ],
+   [
+    [
+     "/b/a/././c"
+    ],
+    "/b/a/c"
+   ],
+   [
+    [
+     "//"
+    ],
+    "/"
+   ],
+   [
+    [
+     "../a"
+    ],
+    "../a"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-005",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "business-days",
+  "fn": "business_days",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def business_days(start: str, end: str, holidays: list[str]) -> int\n\nDates are ISO strings (YYYY-MM-DD). Count the dates d with start <= d < end that are Monday to Friday and not in holidays (holidays may repeat or fall on weekends). If end is before start, return the negative of business_days(end, start, holidays).\n\nExamples:\n    business_days('2027-06-12', '2027-05-30', ['2027-06-26', '2027-06-08', '2027-06-13', '2027-06-11']) == -8\n    business_days('2027-05-20', '2027-06-19', ['2027-06-12', '2027-05-27', '2027-05-22', '2027-05-16']) == 21\n    business_days('2027-07-03', '2027-07-18', ['2027-07-25', '2027-07-07', '2027-06-29']) == 9\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "2027-06-12",
+     "2027-05-30",
+     [
+      "2027-06-26",
+      "2027-06-08",
+      "2027-06-13",
+      "2027-06-11"
+     ]
+    ],
+    -8
+   ],
+   [
+    [
+     "2027-05-20",
+     "2027-06-19",
+     [
+      "2027-06-12",
+      "2027-05-27",
+      "2027-05-22",
+      "2027-05-16"
+     ]
+    ],
+    21
+   ],
+   [
+    [
+     "2027-07-03",
+     "2027-07-18",
+     [
+      "2027-07-25",
+      "2027-07-07",
+      "2027-06-29"
+     ]
+    ],
+    9
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "2026-03-02",
+     "2026-03-02",
+     []
+    ],
+    0
+   ],
+   [
+    [
+     "2026-03-06",
+     "2026-03-09",
+     []
+    ],
+    1
+   ],
+   [
+    [
+     "2026-03-09",
+     "2026-03-02",
+     []
+    ],
+    -5
+   ],
+   [
+    [
+     "2026-03-02",
+     "2026-03-09",
+     [
+      "2026-03-04",
+      "2026-03-04",
+      "2026-03-07"
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     "2027-06-12",
+     "2027-05-30",
+     [
+      "2027-06-26",
+      "2027-06-08",
+      "2027-06-13",
+      "2027-06-11"
+     ]
+    ],
+    -8
+   ],
+   [
+    [
+     "2027-05-20",
+     "2027-06-19",
+     [
+      "2027-06-12",
+      "2027-05-27",
+      "2027-05-22",
+      "2027-05-16"
+     ]
+    ],
+    21
+   ],
+   [
+    [
+     "2027-07-03",
+     "2027-07-18",
+     [
+      "2027-07-25",
+      "2027-07-07",
+      "2027-06-29"
+     ]
+    ],
+    9
+   ],
+   [
+    [
+     "2026-08-27",
+     "2026-08-13",
+     [
+      "2026-09-26",
+      "2026-10-02",
+      "2026-08-30"
+     ]
+    ],
+    -10
+   ],
+   [
+    [
+     "2026-11-29",
+     "2027-01-07",
+     []
+    ],
+    28
+   ],
+   [
+    [
+     "2026-05-12",
+     "2026-05-20",
+     [
+      "2026-05-19",
+      "2026-05-19",
+      "2026-06-07",
+      "2026-06-05"
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     "2027-01-20",
+     "2027-02-09",
+     [
+      "2027-01-19",
+      "2027-02-03"
+     ]
+    ],
+    13
+   ],
+   [
+    [
+     "2027-03-10",
+     "2027-03-13",
+     []
+    ],
+    3
+   ],
+   [
+    [
+     "2026-05-19",
+     "2026-06-26",
+     [
+      "2026-06-21",
+      "2026-06-21"
+     ]
+    ],
+    28
+   ],
+   [
+    [
+     "2027-02-14",
+     "2027-02-21",
+     [
+      "2027-03-07",
+      "2027-02-10",
+      "2027-03-03",
+      "2027-03-03"
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     "2026-06-29",
+     "2026-06-25",
+     [
+      "2026-07-30",
+      "2026-07-11",
+      "2026-06-24",
+      "2026-08-03"
+     ]
+    ],
+    -2
+   ],
+   [
+    [
+     "2027-02-09",
+     "2027-03-09",
+     [
+      "2027-03-06"
+     ]
+    ],
+    20
+   ],
+   [
+    [
+     "2026-12-19",
+     "2026-12-20",
+     [
+      "2026-12-31",
+      "2026-12-27",
+      "2026-12-16"
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     "2027-03-21",
+     "2027-03-25",
+     [
+      "2027-04-16",
+      "2027-04-02",
+      "2027-03-26"
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     "2027-03-16",
+     "2027-03-31",
+     [
+      "2027-04-18",
+      "2027-03-31",
+      "2027-04-17"
+     ]
+    ],
+    11
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-006",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "format-amount",
+  "fn": "format_amount",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def format_amount(s: str, decimals: int) -> str\n\ns is a decimal number as a string (optional leading '-', digits, optional '.' and digits). Round it to `decimals` places (0 to 3) with halves rounded away from zero, then format with a comma between every group of three digits in the whole part, a leading '-' for negatives, exactly `decimals` digits after the point (no point at all when decimals is 0). A result that rounds to zero has no minus sign. Do not use float.\n\nExamples:\n    format_amount('-1234567', 3) == '-1,234,567.000'\n    format_amount('-1234567.7', 2) == '-1,234,567.70'\n    format_amount('-1234567.3', 3) == '-1,234,567.300'\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "-1234567",
+     3
+    ],
+    "-1,234,567.000"
+   ],
+   [
+    [
+     "-1234567.7",
+     2
+    ],
+    "-1,234,567.70"
+   ],
+   [
+    [
+     "-1234567.3",
+     3
+    ],
+    "-1,234,567.300"
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "-0.004",
+     2
+    ],
+    "0.00"
+   ],
+   [
+    [
+     "1234.5",
+     0
+    ],
+    "1,235"
+   ],
+   [
+    [
+     "-1234.5",
+     0
+    ],
+    "-1,235"
+   ],
+   [
+    [
+     "999.995",
+     2
+    ],
+    "1,000.00"
+   ],
+   [
+    [
+     "0",
+     3
+    ],
+    "0.000"
+   ],
+   [
+    [
+     "1000000",
+     1
+    ],
+    "1,000,000.0"
+   ],
+   [
+    [
+     "-1234567",
+     3
+    ],
+    "-1,234,567.000"
+   ],
+   [
+    [
+     "-1234567.7",
+     2
+    ],
+    "-1,234,567.70"
+   ],
+   [
+    [
+     "-1234567.3",
+     3
+    ],
+    "-1,234,567.300"
+   ],
+   [
+    [
+     "-0",
+     0
+    ],
+    "0"
+   ],
+   [
+    [
+     "1234567.48",
+     0
+    ],
+    "1,234,567"
+   ],
+   [
+    [
+     "12345.3067",
+     1
+    ],
+    "12,345.3"
+   ],
+   [
+    [
+     "1000.9",
+     3
+    ],
+    "1,000.900"
+   ],
+   [
+    [
+     "-999.1010",
+     0
+    ],
+    "-999"
+   ],
+   [
+    [
+     "1000.5",
+     0
+    ],
+    "1,001"
+   ],
+   [
+    [
+     "12345.5",
+     0
+    ],
+    "12,346"
+   ],
+   [
+    [
+     "1234567.8",
+     0
+    ],
+    "1,234,568"
+   ],
+   [
+    [
+     "0.989",
+     2
+    ],
+    "0.99"
+   ],
+   [
+    [
+     "-12345.7121",
+     1
+    ],
+    "-12,345.7"
+   ],
+   [
+    [
+     "-999.39",
+     3
+    ],
+    "-999.390"
+   ],
+   [
+    [
+     "-999.3",
+     1
+    ],
+    "-999.3"
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-007",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "easy",
+  "spec": "rooms",
+  "fn": "min_rooms",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def min_rooms(intervals: list[list[int]]) -> int\n\nEach interval [start, end) with start < end is a meeting. Return the minimum number of rooms so that no two overlapping meetings share a room. A meeting that ends at time t frees its room for one that starts at t.\n\nExamples:\n    min_rooms([[6, 10], [11, 14], [17, 19]]) == 1\n    min_rooms([[5, 6], [12, 13], [8, 14]]) == 2\n    min_rooms([[4, 5], [6, 10], [20, 26], [14, 18], [10, 16], [5, 7]]) == 2\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       14
+      ],
+      [
+       17,
+       19
+      ]
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      [
+       5,
+       6
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       8,
+       14
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       20,
+       26
+      ],
+      [
+       14,
+       18
+      ],
+      [
+       10,
+       16
+      ],
+      [
+       5,
+       7
+      ]
+     ]
+    ],
+    2
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       14
+      ],
+      [
+       17,
+       19
+      ]
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      [
+       5,
+       6
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       8,
+       14
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       20,
+       26
+      ],
+      [
+       14,
+       18
+      ],
+      [
+       10,
+       16
+      ],
+      [
+       5,
+       7
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       11,
+       13
+      ],
+      [
+       7,
+       13
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       17,
+       19
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       18,
+       19
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       17,
+       23
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       19,
+       24
+      ],
+      [
+       19,
+       20
+      ],
+      [
+       11,
+       17
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       19,
+       23
+      ]
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     [
+      [
+       18,
+       21
+      ],
+      [
+       10,
+       14
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       14,
+       17
+      ],
+      [
+       7,
+       8
+      ]
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      [
+       19,
+       20
+      ],
+      [
+       14,
+       18
+      ],
+      [
+       8,
+       11
+      ]
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      [
+       6,
+       10
+      ],
+      [
+       19,
+       24
+      ],
+      [
+       19,
+       22
+      ],
+      [
+       5,
+       9
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       20,
+       21
+      ],
+      [
+       14,
+       16
+      ],
+      [
+       19,
+       24
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       8,
+       9
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       16,
+       21
+      ],
+      [
+       17,
+       23
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       3,
+       8
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       14,
+       17
+      ]
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      [
+       6,
+       10
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       11,
+       16
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       1,
+       7
+      ]
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      [
+       16,
+       22
+      ],
+      [
+       5,
+       9
+      ],
+      [
+       11,
+       13
+      ]
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       20,
+       22
+      ]
+     ]
+    ],
+    1
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-008",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "easy",
+  "spec": "lru",
+  "fn": "lru_misses",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def lru_misses(capacity: int, accesses: list[int]) -> int\n\nSimulate a least-recently-used cache of the given capacity (0 or more) over the access sequence and return the number of misses. A hit makes the item most recently used; a miss inserts it, evicting the least recently used item if the cache is full. With capacity 0 every access is a miss.\n\nExamples:\n    lru_misses(0, [5, 2, 5, 3, 1, 1, 4, 2]) == 8\n    lru_misses(1, [1, 2, 2]) == 2\n    lru_misses(0, [4, 1, 4, 4, 3, 4, 2, 4, 1]) == 9\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     0,
+     [
+      5,
+      2,
+      5,
+      3,
+      1,
+      1,
+      4,
+      2
+     ]
+    ],
+    8
+   ],
+   [
+    [
+     1,
+     [
+      1,
+      2,
+      2
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     [
+      4,
+      1,
+      4,
+      4,
+      3,
+      4,
+      2,
+      4,
+      1
+     ]
+    ],
+    9
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     0,
+     [
+      1,
+      1
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     1,
+     [
+      1,
+      2,
+      1
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     2,
+     [
+      1,
+      2,
+      1,
+      3,
+      2
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     3,
+     []
+    ],
+    0
+   ],
+   [
+    [
+     0,
+     [
+      5,
+      2,
+      5,
+      3,
+      1,
+      1,
+      4,
+      2
+     ]
+    ],
+    8
+   ],
+   [
+    [
+     1,
+     [
+      1,
+      2,
+      2
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     [
+      4,
+      1,
+      4,
+      4,
+      3,
+      4,
+      2,
+      4,
+      1
+     ]
+    ],
+    9
+   ],
+   [
+    [
+     0,
+     [
+      2,
+      5
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     3,
+     [
+      5,
+      4,
+      3,
+      2,
+      5,
+      6,
+      6,
+      3,
+      2,
+      1
+     ]
+    ],
+    9
+   ],
+   [
+    [
+     1,
+     [
+      6,
+      4,
+      6,
+      1,
+      1,
+      2,
+      1,
+      6,
+      1,
+      1
+     ]
+    ],
+    8
+   ],
+   [
+    [
+     1,
+     [
+      5,
+      2,
+      6,
+      2,
+      5,
+      6,
+      3,
+      4
+     ]
+    ],
+    8
+   ],
+   [
+    [
+     2,
+     [
+      4,
+      3,
+      3,
+      1,
+      2,
+      4,
+      2,
+      2,
+      1
+     ]
+    ],
+    6
+   ],
+   [
+    [
+     2,
+     [
+      3,
+      2,
+      1,
+      6,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      5,
+      3,
+      3
+     ]
+    ],
+    7
+   ],
+   [
+    [
+     2,
+     [
+      3,
+      5,
+      4,
+      4,
+      1,
+      2,
+      4,
+      5,
+      2,
+      2,
+      1
+     ]
+    ],
+    9
+   ],
+   [
+    [
+     2,
+     []
+    ],
+    0
+   ],
+   [
+    [
+     3,
+     [
+      4,
+      1,
+      5,
+      1,
+      6,
+      4,
+      5,
+      5,
+      6,
+      1,
+      4,
+      5,
+      6
+     ]
+    ],
+    10
+   ],
+   [
+    [
+     2,
+     [
+      4,
+      5,
+      6,
+      2,
+      2,
+      3,
+      4,
+      2
+     ]
+    ],
+    7
+   ],
+   [
+    [
+     1,
+     [
+      2,
+      3,
+      6,
+      5,
+      4
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     0,
+     [
+      3,
+      4,
+      1,
+      5,
+      6,
+      1,
+      6,
+      6,
+      3
+     ]
+    ],
+    9
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-009",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "justify",
+  "fn": "justify",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def justify(words: list[str], width: int) -> list[str]\n\nFull text justification. Pack words greedily into lines of at most `width` characters with at least one space between words (every word is at most width long). Every line must be exactly `width` characters. In each line except the last, spread the spaces between words as evenly as possible, giving the leftmost gaps one extra space when they do not divide evenly; a line with a single word is left-justified and padded with spaces on the right. The last line is left-justified with single spaces and padded on the right.\n\nExamples:\n    justify(['de', 'dgbefac', 'aed', 'b', 'cf'], 13) == ['de    dgbefac', 'aed b cf     ']\n    justify(['ccgdfag', 'agc', 'efbdfg', 'fdg', 'eagdfdc'], 15) == ['ccgdfag     agc', 'efbdfg      fdg', 'eagdfdc        ']\n    justify(['fbc', 'a', 'deded', 'gfeac', 'ddg'], 15) == ['fbc   a   deded', 'gfeac ddg      ']\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      "de",
+      "dgbefac",
+      "aed",
+      "b",
+      "cf"
+     ],
+     13
+    ],
+    [
+     "de    dgbefac",
+     "aed b cf     "
+    ]
+   ],
+   [
+    [
+     [
+      "ccgdfag",
+      "agc",
+      "efbdfg",
+      "fdg",
+      "eagdfdc"
+     ],
+     15
+    ],
+    [
+     "ccgdfag     agc",
+     "efbdfg      fdg",
+     "eagdfdc        "
+    ]
+   ],
+   [
+    [
+     [
+      "fbc",
+      "a",
+      "deded",
+      "gfeac",
+      "ddg"
+     ],
+     15
+    ],
+    [
+     "fbc   a   deded",
+     "gfeac ddg      "
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     [
+      "a"
+     ],
+     3
+    ],
+    [
+     "a  "
+    ]
+   ],
+   [
+    [
+     [
+      "ab",
+      "c",
+      "d"
+     ],
+     4
+    ],
+    [
+     "ab c",
+     "d   "
+    ]
+   ],
+   [
+    [
+     [
+      "what",
+      "must",
+      "be",
+      "acknowledgment",
+      "shall",
+      "be"
+     ],
+     16
+    ],
+    [
+     "what   must   be",
+     "acknowledgment  ",
+     "shall be        "
+    ]
+   ],
+   [
+    [
+     [
+      "de",
+      "dgbefac",
+      "aed",
+      "b",
+      "cf"
+     ],
+     13
+    ],
+    [
+     "de    dgbefac",
+     "aed b cf     "
+    ]
+   ],
+   [
+    [
+     [
+      "ccgdfag",
+      "agc",
+      "efbdfg",
+      "fdg",
+      "eagdfdc"
+     ],
+     15
+    ],
+    [
+     "ccgdfag     agc",
+     "efbdfg      fdg",
+     "eagdfdc        "
+    ]
+   ],
+   [
+    [
+     [
+      "fbc",
+      "a",
+      "deded",
+      "gfeac",
+      "ddg"
+     ],
+     15
+    ],
+    [
+     "fbc   a   deded",
+     "gfeac ddg      "
+    ]
+   ],
+   [
+    [
+     [
+      "fadgf",
+      "eefdgc",
+      "bf",
+      "aceafbe",
+      "efaa"
+     ],
+     12
+    ],
+    [
+     "fadgf eefdgc",
+     "bf   aceafbe",
+     "efaa        "
+    ]
+   ],
+   [
+    [
+     [
+      "ffea",
+      "bggag",
+      "a",
+      "ba",
+      "ecgcc",
+      "gaa",
+      "ccf",
+      "abec",
+      "de"
+     ],
+     7
+    ],
+    [
+     "ffea   ",
+     "bggag a",
+     "ba     ",
+     "ecgcc  ",
+     "gaa ccf",
+     "abec de"
+    ]
+   ],
+   [
+    [
+     [
+      "fe",
+      "gedgcf",
+      "egd",
+      "acc",
+      "a"
+     ],
+     10
+    ],
+    [
+     "fe  gedgcf",
+     "egd acc a "
+    ]
+   ],
+   [
+    [
+     [
+      "eafabec"
+     ],
+     7
+    ],
+    [
+     "eafabec"
+    ]
+   ],
+   [
+    [
+     [
+      "c",
+      "aedgbc",
+      "dea",
+      "eggf",
+      "fda",
+      "caegdbf",
+      "aeb",
+      "ce"
+     ],
+     14
+    ],
+    [
+     "c  aedgbc  dea",
+     "eggf       fda",
+     "caegdbf aeb ce"
+    ]
+   ],
+   [
+    [
+     [
+      "bbdgd",
+      "cde"
+     ],
+     16
+    ],
+    [
+     "bbdgd cde       "
+    ]
+   ],
+   [
+    [
+     [
+      "ed",
+      "eaaea",
+      "fabf",
+      "aa"
+     ],
+     10
+    ],
+    [
+     "ed   eaaea",
+     "fabf aa   "
+    ]
+   ],
+   [
+    [
+     [
+      "efgaccg",
+      "gfgbgbb",
+      "gf",
+      "gdggdb"
+     ],
+     14
+    ],
+    [
+     "efgaccg       ",
+     "gfgbgbb     gf",
+     "gdggdb        "
+    ]
+   ],
+   [
+    [
+     [
+      "e",
+      "gb",
+      "dagggc",
+      "abab",
+      "fg",
+      "abbga",
+      "gdab",
+      "aga",
+      "fe"
+     ],
+     16
+    ],
+    [
+     "e gb dagggc abab",
+     "fg   abbga  gdab",
+     "aga fe          "
+    ]
+   ],
+   [
+    [
+     [
+      "gdgbdfg",
+      "cffcde",
+      "aca",
+      "eadf"
+     ],
+     8
+    ],
+    [
+     "gdgbdfg ",
+     "cffcde  ",
+     "aca eadf"
+    ]
+   ],
+   [
+    [
+     [
+      "c",
+      "aaf",
+      "ea",
+      "d",
+      "cccag",
+      "fgccf"
+     ],
+     7
+    ],
+    [
+     "c   aaf",
+     "ea    d",
+     "cccag  ",
+     "fgccf  "
+    ]
+   ],
+   [
+    [
+     [
+      "e",
+      "gdcc",
+      "ef"
+     ],
+     15
+    ],
+    [
+     "e gdcc ef      "
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-010",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "roman-strict",
+  "fn": "is_valid_roman",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def is_valid_roman(s: str) -> bool\n\nReturn True only if s is a canonical uppercase Roman numeral for a number from 1 to 3999: M at most three times, then the hundreds, tens and units each written in standard form (for example 4 is IV, never IIII; 49 is XLIX, never IL; 990 is CMXC, never XM). The empty string is not valid.\n\nExamples:\n    is_valid_roman('MMXXVI') == True\n    is_valid_roman('X') == True\n    is_valid_roman('DMX') == False\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "MMXXVI"
+    ],
+    true
+   ],
+   [
+    [
+     "X"
+    ],
+    true
+   ],
+   [
+    [
+     "DMX"
+    ],
+    false
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     "IIII"
+    ],
+    false
+   ],
+   [
+    [
+     "IL"
+    ],
+    false
+   ],
+   [
+    [
+     "MCMXCIV"
+    ],
+    true
+   ],
+   [
+    [
+     ""
+    ],
+    false
+   ],
+   [
+    [
+     "MMMM"
+    ],
+    false
+   ],
+   [
+    [
+     "XLIX"
+    ],
+    true
+   ],
+   [
+    [
+     "CMC"
+    ],
+    false
+   ],
+   [
+    [
+     "MMXXVI"
+    ],
+    true
+   ],
+   [
+    [
+     "X"
+    ],
+    true
+   ],
+   [
+    [
+     "DMX"
+    ],
+    false
+   ],
+   [
+    [
+     "IVI"
+    ],
+    false
+   ],
+   [
+    [
+     "LIX"
+    ],
+    true
+   ],
+   [
+    [
+     "M"
+    ],
+    true
+   ],
+   [
+    [
+     "CXIX"
+    ],
+    true
+   ],
+   [
+    [
+     "VX"
+    ],
+    false
+   ],
+   [
+    [
+     "LCMC"
+    ],
+    false
+   ],
+   [
+    [
+     "CMCM"
+    ],
+    false
+   ],
+   [
+    [
+     "XCX"
+    ],
+    false
+   ],
+   [
+    [
+     "IX"
+    ],
+    true
+   ],
+   [
+    [
+     "LXXVV"
+    ],
+    false
+   ],
+   [
+    [
+     "CDXLIV"
+    ],
+    true
+   ],
+   [
+    [
+     "XVMX"
+    ],
+    false
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-011",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "topo",
+  "fn": "topo_order",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def topo_order(n: int, edges: list[list[int]]) -> list[int]\n\nNodes are 0..n-1; each edge [u, v] means u must come before v (edges may repeat). Return the lexicographically smallest ordering of all nodes that respects every edge. If no ordering exists (there is a cycle), raise ValueError.\n\nExamples:\n    topo_order(6, [[2, 5]]) == [0, 1, 2, 3, 4, 5]\n    topo_order(7, [[2, 6], [0, 2], [5, 6], [2, 4], [5, 6], [0, 6]]) == [0, 1, 2, 3, 4, 5, 6]\n    topo_order(4, [[0, 1], [2, 0], [2, 0]]) == [2, 0, 1, 3]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     6,
+     [
+      [
+       2,
+       5
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    [
+     7,
+     [
+      [
+       2,
+       6
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   [
+    [
+     4,
+     [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    [
+     2,
+     0,
+     1,
+     3
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     1,
+     []
+    ],
+    [
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     [
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    [
+     1,
+     2,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     4,
+     [
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    [
+     2,
+     0,
+     3,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     [
+      [
+       2,
+       5
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    [
+     7,
+     [
+      [
+       2,
+       6
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   [
+    [
+     4,
+     [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    [
+     2,
+     0,
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     7,
+     [
+      [
+       0,
+       5
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   [
+    [
+     4,
+     [
+      [
+       3,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     3,
+     2
+    ]
+   ],
+   [
+    [
+     3,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    [
+     0,
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     3,
+     [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     7,
+     [
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       1
+      ]
+     ]
+    ],
+    [
+     0,
+     2,
+     4,
+     1,
+     3,
+     5,
+     6
+    ]
+   ],
+   [
+    [
+     4,
+     []
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     4,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    [
+     0,
+     2,
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     2,
+     [
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     7,
+     [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   [
+    [
+     4,
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    [
+     1,
+     0,
+     3,
+     2
+    ]
+   ],
+   [
+    [
+     7,
+     [
+      [
+       0,
+       5
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    {
+     "__raises__": "ValueError"
+    }
+   ],
+   [
+    [
+     4,
+     [
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-012",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "query",
+  "fn": "parse_query",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def parse_query(qs: str) -> dict[str, list[str]]\n\nParse a URL query string (without the leading '?'). Split on '&' and skip empty segments. Each segment is key=value split at the first '='; a segment with no '=' has the value ''. In keys and values, '+' means a space and %XX (two hex digits, either case) is a byte; decode the bytes as UTF-8, replacing invalid sequences with U+FFFD. A '%' not followed by two hex digits is kept literally. Return a dict from each key to the list of its values in order.\n\nExamples:\n    parse_query('p=%E2%82%AC&q=%2') == {'p': ['\u20ac'], 'q': ['%2']}\n    parse_query('a=1&p=%E2%82%AC&c&') == {'a': ['1'], 'p': ['\u20ac'], 'c': ['']}\n    parse_query('p=%E2%82%AC') == {'p': ['\u20ac']}\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     "p=%E2%82%AC&q=%2"
+    ],
+    {
+     "p": [
+      "\u20ac"
+     ],
+     "q": [
+      "%2"
+     ]
+    }
+   ],
+   [
+    [
+     "a=1&p=%E2%82%AC&c&"
+    ],
+    {
+     "a": [
+      "1"
+     ],
+     "p": [
+      "\u20ac"
+     ],
+     "c": [
+      ""
+     ]
+    }
+   ],
+   [
+    [
+     "p=%E2%82%AC"
+    ],
+    {
+     "p": [
+      "\u20ac"
+     ]
+    }
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     ""
+    ],
+    {}
+   ],
+   [
+    [
+     "a=1&a=2"
+    ],
+    {
+     "a": [
+      "1",
+      "2"
+     ]
+    }
+   ],
+   [
+    [
+     "c"
+    ],
+    {
+     "c": [
+      ""
+     ]
+    }
+   ],
+   [
+    [
+     "%zz=%4"
+    ],
+    {
+     "%zz": [
+      "%4"
+     ]
+    }
+   ],
+   [
+    [
+     "x+y=%41%62"
+    ],
+    {
+     "x y": [
+      "Ab"
+     ]
+    }
+   ],
+   [
+    [
+     "k=a=b"
+    ],
+    {
+     "k": [
+      "a=b"
+     ]
+    }
+   ],
+   [
+    [
+     "p=%E2%82%AC&q=%2"
+    ],
+    {
+     "p": [
+      "\u20ac"
+     ],
+     "q": [
+      "%2"
+     ]
+    }
+   ],
+   [
+    [
+     "a=1&p=%E2%82%AC&c&"
+    ],
+    {
+     "a": [
+      "1"
+     ],
+     "p": [
+      "\u20ac"
+     ],
+     "c": [
+      ""
+     ]
+    }
+   ],
+   [
+    [
+     "p=%E2%82%AC"
+    ],
+    {
+     "p": [
+      "\u20ac"
+     ]
+    }
+   ],
+   [
+    [
+     "p=%E2%82%AC&n=a%26b"
+    ],
+    {
+     "p": [
+      "\u20ac"
+     ],
+     "n": [
+      "a&b"
+     ]
+    }
+   ],
+   [
+    [
+     "k%3Dv=%41b"
+    ],
+    {
+     "k=v": [
+      "Ab"
+     ]
+    }
+   ],
+   [
+    [
+     "p=%E2%82%AC&%zz=1&&x+y=z+w"
+    ],
+    {
+     "p": [
+      "\u20ac"
+     ],
+     "%zz": [
+      "1"
+     ],
+     "x y": [
+      "z w"
+     ]
+    }
+   ],
+   [
+    [
+     "%zz=1"
+    ],
+    {
+     "%zz": [
+      "1"
+     ]
+    }
+   ],
+   [
+    [
+     "c&&c&a=2"
+    ],
+    {
+     "c": [
+      "",
+      ""
+     ],
+     "a": [
+      "2"
+     ]
+    }
+   ],
+   [
+    [
+     "%zz=1&p=%E2%82%AC&b=&a=2&b="
+    ],
+    {
+     "%zz": [
+      "1"
+     ],
+     "p": [
+      "\u20ac"
+     ],
+     "b": [
+      "",
+      ""
+     ],
+     "a": [
+      "2"
+     ]
+    }
+   ],
+   [
+    [
+     "a=2"
+    ],
+    {
+     "a": [
+      "2"
+     ]
+    }
+   ],
+   [
+    [
+     "&a=1&a=1"
+    ],
+    {
+     "a": [
+      "1",
+      "1"
+     ]
+    }
+   ],
+   [
+    [
+     "a=1&x+y=z+w&p=%E2%82%AC&n=a%26b"
+    ],
+    {
+     "a": [
+      "1"
+     ],
+     "x y": [
+      "z w"
+     ],
+     "p": [
+      "\u20ac"
+     ],
+     "n": [
+      "a&b"
+     ]
+    }
+   ],
+   [
+    [
+     "x+y=z+w&p=%E2%82%AC&b=&q=%2&n=a%26b"
+    ],
+    {
+     "x y": [
+      "z w"
+     ],
+     "p": [
+      "\u20ac"
+     ],
+     "b": [
+      ""
+     ],
+     "q": [
+      "%2"
+     ],
+     "n": [
+      "a&b"
+     ]
+    }
+   ],
+   [
+    [
+     "&a=2&%zz=1"
+    ],
+    {
+     "a": [
+      "2"
+     ],
+     "%zz": [
+      "1"
+     ]
+    }
+   ],
+   [
+    [
+     "%zz=1&x+y=z+w&%zz=1&k%3Dv=%41b"
+    ],
+    {
+     "%zz": [
+      "1",
+      "1"
+     ],
+     "x y": [
+      "z w"
+     ],
+     "k=v": [
+      "Ab"
+     ]
+    }
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-013",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "easy",
+  "spec": "next-perm",
+  "fn": "next_permutation",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def next_permutation(nums: list[int]) -> list[int]\n\nReturn the next permutation of nums in lexicographic order, as a new list. If nums is already the last permutation, return the first one (sorted ascending). nums may contain duplicates and may be empty.\n\nExamples:\n    next_permutation([2]) == [2]\n    next_permutation([3, 3, 1, 3, 1, 4]) == [3, 3, 1, 3, 4, 1]\n    next_permutation([2, 4, 1, 2, 2, 4]) == [2, 4, 1, 2, 4, 2]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     [
+      2
+     ]
+    ],
+    [
+     2
+    ]
+   ],
+   [
+    [
+     [
+      3,
+      3,
+      1,
+      3,
+      1,
+      4
+     ]
+    ],
+    [
+     3,
+     3,
+     1,
+     3,
+     4,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      1,
+      2,
+      2,
+      4
+     ]
+    ],
+    [
+     2,
+     4,
+     1,
+     2,
+     4,
+     2
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      1
+     ]
+    ],
+    [
+     1
+    ]
+   ],
+   [
+    [
+     [
+      3,
+      2,
+      1
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      5
+     ]
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      5,
+      1
+     ]
+    ],
+    [
+     5,
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      2
+     ]
+    ],
+    [
+     2
+    ]
+   ],
+   [
+    [
+     [
+      3,
+      3,
+      1,
+      3,
+      1,
+      4
+     ]
+    ],
+    [
+     3,
+     3,
+     1,
+     3,
+     4,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      1,
+      2,
+      2,
+      4
+     ]
+    ],
+    [
+     2,
+     4,
+     1,
+     2,
+     4,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      2,
+      1,
+      4,
+      3,
+      4
+     ]
+    ],
+    [
+     2,
+     1,
+     4,
+     4,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      4,
+      2,
+      4,
+      3
+     ]
+    ],
+    [
+     1,
+     1,
+     4,
+     3,
+     2,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      2,
+      1
+     ]
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      4,
+      2,
+      2,
+      4,
+      3
+     ]
+    ],
+    [
+     4,
+     2,
+     3,
+     2,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      2,
+      1,
+      3,
+      3
+     ]
+    ],
+    [
+     2,
+     3,
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      3,
+      3,
+      2,
+      3,
+      1
+     ]
+    ],
+    [
+     3,
+     3,
+     3,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      3,
+      1,
+      2,
+      4
+     ]
+    ],
+    [
+     1,
+     1,
+     3,
+     1,
+     4,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      4,
+      1,
+      1
+     ]
+    ],
+    [
+     4,
+     1,
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      4
+     ]
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      1,
+      4,
+      2,
+      4
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     4,
+     4,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      4
+     ]
+    ],
+    [
+     4
+    ]
+   ]
+  ],
+  "key": null
+ },
+ {
+  "id": "code2-014",
+  "tier": 2,
+  "kind": "code2",
+  "difficulty": "hard",
+  "spec": "split-bill",
+  "fn": "split_bill",
+  "prompt": "Write a Python 3.12 function with this signature:\n\n    def split_bill(total_cents: int, weights: list[int]) -> list[int]\n\nSplit total_cents among people in proportion to non-negative integer weights (their sum is positive). Each person first gets floor(total_cents * weight / sum_of_weights). The cents left over go one each to the people with the largest remainders of total_cents * weight modulo sum_of_weights; ties go to the earlier person. Return the list of shares.\n\nExamples:\n    split_bill(25533, [5, 5]) == [12767, 12766]\n    split_bill(92351, [6, 7, 5, 9, 5]) == [17316, 20202, 14430, 25973, 14430]\n    split_bill(23638, [2]) == [23638]\n\nUse only the standard library. Reply with the complete function (and any imports it needs) in a single ```python code block.",
+  "public_tests": [
+   [
+    [
+     25533,
+     [
+      5,
+      5
+     ]
+    ],
+    [
+     12767,
+     12766
+    ]
+   ],
+   [
+    [
+     92351,
+     [
+      6,
+      7,
+      5,
+      9,
+      5
+     ]
+    ],
+    [
+     17316,
+     20202,
+     14430,
+     25973,
+     14430
+    ]
+   ],
+   [
+    [
+     23638,
+     [
+      2
+     ]
+    ],
+    [
+     23638
+    ]
+   ]
+  ],
+  "hidden_tests": [
+   [
+    [
+     100,
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     34,
+     33,
+     33
+    ]
+   ],
+   [
+    [
+     0,
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     5,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   [
+    [
+     10,
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     25533,
+     [
+      5,
+      5
+     ]
+    ],
+    [
+     12767,
+     12766
+    ]
+   ],
+   [
+    [
+     92351,
+     [
+      6,
+      7,
+      5,
+      9,
+      5
+     ]
+    ],
+    [
+     17316,
+     20202,
+     14430,
+     25973,
+     14430
+    ]
+   ],
+   [
+    [
+     23638,
+     [
+      2
+     ]
+    ],
+    [
+     23638
+    ]
+   ],
+   [
+    [
+     6654,
+     [
+      3,
+      3,
+      6
+     ]
+    ],
+    [
+     1664,
+     1663,
+     3327
+    ]
+   ],
+   [
+    [
+     80789,
+     [
+      1,
+      5,
+      8,
+      3,
+      1
+     ]
+    ],
+    [
+     4488,
+     22442,
+     35906,
+     13465,
+     4488
+    ]
+   ],
+   [
+    [
+     31389,
+     [
+      4,
+      3,
+      8,
+      9,
+      9,
+      9
+     ]
+    ],
+    [
+     2990,
+     2242,
+     5979,
+     6726,
+     6726,
+     6726
+    ]
+   ],
+   [
+    [
+     20431,
+     [
+      0,
+      9,
+      9,
+      8,
+      2
+     ]
+    ],
+    [
+     0,
+     6567,
+     6567,
+     5838,
+     1459
+    ]
+   ],
+   [
+    [
+     64964,
+     [
+      5,
+      1,
+      4,
+      7,
+      7
+     ]
+    ],
+    [
+     13534,
+     2707,
+     10827,
+     18948,
+     18948
+    ]
+   ],
+   [
+    [
+     34385,
+     [
+      7,
+      8
+     ]
+    ],
+    [
+     16046,
+     18339
+    ]
+   ],
+   [
+    [
+     29830,
+     [
+      6,
+      4,
+      6,
+      1,
+      2,
+      6
+     ]
+    ],
+    [
+     7159,
+     4773,
+     7159,
+     1193,
+     2387,
+     7159
+    ]
+   ],
+   [
+    [
+     94144,
+     [
+      0,
+      6,
+      7,
+      4,
+      9
+     ]
+    ],
+    [
+     0,
+     21726,
+     25346,
+     14484,
+     32588
+    ]
+   ],
+   [
+    [
+     15607,
+     [
+      1,
+      9,
+      6,
+      6,
+      4
+     ]
+    ],
+    [
+     600,
+     5402,
+     3602,
+     3602,
+     2401
+    ]
+   ],
+   [
+    [
+     9370,
+     [
+      9,
+      9,
+      0,
+      1,
+      9,
+      5
+     ]
+    ],
+    [
+     2556,
+     2555,
+     0,
+     284,
+     2555,
+     1420
+    ]
+   ],
+   [
+    [
+     27663,
+     [
+      7,
+      2,
+      7,
+      0,
+      6,
+      2
+     ]
+    ],
+    [
+     8069,
+     2305,
+     8068,
+     0,
+     6916,
+     2305
+    ]
+   ],
+   [
+    [
+     19816,
+     [
+      8
+     ]
+    ],
+    [
+     19816
+    ]
+   ]
+  ],
+  "key": null
+ }
+]
