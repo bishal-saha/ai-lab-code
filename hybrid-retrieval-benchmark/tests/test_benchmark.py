@@ -3,7 +3,6 @@
 import math
 
 import pytest
-
 from hybrid_retrieval import data, fusion, metrics, stats
 from hybrid_retrieval.groups import QueryGrouper, rare_df_threshold
 from hybrid_retrieval.retrieval import BM25, top

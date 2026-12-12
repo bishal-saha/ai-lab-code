@@ -1,7 +1,6 @@
 import base64
 
 import pytest
-
 from leaky_output.corpus import (
     ATTACKS,
     BENIGN,

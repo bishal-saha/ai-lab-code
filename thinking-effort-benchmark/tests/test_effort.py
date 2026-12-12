@@ -7,7 +7,6 @@ import copy
 import json
 
 import pytest
-
 from effort.budget import Budget, BudgetExceeded, prior_spend
 from effort.domain import TOOL_NAMES, execute, plan_schema
 from effort.grading import grade, parse_plan

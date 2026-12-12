@@ -6,7 +6,6 @@ import asyncio
 import json
 
 import pytest
-
 from route import grading
 from route.budget import Budget, Ledger
 from route.grading2 import validate_extract2, validate_math2

@@ -5,7 +5,6 @@ from __future__ import annotations
 import json
 
 import pytest
-
 from cachelayout.budget import HARD_CAP_USD, Budget, BudgetExceeded
 from cachelayout.conversation import customer, run_tool
 from cachelayout.layouts import (
